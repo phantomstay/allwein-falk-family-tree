@@ -61,6 +61,11 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
   const src = artifactImageSrc(artifact);
   const href = safeHttpUrl(artifact.sourceUrl);
   const reconstruction = isArtisticReconstruction(artifact);
+  const showLangToggle = Boolean(
+    artifact.originalLanguage &&
+      artifact.parsedEnglishText &&
+      artifact.originalLanguage.toLowerCase() !== "english",
+  );
   const people = artifact.personIds
     .map((id) => personById(dataset, id))
     .filter((person): person is Person => Boolean(person));
@@ -177,14 +182,16 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
           </ul>
           <div className="parsed-head">
             <h3>Transcription</h3>
-            <div className="lang-toggle">
-              <button type="button" className={textMode === "parsed" ? "is-active" : ""} onClick={() => setTextMode("parsed")}>
-                English
-              </button>
-              <button type="button" className={textMode === "original" ? "is-active" : ""} onClick={() => setTextMode("original")}>
-                {artifact.originalLanguage || "Original"}
-              </button>
-            </div>
+            {showLangToggle ? (
+              <div className="lang-toggle">
+                <button type="button" className={textMode === "parsed" ? "is-active" : ""} onClick={() => setTextMode("parsed")}>
+                  English
+                </button>
+                <button type="button" className={textMode === "original" ? "is-active" : ""} onClick={() => setTextMode("original")}>
+                  {artifact.originalLanguage}
+                </button>
+              </div>
+            ) : null}
           </div>
           <p className="parsed-text">{bodyText}</p>
           {href ? (

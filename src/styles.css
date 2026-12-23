@@ -405,7 +405,8 @@ textarea, .stack-form input, .stack-form select, .place-panel input, .search-mod
   .view-nav button { padding: 8px 8px; font-size: 13px; }
   .top-brand { max-width: calc(100vw - 150px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .search-btn kbd { display: none; }
-  .artifacts-toggle { top: 64px; left: 12px; right: 12px; transform: none; max-width: none; }
+  .artifacts-toggle { top: 72px; left: 12px; right: 12px; transform: none; max-width: none; }
+  .artifacts-view { padding-top: 148px; }
   .recon-banner { top: 108px; max-width: calc(100vw - 32px); text-align: center; }
   .timeline-card, .timeline-row { grid-template-columns: 1fr; }
   .year-rail { position: static; }
