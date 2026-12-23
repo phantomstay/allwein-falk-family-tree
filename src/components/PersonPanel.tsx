@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ConfidenceBadge } from "./ConfidenceBadge";
 import type { Dataset, PersonalNote, Person } from "../types";
 import {
@@ -41,6 +41,13 @@ export function PersonPanel({
   const [tab, setTab] = useState<Tab>("story");
   const [draft, setDraft] = useState("");
   const [eventsOpen, setEventsOpen] = useState(false);
+  const panelRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    setTab("story");
+    setEventsOpen(false);
+    panelRef.current?.scrollTo({ top: 0 });
+  }, [person.id]);
   const artifacts = useMemo(() => artifactsForPerson(dataset, person), [dataset, person]);
   const parents = person.parentIds.map((id) => personById(dataset, id)).filter((item): item is Person => Boolean(item));
   const spouses = person.spouseIds.map((id) => personById(dataset, id)).filter((item): item is Person => Boolean(item));
@@ -50,7 +57,7 @@ export function PersonPanel({
   const visibleEvents = eventsOpen ? person.lifeEvents : person.lifeEvents.slice(0, 3);
 
   return (
-    <aside className="side-panel person-panel" aria-label={person.name}>
+    <aside ref={panelRef} className="side-panel person-panel" aria-label={person.name}>
       <div className="panel-toolbar">
         <button type="button" className="icon-btn" onClick={onClose} aria-label="Close person panel">
           ×

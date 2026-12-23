@@ -213,6 +213,7 @@ button.confidence-warn {
 .recon-chip, .scan-chip {
   display: inline-block; margin-top: 6px; border-radius: 999px; padding: 2px 7px;
   font-size: 10px; font-weight: 600; letter-spacing: 0.02em;
+  justify-self: start; align-self: start; width: max-content; max-width: 100%;
 }
 .recon-chip { background: #f4e3b2; color: #6d5314; border: 1px solid #e0c57a; }
 .scan-chip { background: #e7efe3; color: #3e5340; border: 1px solid #c9d7c4; }

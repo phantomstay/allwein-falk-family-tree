@@ -154,8 +154,9 @@ export function FanChart({
         if (!wedge.person) return null;
         const hovered = hoverAhnen === wedge.ahnen;
         const screenChord = wedge.chord * scale;
-        const label = chartName(wedge.person.name);
-        const needed = Math.max(64, label.length * (wedge.generation <= 3 ? 7.2 : 6.1));
+        const label = fanLabel(wedge.person.name, wedge.generation);
+        const fontSize = wedge.generation <= 2 ? 15 : wedge.generation <= 5 ? 11 : 9;
+        const needed = Math.max(72, label.length * fontSize * 0.68);
         const showName = wedge.generation === 1 || (wedge.generation === 2 ? screenChord > 240 : screenChord > needed);
         const showYears = screenChord > needed + 18;
         const showShared = isSharedAncestor(wedge.person) && screenChord > needed + 28;
@@ -217,6 +218,13 @@ export function FanChart({
       })}
     </svg>
   );
+}
+
+function fanLabel(name: string, generation: number): string {
+  const label = chartName(name);
+  if (generation < 6) return label;
+  const parts = label.split(" ").filter(Boolean);
+  return parts[parts.length - 1] || label;
 }
 
 function confidenceLabelSafe(person: Person): string {

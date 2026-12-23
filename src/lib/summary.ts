@@ -155,6 +155,8 @@ export function artifactIdsForLabel(label: string): string[] {
     [/samuel a\. hartman/, "art-death-samuel-hartman"],
     [/veszpr/, "art-img-veszprem"],
     [/croatia-slavonia/, "art-img-croatia"],
+    [/1850 us federal census, bethel township/, "art-census-1850-philip"],
+    [/philip alwine/, "art-census-1850-philip"],
   ];
   for (const [pattern, id] of rules) {
     if (pattern.test(text)) ids.push(id);
