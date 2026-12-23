@@ -112,12 +112,20 @@ export function FanChart({
     return items;
   }, [maxGeneration, slots]);
 
+  const selectedWedgeCount = useMemo(
+    () => (selectedId ? wedges.filter((wedge) => wedge.person?.id === selectedId).length : 0),
+    [selectedId, wedges],
+  );
+  const pulseShared = selectedWedgeCount > 1;
+  const pulseWedges = pulseShared ? wedges.filter((wedge) => wedge.person?.id === selectedId) : [];
+
   return (
     <svg className="fan-svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Ancestor fan chart">
       <path d={`M ${CX - MAX_R} ${CY} A ${MAX_R} ${MAX_R} 0 0 1 ${CX + MAX_R} ${CY}`} className="fan-baseline" />
       {wedges.map((wedge) => {
         const filled = Boolean(wedge.person);
         const selected = wedge.person?.id === selectedId;
+        const pulsing = pulseShared && selected;
         const hovered = hoverAhnen === wedge.ahnen;
         const mustRead = Boolean(wedge.person && isMustRead(wedge.person));
         const fill = filled
@@ -129,10 +137,24 @@ export function FanChart({
           <path
             key={wedge.ahnen}
             d={wedge.path}
-            fill={hovered && filled ? "#1F1E1C" : fill}
-            stroke={selected ? (mustRead ? MUST_READ_INK : "#1F1E1C") : "rgba(31,30,28,0.10)"}
-            strokeWidth={selected ? 1.8 : 0.6}
-            className={filled ? `fan-wedge is-filled${mustRead ? " is-must-read" : ""}` : "fan-wedge"}
+            fill={hovered && filled && !pulsing ? "#1F1E1C" : fill}
+            stroke={
+              pulsing
+                ? "#FFFFFF"
+                : selected
+                  ? mustRead
+                    ? MUST_READ_INK
+                    : "#1F1E1C"
+                  : "rgba(31,30,28,0.10)"
+            }
+            strokeWidth={pulsing ? 2.4 : selected ? 1.8 : 0.6}
+            className={
+              filled
+                ? `fan-wedge is-filled${mustRead ? " is-must-read" : ""}${selected ? " is-selected" : ""}${pulsing ? " is-shared-pulse" : ""}`
+                : "fan-wedge"
+            }
+            data-ahnen={wedge.ahnen}
+            data-person-id={wedge.person?.id}
             onPointerEnter={(event) => {
               if (!wedge.person) return;
               onHover({
@@ -159,9 +181,22 @@ export function FanChart({
           />
         );
       })}
+      {pulseWedges.map((wedge) => (
+        <g
+          key={`pulse-${wedge.ahnen}`}
+          className="fan-shared-pulse"
+          data-pulse-ahnen={wedge.ahnen}
+          pointerEvents="none"
+        >
+          <path d={wedge.path} className="fan-shared-pulse-dark" />
+          <path d={wedge.path} className="fan-shared-pulse-bright" />
+          <path d={wedge.path} className="fan-shared-pulse-ring" />
+        </g>
+      ))}
       {wedges.map((wedge) => {
         if (!wedge.person) return null;
         const hovered = hoverAhnen === wedge.ahnen;
+        const pulsing = pulseShared && wedge.person.id === selectedId;
         const mustRead = isMustRead(wedge.person);
         const screenChord = wedge.chord * scale;
         const fontSize = wedge.generation <= 2 ? 15 : wedge.generation <= 5 ? 11 : wedge.generation <= 8 ? 9 : 8;
@@ -171,6 +206,7 @@ export function FanChart({
         const showYears = screenChord > needed + 18;
         const showShared = isSharedAncestor(wedge.person) && screenChord > needed + 28;
         const warnX = wedge.labelX + (showName ? Math.min(48, label.length * 3.4) : 0);
+        const pulseLabel = pulsing && !hovered;
         return (
           <g key={`label-${wedge.ahnen}`}>
             {showName ? (
@@ -178,11 +214,19 @@ export function FanChart({
                 x={wedge.labelX}
                 y={wedge.labelY - (showYears ? 5 : 0)}
                 textAnchor="middle"
-                className={hovered ? "fan-label is-hot" : mustRead ? "fan-label is-must-read" : "fan-label"}
+                className={
+                  hovered
+                    ? "fan-label is-hot"
+                    : pulseLabel
+                      ? "fan-label is-shared-pulse"
+                      : mustRead
+                        ? "fan-label is-must-read"
+                        : "fan-label"
+                }
                 style={{
                   fontSize,
-                  fill: !hovered && mustRead ? MUST_READ_INK : undefined,
-                  ...(mustRead ? MUST_READ_LABEL_STROKE : {}),
+                  fill: !hovered && !pulseLabel && mustRead ? MUST_READ_INK : undefined,
+                  ...(!hovered && !pulseLabel && mustRead ? MUST_READ_LABEL_STROKE : {}),
                 }}
               >
                 {wedge.generation === 1 ? "Luke Allwein" : label}
@@ -193,10 +237,18 @@ export function FanChart({
                 x={wedge.labelX}
                 y={wedge.labelY + 9}
                 textAnchor="middle"
-                className={hovered ? "fan-years is-hot" : mustRead ? "fan-years is-must-read" : "fan-years"}
+                className={
+                  hovered
+                    ? "fan-years is-hot"
+                    : pulseLabel
+                      ? "fan-years is-shared-pulse"
+                      : mustRead
+                        ? "fan-years is-must-read"
+                        : "fan-years"
+                }
                 style={
-                  mustRead
-                    ? { fill: hovered ? undefined : MUST_READ_INK_MUTED, ...MUST_READ_LABEL_STROKE }
+                  !hovered && !pulseLabel && mustRead
+                    ? { fill: MUST_READ_INK_MUTED, ...MUST_READ_LABEL_STROKE }
                     : undefined
                 }
               >
@@ -208,10 +260,18 @@ export function FanChart({
                 x={wedge.labelX}
                 y={wedge.labelY + 20}
                 textAnchor="middle"
-                className={hovered ? "fan-shared is-hot" : mustRead ? "fan-shared is-must-read" : "fan-shared"}
+                className={
+                  hovered
+                    ? "fan-shared is-hot"
+                    : pulseLabel
+                      ? "fan-shared is-shared-pulse"
+                      : mustRead
+                        ? "fan-shared is-must-read"
+                        : "fan-shared"
+                }
                 style={
-                  mustRead
-                    ? { fill: hovered ? undefined : MUST_READ_INK_MUTED, ...MUST_READ_LABEL_STROKE }
+                  !hovered && !pulseLabel && mustRead
+                    ? { fill: MUST_READ_INK_MUTED, ...MUST_READ_LABEL_STROKE }
                     : undefined
                 }
               >
