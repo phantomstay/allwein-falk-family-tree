@@ -43,6 +43,7 @@ export interface Person {
   sourceIds: string[];
   artifactIds: string[];
   notes: string | null;
+  confidenceNote?: string | null;
   familyAdded?: boolean;
 }
 

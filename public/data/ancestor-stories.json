@@ -49,7 +49,6 @@
     "branch": "paternal",
     "headline": "Single in Lebanon in 1900, two Ohio chapters with Dora Day, then home again after 1922",
     "story": "John William Allwein was born on March 12, 1874, in Pennsylvania, the son of Henry Marion Allwein and Annie McGinley. The 1900 census finds him still single at age 26 in Lebanon, living with his sisters Mary G., Frances C., Margaret L., Martha R., and brother Lewis A. He married Dora Ethel Day between 1900 and 1904.\n\nFrom 1904 to 1908 the couple lived in Toronto, Jefferson County, Ohio, where Alberta E. (August 22, 1904), Pauline M. (about 1907), and John Day Allwein (July 1, 1908) were born. The 1910 census finds them temporarily back in Lebanon Ward 7: household 121, John W. 36, Ethel 33, Alberta 5 born Ohio, Pauline 3 born Ohio, John D. 1 born Ohio; both parents and all four grandparents were born in Pennsylvania.\n\nBetween 1914 and 1920 they moved back to Knox Township, Jefferson County, Ohio, near Toronto. The 1920 census finds them there with Ohio-born daughters Dorothy M. (about 1914) and Ethel F. (about October 1915). Infant Josephine Margaret was born and died in Ohio in 1917. After Dora died about 1922, John William returned to Lebanon for good and married Agnes C. Reilly / Fitzgibbon on November 27, 1923. He lived in Lebanon through the 1930 and 1940 censuses and died there on May 27, 1940 (death-index certificate #50627).",
-    "bio": "Born March 12, 1874, John William Allwein was still single in Lebanon in 1900. He married Dora Ethel Day between 1900 and 1904, lived in Toronto, Ohio, from 1904 to 1908, returned briefly to Lebanon by 1910, and lived again in Knox Township, Ohio, from 1914 to 1920. After Dora died about 1922 he returned to Lebanon, married Agnes C. Reilly / Fitzgibbon on November 27, 1923, and died in Lebanon on May 27, 1940.",
     "newFacts": [
       {
         "fact": "1900 census: still single at age 26 in Lebanon, living with sisters Mary G., Frances C., Margaret L., Martha R., and brother Lewis A. He married Dora Ethel Day between 1900 and 1904.",
@@ -78,7 +77,6 @@
     "branch": "paternal",
     "headline": "A Greene County daughter whose Richhill birthplace explains the Allweins' two Ohio chapters",
     "story": "Dora Ethel Day was born on August 31, 1876, in Richhill Township, Greene County, Pennsylvania — far southwestern Pennsylvania, about forty miles across the Ohio River from Toronto, Jefferson County, Ohio. That geography explains the couple's later Ohio connection. She was the daughter of William Albert Day and Mary L. Durbin, who had married on June 3, 1874, in Jacksonville, Pennsylvania, and lived in Richhill Township. Dora herself lived in Richhill Township in the 1880 and 1900 censuses.\n\nShe married John William Allwein between 1900 and 1904. From 1904 to 1908 they lived in Toronto, Ohio, where Alberta E. (August 22, 1904), Pauline M. (about 1907), and John Day Allwein (July 1, 1908) were born. The 1910 census finds the family temporarily back in Lebanon Ward 7. Between 1914 and 1920 they lived again in Knox Township, Jefferson County, Ohio, near Toronto. The 1920 census records Ohio-born daughters Dorothy M. (about 1914) and Ethel F. (about October 1915). Infant Josephine Margaret was born and died in Ohio in 1917.\n\nDora died about 1922. After her death John William returned to Lebanon for good and remarried in 1923.",
-    "bio": "Dora Ethel Day was born August 31, 1876, in Richhill Township, Greene County, Pennsylvania, the daughter of William Albert Day and Mary L. Durbin. She lived in Richhill in 1880 and 1900, married John William Allwein between 1900 and 1904, and raised children in Toronto and Knox Township, Ohio, with a 1910 interval in Lebanon. She died about 1922.",
     "newFacts": [
       {
         "fact": "Born August 31, 1876, in Richhill Township, Greene County, Pennsylvania; lived there in the 1880 and 1900 censuses; died about 1922.",
@@ -127,16 +125,17 @@
     "personId": "p-annie-mcginley",
     "name": "Annie (Annie E.) McGinley Allwein",
     "branch": "paternal",
-    "headline": "An Irish-Catholic thread woven into Lebanon County's German Allwein line",
-    "story": "Annie E. McGinley (1837–1890) married Henry Marion Allwein and became the mother of John William Allwein (born 1874). Her surname stands out immediately in a tree otherwise dominated by Pennsylvania German and Central European Catholic names: during the mid-19th century, Irish Catholic laborers and canal, railroad, and furnace workers settled in Lebanon County and worshipped side by side with German Catholics at St. Mary's Church in Lebanon.\n\nAnnie died in 1890 around age 53, four years before her husband Henry Marion.",
+    "headline": "Wife of Henry Marion Allwein and mother of John William; parents a FamilySearch dead end",
+    "story": "Annie E. McGinley was born on March 2, 1837, and died on September 2, 1890. She married Henry Marion Allwein (1836–1894) and was the mother of John William Allwein (1874–1940). She was also married to John McGinley.\n\nThe spouse and son links are verified in this dataset. FamilySearch is a dead end on her parents: none are attached.",
     "newFacts": [
       {
-        "fact": "Mid-19th-century Lebanon County's Catholic community at St. Mary's uniquely brought together older German-Catholic farm families (Allweins, Arnolds) and newly arrived Irish-Catholic railroad and ironworkers.",
-        "source": "Lebanon County Catholic parish history (St. Mary's, Lebanon)",
-        "certainty": "historical-context"
+        "fact": "Born March 2, 1837; died September 2, 1890; married Henry Marion Allwein; mother of John William Allwein; also married John McGinley. Parents not attached on FamilySearch.",
+        "source": "FamilySearch MSJT-6GS",
+        "url": "https://www.familysearch.org/tree/person/details/MSJT-6GS",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her parents, whether she was born in Ireland or Pennsylvania, and her exact marriage and burial records require checking the 1860–1880 US Censuses and St. Mary's parish registers."
+    "remainingMystery": "Her parents are a dead end on FamilySearch. Whether she was born in Ireland or Pennsylvania is still unstated in this record."
   },
   "p-william": {
     "personId": "p-william",
@@ -168,20 +167,20 @@
     "story": "While the Allweins were deeply Pennsylvania German, William Allwein's wife Mary 'Polly' Mars brought an English heritage into the family. The 1904 Biographical Annals of Lebanon County explicitly notes that William and Mary were 'of German and English descent, respectively,' and reveals that Mary was born in 1814 in the city of Lancaster, Pennsylvania.\n\nAfter marrying William around 1835, Polly spent more than six decades on the family farm in North Lebanon Township near Mount Zion, raising eleven children—nine to adulthood—and outliving her husband by thirteen years. A longtime member of St. Mary's Catholic Church, she died of general debility at her home near Mt. Zion on March 5, 1901, just shy of her 87th birthday, and was buried in St. Mary's Cemetery, Lebanon.",
     "newFacts": [
       {
-        "fact": "Contemporary 1904 Biographical Annals of Lebanon County (p. 358) states she was 'of English descent' and 'was born in 1814 in the city of Lancaster' (noting death March 4/5, 1901).",
-        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), p. 358",
-        "url": "https://archive.org/details/biographicalanna00jhbe",
-        "certainty": "primary"
+        "fact": "Born March 22, 1814; died March 5, 1901; married William Allwein, son of Philip Allwein and Barbara Frantz. Parents not identified.",
+        "source": "FamilySearch KHF7-73G",
+        "url": "https://www.familysearch.org/tree/person/details/KHF7-73G",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her Mars parents in Lancaster City and how she met William Allwein in the 1830s have not yet been traced in Lancaster County records."
+    "remainingMystery": "Her parents are a dead end on the current FamilySearch record."
   },
   "p-barbara-frantz": {
     "personId": "p-barbara-frantz",
     "name": "Barbara Frantz Allwein",
     "branch": "paternal",
     "headline": "Philip Allwein's first wife and mother of the paternal Allwein branch",
-    "story": "Born around 1783, Barbara Frantz married Lebanon County blacksmith and farmer Philip Allwein on March 25, 1804—the very spring Philip's father Conrad was buying land in Lebanon Township. For twenty-two years Barbara ran the bustling household beside Philip's busy blacksmith shop, bearing the older half of his fifteen children, including Luke's paternal ancestor William (born 1813) and Philip Jr. (born May 6, 1819 in North Lebanon Township).\n\nBarbara died in 1826 around age 43, leaving Philip with young children and leading to his 1827 remarriage to Elizabeth (Eck) Arentz—creating the two half-brother lines (William and Henry A.) that would reunite in Luke's parents 160 years later.",
+    "story": "Barbara Frantz was born on December 22, 1783, and died on April 28, 1826. She married Philip Allwein on March 25, 1804. Her parents were Heinrich Frantz Jr., a Revolutionary and 1812 veteran, and Maria Catharina Hahn.\n\nA caution stays on her page: FamilySearch lists a duplicate sibling Barbara Frantz born in 1783, and the places attached to the family mix Berks, Northampton, and Lebanon. She remains Philip's first wife and the mother of the paternal Allwein branch.",
     "newFacts": [
       {
         "fact": "Duane F. Alwin's History of the Allwein Family in America (Part IV) confirms her March 25, 1804 marriage to Philip Allwein; FamilySearch (M775-D6S) shows she was age 35 when son Philip Jr. was born on May 6, 1819 in North Lebanon Township.",
@@ -190,7 +189,7 @@
         "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her exact Frantz parents in Lebanon/Berks County and exact 1826 death date and burial plot require church-register or probate research."
+    "remainingMystery": "The duplicate 1783 Barbara Frantz sibling entry and the Berks/Northampton/Lebanon place mix still need a church-book reading."
   },
   "p-philip": {
     "personId": "p-philip",
@@ -198,7 +197,6 @@
     "branch": "both",
     "headline": "Bethel Township blacksmith-farmer whose 1850 homestead was the richest on census page 207B",
     "story": "Born on January 30, 1781, in Berks County to Revolutionary War militiaman Conrad Allwein and Catharine Weibel, Philip Allwein came to Lebanon County as a boy when his parents relocated there around 1785. He learned blacksmithing from John Arentz, a man in the family circle of his second wife, Elizabeth. The 1904 Biographical Annals of Lebanon County remembered, nearly half a century after his death, that 'Philip Allwein was one of the very early settlers of Lebanon county, and his little blacksmith shop was one of the busiest centers for miles around.'\n\nThe 1850 US Federal Census finds him five years before his death. Enumerated on October 16, 1850, in Bethel Township as Philip Alwine, age 69, he is listed as a Farmer — retired from the blacksmith shop — with $3,006 in real estate. That was the highest real-estate value of all seven households on page 207B, about 1.6 times the next farmer, Joseph Light at $1,911. On the adjacent pages 207A and 208A, larger landowners and millers sat higher still (Michael Rohr $6,570, miller Samuel Stoever $6,557, Josiah Light $3,546, Abraham Light $3,400), so Philip stood as a solid upper-tier yeoman landowner rather than the richest man in the township.\n\nThe same schedule records the household, all born in Pennsylvania: Elizabeth 46, Edward 22, Mary Ann 18 (in school), Elijah 16 (in school), Henry 12 (in school — the son later called Harry, Jake Falk's direct ancestor), 9-year-old twins Adam and Catharine (both in school), and Isabella 3, fathered when Philip was about 66.\n\nPhilip stands at the exact crossroads of Luke's family tree. With his first wife, Barbara Frantz (married 1804, died 1826), he fathered William Allwein, launching Luke's paternal Allwein line. After Barbara's death he married Elizabeth (Eck) Arentz in 1827, fathering Henry A. 'Harry' Allwein, launching Luke's maternal Allwein line. Chub Allwein and Jake Falk are half 4th cousins: both stand five generations down from Philip, one through Barbara Frantz and one through Elizabeth Arentz. Philip died in Bethel Township on December 18, 1855, at age 74.",
-    "bio": "Born on January 30, 1781, in Berks County to Revolutionary War militiaman Conrad Allwein and Catharine Weibel, Philip Allwein came to Lebanon County as a boy when his parents relocated there around 1785. He learned blacksmithing from John Arentz, of the family circle of his second wife Elizabeth, and became both a farmer and a renowned village blacksmith. The 1904 Biographical Annals of Lebanon County remembered that 'his little blacksmith shop was one of the busiest centers for miles around.'\n\nOn the 1850 census he appears as Philip Alwine, age 69, a Farmer with $3,006 in real estate — the highest value on Bethel Township page 207B. With first wife Barbara Frantz he fathered William; with second wife Elizabeth (Eck) Arentz he fathered Henry A. 'Harry.' Chub Allwein and Jake Falk are half 4th cousins, both five generations down from Philip. He died in Bethel on December 18, 1855.",
     "newFacts": [
       {
         "fact": "1904 Biographical Annals of Lebanon County records that 'his little blacksmith shop was one of the busiest centers for miles around' and names all 15 of his children.",
@@ -235,7 +233,7 @@
     "name": "Conrad Allwein",
     "branch": "both",
     "headline": "Married in a secret-era triple Catholic wedding at Sharp Mountain, Revolutionary militiaman, and 1804 Lebanon landowner",
-    "story": "Born on May 23, 1753, in Hereford Township, Berks County, to 1741 Palatine immigrant Hans Jacob Allwein and Catharina, Conrad Allwein came of age in Pennsylvania's small colonial Catholic community served by circuit-riding Jesuit priests from Goshenhoppen. On May 16, 1773, Conrad married Anna Catharine Weibel at Christian Henrich's house at Sharp Mountain ('Asperum Collem')—one of three Catholic couples married there on the same day by Father John Baptist de Ritter, because couples had to gather whenever a traveling priest rode through.\n\nDuring the American Revolution, Conrad served as a Private in Captain Shradle's Company of the Berks County Militia and took the Berks County Oath of Allegiance (SAR Patriot #P-102828). Around 1785 he moved his growing family west to Lebanon, where a newly verified June 8, 1804 Dauphin County deed (Book 1O, pp. 325–329) shows 'Conrad Alwein of Lebanon township, yeoman' purchasing a lot fronting Hill Street near the Borough of Lebanon for £100. Conrad and Catharine 'held strictly to the Catholic faith' and raised at least eleven children—whose eldest daughter Catherine married Hermanus Arnold in 1793, foreshadowing the Allwein-Arnold bond centuries later. Conrad died on May 12, 1816, and was buried in St. Mary's Cemetery, Lebanon.",
+    "story": "Born on May 23, 1753, in Hereford Township, Berks County, to 1741 Palatine immigrant Hans Jacob Allwein and Catharina, Conrad Allwein came of age in Pennsylvania's small colonial Catholic community served by circuit-riding Jesuit priests from Goshenhoppen. On May 16, 1773, Conrad married Anna Catharine Weibel at Christian Henrich's house at Sharp Mountain ('Asperum Collem')—one of three Catholic couples married there on the same day by Father John Baptist de Ritter, because couples had to gather whenever a traveling priest rode through.\n\nDuring the American Revolution, Conrad served as a Private in Captain Shradle's Company of the Berks County Militia and took the Berks County Oath of Allegiance (SAR Patriot #P-102828). Around 1785 he moved his growing family west to Lebanon, where a newly verified June 8, 1804 Dauphin County deed (Book 1O, pp. 325–329) shows 'Conrad Alwein of Lebanon township, yeoman' purchasing a lot fronting Hill Street near the Borough of Lebanon for £100. Conrad and Catharine 'held strictly to the Catholic faith' and raised at least eleven children—whose eldest daughter Catherine married Hermanus Arnold in 1793, foreshadowing the Allwein-Arnold bond centuries later. Conrad died on May 12, 1816, and was buried in St. Mary's Cemetery, Lebanon.\n\nConrad is now reached by three paths. Philip's two marriages already made Conrad a shared Allwein ancestor. His daughter Catharine, who married Hermanus Arnold about 1792, carries the same Conrad and Catharine Weibel couple into the Arnold and Seyfert lines. The fan chart therefore shows Conrad more than twice, always as one man.",
     "newFacts": [
       {
         "fact": "Married Catharine Weibel on May 16, 1773 by Father de Ritter at Christian Henrich's house at Sharp Mountain—one of three Catholic weddings held together during a traveling priest's visit.",
@@ -272,36 +270,30 @@
         "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her exact 1805 death date and burial location in Lebanon County have not been located in surviving church registers."
+    "remainingMystery": "Her parents are now identified as Valentine Weibel and Anna Maria Eck."
   },
   "p-hansjacob": {
     "personId": "p-hansjacob",
     "name": "Hans Jacob (Johannes Jacob) Allwein",
     "branch": "both",
     "headline": "Age 22 aboard the Palatine ship St. Andrew in 1741, later a Berks County Revolutionary War patriot",
-    "story": "On October 2, 1741, a 22-year-old German immigrant stepped onto the wharf at Philadelphia from the ship *St. Andrew*, commanded by Captain Charles Stedman, along with 262 Palatine passengers (103 men, 72 women, and 87 children). On the Provincial Council's original List 85 A, his name was written down simply as 'Hans Jacob Alwine | 22'—making him the founding immigrant ancestor of both of Luke's Allwein lines.\n\nHans Jacob made his way inland to Bern Township, Berks County, Pennsylvania, where he and his wife Catharina raised children including Maria Elisabeth (1742), Conrad (1753), and Catharine (1755). Nearly forty years after stepping off the *St. Andrew*, he supported the American Revolution by paying the 1779 Bern Township Supply Tax—earning official recognition as a Sons of the American Revolution Patriot (#P-327174). He died in Berks County shortly before October 22, 1781, when Letters of Administration were issued on his estate.",
+    "story": "Hans Jacob Allwein arrived on September 2, 1741, on the ship St. Andrew. The Philadelphia list was qualified on October 2, 1741, and names Hans Jacob Alwine, age 22. He was a shoemaker and held 100 acres in Bern Township, Berks County, in 1767. With Catharina he raised the children who became both of Luke's Allwein lines.\n\nFamilySearch attaches Leiden parents, Jacobus Joannes Allewijn and Catharina de Gunst. Those parents are not imported. They conflict with a Palatinate/Alsace origin, including a 1717 Fürfeld baptism of Jos. Jacob Aloenz, son of Johannes and Maria Elisabetha Aloenz. The dataset therefore still shows no European parents for Hans Jacob.",
     "newFacts": [
       {
-        "fact": "Original 1741 Philadelphia ship list visually verified from Strassburger & Hinke Vol. 1, List 85 A (pp. 303–305): 'Hans Jacob Alwine | 22' qualified Oct 2, 1741 aboard the St. Andrew (Capt. Charles Stedman) with 262 total Palatine passengers.",
-        "source": "Strassburger & Hinke, Pennsylvania German Pioneers (1934), Vol. 1, pp. 303–305",
-        "url": "https://archive.org/details/pennsylvaniagerm42stra",
-        "certainty": "primary"
-      },
-      {
-        "fact": "Verified Revolutionary War Patriotic Service (1779 Bern Township Supply Tax, Berks County, PA Archives 3rd Series Vol. 18, p. 199) and Berks County Letters of Administration dated Oct 22, 1781.",
-        "source": "SAR Patriot Research System #P-327174",
-        "url": "https://sarpatriots.sar.org/patriot/display/327174",
-        "certainty": "primary"
+        "fact": "Arrived September 2, 1741, on the St. Andrew; shoemaker with 100 acres in Bern Township in 1767. Leiden parents on FamilySearch are rejected as conflicting with the Fürfeld 1717 baptism evidence.",
+        "source": "FamilySearch LJL1-NZH",
+        "url": "https://www.familysearch.org/tree/person/details/LJL1-NZH",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "His exact German/Alsatian home village (variously claimed as Fürfeld in the Palatinate or Lorraine) and the full contents of his October 22, 1781 Berks County estate packet remain unverified in open records."
+    "remainingMystery": "European parents remain disputed. The Leiden Allewijn couple on FamilySearch is rejected here because it conflicts with the Fürfeld/Palatinate evidence."
   },
   "p-katrina": {
     "personId": "p-katrina",
     "name": "Catharina (Katrina) Allwein",
     "branch": "both",
     "headline": "Frontier wife and founding matriarch of the Berks County Allwein family",
-    "story": "Catharina (1720–1790) was the wife of 1741 *St. Andrew* immigrant Hans Jacob Allwein and the founding matriarch of the Allwein family in America. By 1742—just one year after Hans Jacob arrived in Philadelphia—she and Hans Jacob welcomed their daughter Maria Elisabeth, followed over the next decade by Conrad (1753) and Catharine (1755) on their Berks County homestead.\n\nAlthough later family trees on FamilySearch sometimes list her maiden name as 'Maria Catharina Von Hottenstein,' genealogist Duane F. Alwin cautioned that much early Allwein lore mixes fact with speculation; what is clear is that she weathered the colonial frontier, the French and Indian War era in Berks County, and the American Revolution, surviving Hans Jacob by nearly a decade until her death around 1790.",
+    "story": "Catharina was the wife of 1741 St. Andrew immigrant Hans Jacob Allwein. FamilySearch sometimes styles her Maria Catharina Von Hottenstein, but that surname is unsourced, and no parents are attached to her.\n\nShe remains the founding matriarch of both Allwein lines in this tree. The chronicle keeps the unsourced maiden name visible as a caution, not as a proven identity.",
     "newFacts": [
       {
         "fact": "Genealogist Duane F. Alwin's History of the Allwein Family in America (Ch. 1, Part I) highlights that while Catharina is well documented as Hans Jacob's wife and co-progenitor in Berks County, her European maiden surname ('Von Hottenstein' on FamilySearch) lacks contemporary primary proof.",
@@ -310,7 +302,7 @@
         "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her verified maiden name, whether she sailed with Hans Jacob aboard the St. Andrew in 1741 or married him in Pennsylvania, and her exact burial site in Berks County remain unproven."
+    "remainingMystery": "The Von Hottenstein surname remains unsourced, and no parents are attached."
   },
   "p-marjorie": {
     "personId": "p-marjorie",
@@ -347,42 +339,49 @@
     "personId": "p-grace-bright",
     "name": "Grace Odelia Bright Allwein",
     "branch": "maternal",
-    "headline": "Myerstown daughter who spent 52 years with Clem Allwein and anchored her family at St. Mary's",
-    "story": "Born in Myerstown, Lebanon County, on March 25, 1896, to Morris and Jennie Bright, Grace Odelia Bright married Lebanon railway express clerk Clement Henry Allwein in November 1916. Together they raised their family in Lebanon—including daughter Marjorie Ann (born 1920)—and marked their 50th wedding anniversary in November 1966.\n\nA faithful member of St. Mary's Catholic Church in Lebanon, Grace outlived Clem by twelve years. In her final years she moved to western Pennsylvania to live with her daughter in Greenville, Mercer County, where she died on December 3, 1981, at age 85 before being brought home to Lebanon for burial beside Clem in Holy Cross Cemetery.",
+    "headline": "Born in Myerstown in 1895, married Clem Allwein in 1916, died in Greenville in 1981",
+    "story": "Grace Odelia Bright was born on March 25, 1895, in Myerstown, Lebanon County, Pennsylvania, the daughter of Morris Bright and Jennie M. Lengle. She married Clement Henry Allwein on November 25, 1916, in Lebanon. She died on December 3, 1981, in Greenville, Mercer County, Pennsylvania.\n\nEarlier Find a Grave indexing gave 1896. Wave 3 corrects the birth year to 1895.",
     "newFacts": [
       {
-        "fact": "Her father Morris Bright is indexed on FamilySearch (LKHL-GKM) as born February 4, 1859 and died April 20, 1933.",
-        "source": "FamilySearch indexed profile for Morris Bright (LKHL-GKM)",
-        "url": "https://ancestors.familysearch.org/sw/LKHL-GKM/morris-bright-1859-1933",
-        "certainty": "secondary"
+        "fact": "Born March 25, 1895, Myerstown; married Clement Henry Allwein November 25, 1916, Lebanon; died December 3, 1981, Greenville, Mercer County.",
+        "source": "FamilySearch KH9X-X59",
+        "url": "https://www.familysearch.org/tree/person/details/KH9X-X59",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "Her mother Jennie's maiden name and the names of Grace's siblings in Myerstown remain in the 1900–1910 US Censuses behind a FamilySearch/Ancestry login."
+    "remainingMystery": "Her later Greenville household details remain secondary to the corrected vital dates."
   },
   "p-morris-bright": {
     "personId": "p-morris-bright",
     "name": "Morris Bright",
     "branch": "maternal",
-    "headline": "Myerstown patriarch (1859–1933) whose daughter Grace married into the Allwein line",
-    "story": "Morris Bright was a resident of Myerstown in eastern Lebanon County and the husband of Jennie Bright. Named in his daughter Grace Odelia (Bright) Allwein's 1981 obituary as 'the late Morris Bright' of Myerstown, he is indexed on FamilySearch (LKHL-GKM) as having been born on February 4, 1859, and dying on April 20, 1933, at age 74—living through Myerstown's transition from a quiet Union Canal and farming borough into a bustling railroad and manufacturing town.",
+    "headline": "Myerstown iron worker, buried at Union Cemetery",
+    "story": "Morris Bright was born on February 4, 1859, in Myerstown, and died on April 20, 1933, in Lebanon. He worked as an iron worker and was buried at Union Cemetery in Myerstown. He married Jennie M. Lengle on February 7, 1891. They were the parents of Grace Odelia Bright.",
     "newFacts": [
       {
-        "fact": "FamilySearch profile (LKHL-GKM) indexes Morris Bright's exact lifespan as February 4, 1859 – April 20, 1933 (pending primary census/death-certificate verification).",
-        "source": "FamilySearch indexed profile (LKHL-GKM)",
-        "url": "https://ancestors.familysearch.org/sw/LKHL-GKM/morris-bright-1859-1933",
+        "fact": "Born February 4, 1859, Myerstown; died April 20, 1933, Lebanon; iron worker; buried Union Cemetery, Myerstown; married Jennie M. Lengle February 7, 1891.",
+        "source": "FamilySearch LKHL-GKM",
+        "url": "https://www.familysearch.org/tree/person/details/LKHL-GKM",
         "certainty": "secondary"
       }
     ],
-    "remainingMystery": "His occupation, parents, and 1933 Pennsylvania death certificate (verifying the FamilySearch dates and his link to Jennie Bright) remain to be pulled from PHMC/Ancestry."
+    "remainingMystery": "His parents remain probable."
   },
   "p-jennie-bright": {
     "personId": "p-jennie-bright",
-    "name": "Jennie Bright",
+    "name": "Jennie M. Lengle (Bright)",
     "branch": "maternal",
-    "headline": "Myerstown mother of Grace Odelia Bright Allwein",
-    "story": "Jennie Bright was the wife of Morris Bright of Myerstown, Lebanon County, and the mother of Grace Odelia Bright (born March 25, 1896). Recorded simply as 'Jennie Bright' in Grace's 1981 obituary, she raised her family in Myerstown at the turn of the 20th century.",
-    "newFacts": [],
-    "remainingMystery": "Her maiden surname, birth and death dates, and parents are not on the open web and will come from the 1900/1910 US Censuses for Jackson Township/Myerstown and Grace's 1916 marriage license."
+    "headline": "Berks-born Lengle wife of Morris Bright",
+    "story": "Jennie M. Lengle, also Lengel, was born on January 4, 1864, in Berks County, and died on October 9, 1947, in Lebanon. She married Morris Bright on February 7, 1891, and was the mother of Grace Odelia Bright. Her maiden name, long missing from Grace's obituary, is now in the record.",
+    "newFacts": [
+      {
+        "fact": "Born January 4, 1864, Berks County; died October 9, 1947, Lebanon; married Morris Bright February 7, 1891.",
+        "source": "FamilySearch LWPG-B3W",
+        "url": "https://www.familysearch.org/tree/person/details/LWPG-B3W",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her parents remain probable."
   },
   "p-francis": {
     "personId": "p-francis",
@@ -470,17 +469,17 @@
     "personId": "p-catherine-lenich",
     "name": "Catherine A. \"Kate\" Lenich Allwein",
     "branch": "maternal",
-    "headline": "Matriarch of at least twelve Lebanon Allwein children over a 59-year marriage",
-    "story": "Catherine A. 'Kate' Lenich (1841–1926) married Henry A. 'Harry' Allwein on November 20, 1860, at around age nineteen. Over nearly six decades of marriage in Lebanon County, she bore and raised at least twelve children—including Francis Aloysius (1867), Agnes Cecelia (1870), and Clara Regina (1876). She outlived Harry by seven years, dying in 1926 around age 85.",
+    "headline": "Lived at 823 Mifflin Street; funeral at St. Mary Catholic in February 1926",
+    "story": "Catherine A. 'Kate' Lenich was born on July 3, 1841, and died on February 19, 1926. She married Henry A. 'Harry' Allwein (1837–1919). She lived at 823 Mifflin Street in Lebanon's Ward 5. Her funeral was held on February 23, 1926, at St. Mary Catholic Church.\n\nHer parents were Jonathan Lenich and Mary Elizabeth Eckenroth of Bethel Township and Lebanon.",
     "newFacts": [
       {
-        "fact": "Indexed FamilySearch profiles for daughters Agnes Cecelia (1870–1960) and Clara Regina (1876–1953) confirm the family resided in Lebanon, Lebanon County throughout the 1870s.",
-        "source": "FamilySearch indexed profiles (LZKD-S1N, LZKD-34M)",
-        "url": "https://ancestors.familysearch.org/en/LZKD-S1N/agnes-cecelia-allwein-1870-1960",
-        "certainty": "secondary"
+        "fact": "Born July 3, 1841; died February 19, 1926; lived at 823 Mifflin St., Lebanon Ward 5; funeral February 23, 1926, St. Mary Catholic; husband Henry A. Allwein.",
+        "source": "FamilySearch LZKD-988",
+        "url": "https://www.familysearch.org/tree/person/details/LZKD-988",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "Her Lenich parents, exact birth/death dates, and 1926 PA death certificate require Ancestry/FamilySearch access."
+    "remainingMystery": "The original Mifflin Street census images would add household detail."
   },
   "p-elizabeth-arentz": {
     "personId": "p-elizabeth-arentz",
@@ -507,7 +506,7 @@
         "certainty": "primary"
       }
     ],
-    "remainingMystery": "Clarifying whether Arentz was her birth surname (as WikiTree states) or a brief first marriage (as Find a Grave suggests) requires checking the original 1805 Goshenhoppen baptismal entry."
+    "remainingMystery": "The 1804 versus 1805 birth-year difference is narrowed toward March 4, 1805; the original baptism image is still the best check."
   },
   "p-cc-arnold": {
     "personId": "p-cc-arnold",
@@ -615,11 +614,11 @@
         "certainty": "primary"
       }
     ],
-    "remainingMystery": "Whether Moses's grandfather 'Herman Arnold' is the same Hermanus Arnold who married Conrad Allwein's daughter Catherine Alwein in 1793 remains to be verified in primary Berks/Lebanon records."
+    "remainingMystery": "The 1904 Annals already named Harmon Arnold as Moses's father. Wave 3 identifies that man as Harmonis Arnold, son of Hermanus Arnold and Catharine Allwein, daughter of Conrad Allwein."
   },
   "p-sarah-ann-arnold": {
     "personId": "p-sarah-ann-arnold",
-    "name": "Sarah Ann Arnold",
+    "name": "Sarah (Arnold) Arnold",
     "branch": "paternal-arnold",
     "headline": "Born an Arnold, wed Moses Arnold, and raised eight children on the 1831 South Lebanon brick homestead",
     "story": "Previously one of the most lightly documented ancestors on the tree, Sarah Ann Arnold is now confirmed by three separate contemporary biographies in the 1904 *Biographical Annals of Lebanon County*—those of her husband Moses (p. 765) and her sons William J. (p. 718) and Lorenzo H. (p. 719). All three confirm her maiden name was also **Arnold** ('Sarah [Arnold] Arnold'), reflecting how closely knit Lebanon County's historic Catholic Arnold clan was.\n\nSarah raised eight children on the 1831 brick homestead in South Lebanon Township—Isabella, Lorenzo, Sarah (who died at age 19), Augustus P., Catherine, William J., Moses J., and Jacob—and worshipped with her family at St. Mary's Catholic Church. Her husband's biography records that she died on **September 13, 1898**, at the age of sixty-seven (confirming a birth year of ~1831).",
@@ -631,7 +630,7 @@
         "certainty": "primary"
       }
     ],
-    "remainingMystery": "Which branch of the Lebanon County Arnold family her own parents belonged to requires checking her ~1852 marriage record or the 1850 US Census."
+    "remainingMystery": "Her parents are now identified as Jacob Arnold and Catharine Wolf, the same couple who were parents of Elizabeth Arnold Seyfert."
   },
   "p-marie-snyder": {
     "personId": "p-marie-snyder",
@@ -684,7 +683,7 @@
     "name": "Ambrose Vincent Seyfert",
     "branch": "paternal",
     "headline": "North Lebanon Township patriarch who passed away on Christmas Day 1927",
-    "story": "Born in North Lebanon Township on February 17, 1858—attributed on WikiTree to John Joseph Seyfert—Ambrose Vincent Seyfert spent his entire life in North Lebanon Township, Lebanon County. He married Isabella A. Arnold, forging yet another bond with Lebanon County's historic Arnold clan, and fathered Anna Elizabeth Seyfert (1881) and Charles Andrew Seyfert.\n\nTwo years after losing Isabella in April 1925, Ambrose died in Lebanon County on Christmas Day—December 25, 1927—at age 69, as verified in the official Pennsylvania State Archives 1927 Death Index (Certificate #115983).",
+    "story": "Born in North Lebanon Township on February 17, 1858, Ambrose Vincent Seyfert was the son of John Joseph Seyfert and Elizabeth Arnold. He spent his life in North Lebanon Township, married Isabella A. Arnold, and fathered Anna Elizabeth Seyfert and Charles Andrew Seyfert.\n\nElizabeth Arnold was a sister of Sarah Ann Arnold, Moses Arnold's wife, so Ambrose's household already sat inside the same Arnold cousin network as Luke's other paternal line. Ambrose died on Christmas Day, December 25, 1927.",
     "newFacts": [
       {
         "fact": "Official PA State Archives Death Index confirms death in Lebanon County on December 25, 1927 (Certificate #115983).",
@@ -692,7 +691,7 @@
         "certainty": "primary"
       }
     ],
-    "remainingMystery": "Pulling PA Death Certificate #115983 will name both of Ambrose's parents directly (proving John Joseph Seyfert and revealing Ambrose's mother's name) as well as his occupation."
+    "remainingMystery": "His occupation and the full text of death certificate #115983 remain useful, but both parents are now identified."
   },
   "p-isabella-arnold": {
     "personId": "p-isabella-arnold",
@@ -714,22 +713,17 @@
     "personId": "p-jj-seyfert",
     "name": "John Joseph Seyfert",
     "branch": "paternal",
-    "headline": "Born in October 1834—possibly the posthumous son of a Berks County Seifert who married an Arnold",
-    "story": "John Joseph Seyfert (October 10, 1834 – January 28, 1916) stands at the head of Luke's known Seyfert line, linked through WikiTree and MyHeritage family records as the father of Ambrose Vincent Seyfert (born 1858) and one other child. A tantalizing FamilySearch lead (LZVK-2WQ) points to a **Joseph Seifert (1806–1834)** born in Shartlesville, Bern Township, Berks County (son of Johannes Seyfert and Maria Magdalena Bergner) who married **Maria Anna 'Mary Ann' Arnold** and died in 1834—the very year John Joseph Seyfert was born!\n\nIf confirmed by primary records, that would trace the Seyferts along the exact same Berks County → Lebanon County corridor walked by the Allweins and Arnolds. John Joseph lived to age 81, dying in January 1916.",
+    "headline": "Verified father of Ambrose Seyfert, husband of Elizabeth Arnold",
+    "story": "John Joseph Seyfert was born on October 10, 1834, and died on January 28, 1916. Nine sources, including censuses, now link him to his son Ambrose Vincent Seyfert. He married Elizabeth Arnold, who was Ambrose's previously missing mother.\n\nHis own parents are placed as Joseph Seifert and Maria Anna Arnold. That further link is probable: Joseph died in March 1834, and John Joseph was born that October.",
     "newFacts": [
       {
-        "fact": "FamilySearch profile (LZVK-2WQ) identifies a potential father: Joseph Seifert (b. Feb 6, 1806, Shartlesville, Bern Twp, Berks Co., PA; d. 1834) who married Maria Anna 'Mary Ann' Arnold—matching the exact 1834 birth year of John Joseph Seyfert (needs primary verification).",
-        "source": "FamilySearch indexed profile (LZVK-2WQ) & MyHeritage index for John 'Joseph' Seyfert (1834–1916)",
-        "url": "https://ancestors.familysearch.org/en/LZVK-2WQ/joseph-seifert-1806-1834",
-        "certainty": "secondary"
-      },
-      {
-        "fact": "Negative check of the official 1916 PA Death Index under 'Seyfert' and 'Seifert' did not turn up John Joseph Seyfert—suggesting a variant spelling ('Syfert'/'Sifert') or an out-of-state death.",
-        "source": "PHMC Pennsylvania State Archives, 1916 Death Index (D-16 S.pdf)",
+        "fact": "Verified as Ambrose Vincent Seyfert's father by nine sources including censuses. Married Elizabeth Arnold. Lived October 10, 1834 – January 28, 1916.",
+        "source": "FamilySearch LZGD-BDJ",
+        "url": "https://www.familysearch.org/tree/person/details/LZGD-BDJ",
         "certainty": "primary"
       }
     ],
-    "remainingMystery": "Pulling son Ambrose Vincent Seyfert's 1927 PA Death Certificate (#115983) and the 1850–1880 US Censuses will confirm John Joseph's wife's name and whether he was indeed the posthumous son of Joseph Seifert & Mary Ann Arnold."
+    "remainingMystery": "Joseph Seifert as his father remains probable, not verified."
   },
   "p-jacob-falk": {
     "personId": "p-jacob-falk",
@@ -775,7 +769,6 @@
     "branch": "maternal",
     "headline": "From Csikóstőttős to Lebanon, a World War I veteran who died at the Milwaukee soldiers' home",
     "story": "John Falk was born János in Csikóstőttős, Baranya, Hungary, a Danube Swabian German-Catholic village in southern Hungary. FamilySearch gives his birth as September 15, 1891; his World War I draft card and the VA Master Index give September 15, 1892. He was the son of Henrik (Henry) Falk and Anna Maria Czarth, who had married in Csikóstőttős on February 10, 1885. He immigrated to the United States in 1903, around age 11 or 12.\n\nOn June 18, 1917, in Lebanon, Pennsylvania, he married 17-year-old Anna Bahsteter (Bachstadter). The marriage record names his parents as Henry Falk and Anna Zarht. The 1920 census, indexed as John Filk, finds him in Lebanon Ward 9: age 27, immigrated 1903, with wife Anna and son John age 1. He and Anna had two sons, John Joseph Falk Jr. (1918–1997) and Henry Frank Falk (1921–1982).\n\nAfter 1921 the marriage ended in divorce. Anna remarried Jacob John Fischer on August 21, 1928, in Lebanon. János is a confirmed World War I veteran on the VA Master Index. By the 1940 census he was living, divorced, at the National Home for Disabled Soldiers in Milwaukee, Wisconsin, and was recorded as born in Hungary. He died in Milwaukee on August 13, 1948. His obituary names his mother Anna, sisters Katherine Weiss and Caroline Bedes, and sons John Jr. and Henry. He is buried at Arlington Park Cemetery in Greenfield, Wisconsin.",
-    "bio": "John (János) Falk was born September 15, 1891 (FamilySearch) or September 15, 1892 (WWI draft card and VA Master Index) in Csikóstőttős, Baranya, Hungary, the son of Henrik Falk and Anna Maria Czarth. He immigrated in 1903, married Anna Bachstadter in Lebanon on June 18, 1917, and was the father of John Joseph Falk Jr. and Henry Frank Falk. After the marriage ended in divorce he lived as a World War I veteran at the National Home for Disabled Soldiers in Milwaukee, where he died on August 13, 1948, and was buried at Arlington Park Cemetery, Greenfield.",
     "newFacts": [
       {
         "fact": "Born September 15, 1891 (FamilySearch 96JS-2F3) or September 15, 1892 (WWI draft card ark:/61903/1:1:4QW6-LK3Z and VA Master Index ark:/61903/1:1:QPHG-R6GS) in Csikóstőttős, Baranya, Hungary.",
@@ -808,104 +801,81 @@
     "personId": "p-anna-bach",
     "name": "Anna (Bachstadter) Falk Fisher",
     "branch": "maternal",
-    "headline": "Ellis Island on November 24, 1912, a Lebanon marriage at 17, and a 1928 remarriage as Anna Fisher",
-    "story": "Anna Bachstadter was born on August 23, 1899, in Đulovac, Croatia-Slavonia, the daughter of Joseph Bachstädter and Terezija Hanich, who had married there on February 17, 1896. Seven children of that household were born in Đulovac between 1896 and 1906. Anna arrived at Ellis Island on November 24, 1912, with her parents and siblings. The family's youngest son, Peter Joseph Bahsteter, was born in Lebanon on August 18, 1913.\n\nOn June 18, 1917, at seventeen, Anna married János Falk in Lebanon. They had two sons, John Joseph Falk Jr. (1918–1997) and Henry Frank Falk (1921–1982). The marriage later ended in divorce. On August 21, 1928, Anna remarried Jacob John Fischer (1901–1969) in Lebanon; they had three more children, including Joseph Fisher. Henry's 1982 obituary still called her Anna Bahsteter Fisher.\n\nThe Pennsylvania Death Certificate Index records FISHER ANNA, Jackson Township, March 10, 1955, certificate #24205. Anna died as Anna Fisher in Jackson Township, Lebanon County.",
-    "bio": "Born August 23, 1899, in Đulovac, Anna Bachstadter arrived at Ellis Island on November 24, 1912, with her Danube Swabian family. She married János Falk in Lebanon on June 18, 1917, and was the mother of John Joseph Falk Jr. and Henry Frank Falk. After that marriage ended in divorce she remarried Jacob John Fischer on August 21, 1928, and died as Anna Fisher on March 10, 1955, in Jackson Township.",
+    "headline": "Arrived at Ellis Island at age 13 on the Ivernia with her mother, not with her father",
+    "story": "Born August 23, 1899, in Đulovac, Anna Bachstadter arrived at Ellis Island on November 24, 1912, aboard the SS Ivernia from Fiume, traveling with her mother Terezija. Anna was 13. The manifest named her uncle Janos Hanih as contact and her father as Jozsef Bachstetter. Joseph himself had immigrated alone in 1906.\n\nAnna married János Falk in Lebanon on June 18, 1917, and was the mother of John Joseph Falk Jr. and Henry Frank Falk. After that marriage ended in divorce she remarried Jacob John Fischer on August 21, 1928, and died as Anna Fisher on March 10, 1955, in Jackson Township.",
     "newFacts": [
       {
-        "fact": "Arrived at Ellis Island on November 24, 1912. Parents Joseph Bachstädter and Terezija Hanich; seven children of that household were born in Đulovac between 1896 and 1906; youngest son Peter Joseph Bahsteter was born in Lebanon on August 18, 1913.",
-        "source": "FamilySearch GMPC-MNY, GMB8-FR8, G9FX-5B6",
-        "url": "https://ancestors.familysearch.org/en/GMPC-MNY/anna-bachstadter-1899-1955",
-        "certainty": "secondary"
-      },
-      {
-        "fact": "Married János Falk on June 18, 1917, in Lebanon; sons John Joseph Falk Jr. (1918–1997) and Henry Frank Falk (1921–1982). After divorce she remarried Jacob John Fischer (1901–1969) on August 21, 1928, in Lebanon, and had three more children, including Joseph Fisher.",
-        "source": "FamilySearch marriage ark:/61903/1:1:VFMS-WNK; Fischer GMB8-F1F; Henry F. Falk obituary",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-WNK",
-        "certainty": "primary"
-      },
-      {
-        "fact": "Official PA State Archives 1955 Death Index: FISHER ANNA, Jackson Township, March 10, 1955, certificate #24205.",
-        "source": "PHMC Pennsylvania State Archives, 1955 Death Index",
+        "fact": "Arrived Ellis Island November 24, 1912, SS Ivernia from Fiume, age 13, with mother Terezija Hanich; father Joseph was not on the ship.",
+        "source": "FamilySearch GMPC-MNY",
+        "url": "https://www.familysearch.org/tree/person/details/GMPC-MNY",
         "certainty": "primary"
       }
     ],
-    "remainingMystery": "The original 1912 Ellis Island ship-manifest image and PA Death Certificate #24205 remain to be pulled."
+    "remainingMystery": "PA Death Certificate #24205 remains to be pulled."
   },
   "p-joseph-bach": {
     "personId": "p-joseph-bach",
     "name": "Joseph Bachstädter",
     "branch": "maternal",
-    "headline": "Born in Veszprém County, Hungary, married in Croatia, and led his whole family across the Atlantic to Lebanon in 1912",
-    "story": "Born on July 14, 1872, in the Danube Swabian village of **Nagyesztergár, Veszprém County, Hungary**, Joseph Bachstädter was the son of Joannes Bachstädter (then 48) and Maria Bauer (then 42). As a young man he moved south across the Drava River into Croatia-Slavonia—another region of the Austro-Hungarian Empire dotted with German-speaking Catholic farming villages—where he married Terezija Hanich in Đulovac on February 17, 1896. Their children, including Anna (1899) and Joseph Michael (1903), were born there.\n\nIn 1912, at age forty—just two years before World War I tore the Austro-Hungarian Empire apart—Joseph made the bold decision to bring Terezija and his children through Ellis Island to Lebanon, Pennsylvania, where central Pennsylvania's iron and steel mills offered industrial wages impossible to match in rural Slavonia. Their youngest son Peter was born in Lebanon in August 1913, and Joseph lived out his remaining twenty-eight years in Lebanon, dying on **February 26, 1940**, at age 67.",
+    "headline": "Immigrated alone in 1906 on the Kronprinz Wilhelm, six years before Terezija and Anna",
+    "story": "Joseph Bachstädter was born on July 14, 1872, at Nagyesztergár in Veszprém County, Hungary, and died on February 26, 1940, in Lebanon, Pennsylvania. He was buried at St. Gertrude's Cemetery. He married Terezija Hanich on February 17, 1896, at Đulovac.\n\nHe was not on the 1912 Ivernia. He immigrated alone six years earlier, arriving at Ellis Island on April 4, 1906, aboard the SS Kronprinz Wilhelm from Bremen, as Josef Baksteter, age 32, last residence Đurđenovac, written Dvur, Croatia. Terezija and daughter Anna followed on November 24, 1912.",
     "newFacts": [
       {
-        "fact": "FamilySearch profile (GMB8-FR8) reveals his exact death date—February 26, 1940—confirms his parents Joannes Bachstädter (age 48) and Maria Bauer (age 42) in Nagyesztergár, Veszprém, Hungary, and confirms his Feb 17, 1896 marriage to Terezija Hanich in Đulovac.",
-        "source": "FamilySearch indexed profile (GMB8-FR8)",
-        "url": "https://ancestors.familysearch.org/no/GMB8-FR8/joseph-bachst%C3%A4dter-1872-1940",
-        "certainty": "secondary"
-      },
-      {
-        "fact": "FamilySearch also indexes son Joseph Michael Bahsteter (1903–1981, GMB8-JN2), showing how the family's German surname was Americanized to 'Bahsteter' in Pennsylvania.",
-        "source": "FamilySearch indexed profile (GMB8-JN2)",
-        "url": "https://ancestors.familysearch.org/nl/GMB8-JN2/joseph-michael-bahsteter-1903-1981",
-        "certainty": "secondary"
+        "fact": "Arrived Ellis Island April 4, 1906, SS Kronprinz Wilhelm from Bremen, as Josef Baksteter, age 32, last residence Đurđenovac / Dvur, Croatia. Died February 26, 1940, Lebanon; buried St. Gertrude's Cemetery.",
+        "source": "FamilySearch GMB8-FR8",
+        "url": "https://www.familysearch.org/tree/person/details/GMB8-FR8",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "His 1912 Ellis Island ship manifest, 1920/1930 US Census occupation in Lebanon, and 1940 PA death certificate (under Bachstadter/Bahsteter) remain to be pulled."
+    "remainingMystery": "His 1920/1930 Lebanon census occupation and 1940 death certificate remain useful follow-up images."
   },
   "p-terezija": {
     "personId": "p-terezija",
     "name": "Terezija Hanich Bachstädter",
     "branch": "maternal",
-    "headline": "She crossed the Atlantic at 36 with her children, bore a son in Lebanon in 1913, and lived to age 86",
-    "story": "Born on June 24, 1876, in the Austro-Hungarian Empire (indexed on FamilySearch under the Croatian-spelled given name Terezija and German-origin surname Hanich), she married Joseph Bachstädter on February 17, 1896, in Đulovac, Croatia-Slavonia, at age nineteen. Over the next sixteen years she bore Anna (1899), Joseph Michael (1903), and their siblings in Đulovac before packing up her household to sail to America in 1912.\n\nJust a year after arriving through Ellis Island, Terezija gave birth to her youngest child, Peter, in Lebanon, Pennsylvania, in August 1913. She outlived Joseph by twenty-two years—and tragically outlived her daughter Anna by seven—passing away on June 26, 1962, two days after her 86th birthday.",
+    "headline": "Arrived at Ellis Island on the Ivernia, November 24, 1912, with daughter Anna",
+    "story": "Terezija Hanich was born on June 24, 1876, at Đulovac, Croatia, and died on June 26, 1962, in Myerstown, Pennsylvania. She married Joseph Bachstädter on February 17, 1896, at Đulovac.\n\nShe was not traveling with Joseph in 1912. She arrived at Ellis Island on November 24, 1912, aboard the SS Ivernia from Fiume, with daughter Anna, then 13. The manifest contact was her brother Janos Hanih; her husband was listed as Jozsef Bachstetter. Joseph had already come alone in 1906.",
     "newFacts": [
       {
-        "fact": "FamilySearch profile (GMPS-KKQ) confirms her lifespan as June 24, 1876 – June 26, 1962, and her February 17, 1896 marriage to Joseph Bachstädter in Đulovac.",
-        "source": "FamilySearch indexed profile (GMPS-KKQ)",
-        "url": "https://ancestors.familysearch.org/tl/GMPS-KKQ/terezija-hanich-1876-1962",
-        "certainty": "secondary"
+        "fact": "Arrived Ellis Island November 24, 1912, aboard SS Ivernia from Fiume, with daughter Anna age 13; contact brother Janos Hanih; husband listed as Jozsef Bachstetter. Born June 24, 1876, Đulovac; died June 26, 1962, Myerstown.",
+        "source": "FamilySearch GMPS-KKQ",
+        "url": "https://www.familysearch.org/tree/person/details/GMPS-KKQ",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "Her exact birthplace in Croatia/Hungary, her Hanich parents, and her 1962 PA death certificate (likely indexed under Bahsteter/Bachstadter) await FamilySearch/PHMC lookup."
+    "remainingMystery": "Her Hanich parents remain a probable dead end."
   },
   "p-joannes-bach": {
     "personId": "p-joannes-bach",
     "name": "Joannes Bachstädter",
     "branch": "maternal",
-    "headline": "Born around 1824 in Hungary's Bakony hills—patriarch of the Danube Swabian Bachstädter line",
-    "story": "Joannes (Johann) Bachstädter lived in **Nagyesztergár**, a small Catholic village in the Bakony hills of Veszprém County, western Hungary—a region resettled in the 18th century by German Catholic 'Danube Swabian' colonists invited by the Habsburg crown after the Ottoman retreat. FamilySearch's index of his son Joseph's July 14, 1872 baptism notes that Joannes was **48 years old** at Joseph's birth, placing Joannes's own birth around **1824**—nearly two centuries ago, during the era of the Austrian Empire.",
+    "headline": "Nagyesztergár Bachstädter who died in Đulovac, with 34 sources",
+    "story": "Joannes Bachstädter was born on May 16, 1824, at Nagyesztergár, and died on October 15, 1883, at Đulovac. FamilySearch attaches 34 sources. He and Maria Bauer were the parents of Joseph Bachstädter. The earlier probable status is lifted.",
     "newFacts": [
       {
-        "fact": "FamilySearch profile for son Joseph Bachstädter (GMB8-FR8) states Joannes was age 48 when Joseph was born on July 14, 1872 in Nagyesztergár, Veszprém County, Hungary—placing Joannes's birth around 1824.",
-        "source": "FamilySearch indexed profile (GMB8-FR8)",
-        "url": "https://ancestors.familysearch.org/nl/GMB8-FR8/joseph-bachst%C3%A4dter-1872-1940",
+        "fact": "Born May 16, 1824, Nagyesztergár; died October 15, 1883, Đulovac; 34 sources.",
+        "source": "FamilySearch GML7-Y94",
+        "url": "https://www.familysearch.org/tree/person/details/GML7-Y94",
         "certainty": "secondary"
-      },
-      {
-        "fact": "Nagyesztergár in Veszprém County was a historic Danube Swabian (ethnic German Catholic) settlement in the Bakony Mountains of western Hungary, explaining why the family bore German surnames (Bachstädter, Bauer, Hanich) while living in Hungary and Croatia.",
-        "source": "Regional history of Veszprém County Danube Swabians",
-        "certainty": "historical-context"
       }
     ],
-    "remainingMystery": "Pulling the actual 1872 Nagyesztergár Catholic baptismal register image on FamilySearch (free login) will confirm Joannes's occupation, exact birth/death dates, and parents."
+    "remainingMystery": "Parish-register images would still be welcome, but the person and parent link are now verified."
   },
   "p-maria-bauer": {
     "personId": "p-maria-bauer",
     "name": "Maria Bauer Bachstädter",
     "branch": "maternal",
-    "headline": "Born around 1830 in western Hungary, mother of emigrant Joseph Bachstädter",
-    "story": "Maria Bauer was the wife of Joannes Bachstädter in the Danube Swabian Catholic village of Nagyesztergár, Veszprém County, Hungary. According to FamilySearch's index of her son Joseph's birth on July 14, 1872, Maria was **42 years old** when Joseph was born—placing her birth around **1830** and suggesting Joseph may have been one of the youngest of several children raised in rural Veszprém County.",
+    "headline": "Zirc-born Bauer wife of Joannes, died in Đulovac, with 22 sources",
+    "story": "Maria Bauer was born on December 29, 1829, at Zirc, and died on January 3, 1890, at Đulovac. FamilySearch attaches 22 sources. She was Joseph Bachstädter's mother. The earlier probable status is lifted.",
     "newFacts": [
       {
-        "fact": "FamilySearch profile for son Joseph Bachstädter (GMB8-FR8) records Maria Bauer as age 42 at Joseph's July 14, 1872 birth in Nagyesztergár, placing her birth around 1830.",
-        "source": "FamilySearch indexed profile (GMB8-FR8)",
-        "url": "https://ancestors.familysearch.org/nl/GMB8-FR8/joseph-bachst%C3%A4dter-1872-1940",
+        "fact": "Born December 29, 1829, Zirc; died January 3, 1890, Đulovac; 22 sources.",
+        "source": "FamilySearch GMLW-498",
+        "url": "https://www.familysearch.org/tree/person/details/GMLW-498",
         "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her exact birth, marriage, and death dates and Bauer parents sit in the digitized Nagyesztergár Catholic parish registers behind a free FamilySearch login."
+    "remainingMystery": "Parish-register images would still be welcome, but the person and parent link are now verified."
   },
   "p-guy-a-hartman": {
     "personId": "p-guy-a-hartman",
@@ -982,69 +952,67 @@
   },
   "p-joseph-kovach": {
     "personId": "p-joseph-kovach",
-    "name": "Joseph Kovach",
+    "name": "Joseph A. Kovach Sr.",
     "branch": "paternal-arnold",
-    "headline": "Father of Mary Kovach, named in her 2004 Lebanon obituary",
-    "story": "Joseph Kovach is known in this chronicle because his daughter Mary remembered him in print. The Patriot-News of Harrisburg, April 16, 2004, said Mary M. Kovach Arnold was \"the daughter of the late Joseph and Mary Gomboz Kovach.\" By that spring both parents were dead.\n\nMary was born in Pocahontas, West Virginia, on December 1, 1912, so Joseph and Mary Gomboz were already tied to that coal-country town by then. The saved record does not give Joseph's birthplace, immigration date, occupation, or the date of his death. Those pages are still unwritten.",
+    "headline": "Hungarian immigrant whose daughter Mary was born in Pocahontas, West Virginia",
+    "story": "Joseph A. Kovach Sr. was born on January 6, 1885, in Hungary, and died on October 21, 1960, in North Cornwall Township, Lebanon County. FamilySearch records immigration in 1897 or 1907. He and Mary Gomboz were the parents of Mary M. Kovach, born in Pocahontas, West Virginia, in 1912.\n\nThe 1920 census finds the household in Fallowfield Township, Washington County, Pennsylvania. The 1930 census finds them in North Cornwall Township, Lebanon County. That path — Hungary, the West Virginia coal country, western Pennsylvania, then Lebanon — is the Kovach migration in this tree.",
     "newFacts": [
       {
-        "fact": "Named as the father of Mary M. Kovach Arnold in her April 16, 2004 Patriot-News obituary.",
-        "source": "The Patriot-News (Harrisburg, PA), April 16, 2004",
-        "url": "https://obits.pennlive.com/us/obituaries/pennlive/name/mary-arnold-obituary?id=15649494",
-        "certainty": "primary"
+        "fact": "Born January 6, 1885, Hungary; died October 21, 1960, North Cornwall Township; immigrated 1897/1907; 1920 Fallowfield Township; 1930 North Cornwall Township.",
+        "source": "FamilySearch LR3B-DR3",
+        "url": "https://www.familysearch.org/tree/person/details/LR3B-DR3",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Joseph Kovach's birthplace, immigration, occupation, marriage record, and death details have not yet been recovered."
+    "remainingMystery": "The exact ship and the 1897 versus 1907 immigration year remain to be pinned to a manifest."
   },
   "p-mary-gomboz": {
     "personId": "p-mary-gomboz",
     "name": "Mary Gomboz Kovach",
     "branch": "paternal-arnold",
-    "headline": "Mother of Mary Kovach Arnold, remembered by her maiden name Gomboz",
-    "story": "Mary Gomboz was the wife of Joseph Kovach and the mother of Mary M. Kovach Arnold. The 2004 Patriot-News notice names \"the late Joseph and Mary Gomboz Kovach,\" preserving her maiden name in the public record.\n\nNo birth, death, or immigration details for Mary Gomboz appear in the saved research. She is here because a daughter's obituary named her, not because a fuller life has yet been recovered.",
+    "headline": "Hungarian-born mother of Mary Kovach Arnold, later of Lancaster",
+    "story": "Mary Gomboz was born on July 8, 1882, in Hungary, and died on May 12, 1953, in Lancaster, Pennsylvania. FamilySearch records immigration in 1908 or 1912. She was the wife of Joseph A. Kovach Sr. and the mother of Mary M. Kovach, born in Pocahontas, West Virginia.\n\nThe 1920 census places the family in Fallowfield Township, Washington County, and the 1930 census in North Cornwall Township, Lebanon County.",
     "newFacts": [
       {
-        "fact": "Named as the mother of Mary M. Kovach Arnold, with maiden name Gomboz, in the April 16, 2004 Patriot-News obituary.",
-        "source": "The Patriot-News (Harrisburg, PA), April 16, 2004",
-        "url": "https://obits.pennlive.com/us/obituaries/pennlive/name/mary-arnold-obituary?id=15649494",
-        "certainty": "primary"
+        "fact": "Born July 8, 1882, Hungary; died May 12, 1953, Lancaster; immigrated 1908/1912.",
+        "source": "FamilySearch LR3B-8PL",
+        "url": "https://www.familysearch.org/tree/person/details/LR3B-8PL",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Mary Gomboz Kovach's birthplace, dates, and immigration details remain unknown."
+    "remainingMystery": "The exact ship and the 1908 versus 1912 immigration year remain to be pinned to a manifest."
   },
   "p-henrik-falk": {
     "personId": "p-henrik-falk",
     "name": "Henrik (Henry) Falk",
     "branch": "maternal",
-    "headline": "Csikóstőttős patriarch who married Anna Maria Czarth in 1885 and fathered János",
-    "story": "Henrik (Henry) Falk was born in 1862 and died in 1939. On February 10, 1885, he married Anna Maria Czarth in Csikóstőttős, Baranya, Hungary, a Danube Swabian German-Catholic village. Their children included Henrik (1885–1885), Henrik (1887–deceased), János (1891/1892–1948), Katalin 'Katherine' (1894–deceased, later Weiss), Anna Maria (1897–1943), Margit (1903–1955), and Caroline (later Bedes).\n\nJános's 1917 Lebanon marriage record names the parents as Henry Falk and Anna Zarht. János's 1948 Milwaukee obituary still names mother Anna and sisters Katherine Weiss and Caroline Bedes. Henrik is Luke's maternal 3× great-grandfather, Ahnentafel 48.",
-    "bio": "Henrik (Henry) Falk (1862–1939) married Anna Maria Czarth on February 10, 1885, in Csikóstőttős, Baranya, Hungary. They were the parents of János Falk and his siblings.",
+    "headline": "Csikóstőttős Falk who immigrated in 1905 and died in Milwaukee in 1939",
+    "story": "Henrik Falk was born on November 30, 1862, at Csikóstőttős in Baranya, and was baptized at Mágocs. He married Anna Maria Czarth on February 10, 1885, at Csikóstőttős. Both Henrik and Anna Maria immigrated from Hungary to the United States in 1905. The 1920 census finds them in Franklin, Milwaukee County, Wisconsin.\n\nHenrik died on January 5, 1939, in Milwaukee and was buried in Greenfield, Wisconsin. Their son János had gone earlier, in 1903, and later died in Milwaukee as well. Henrik is Luke's maternal 3× great-grandfather.",
     "newFacts": [
       {
-        "fact": "Married Anna Maria Czarth on February 10, 1885, in Csikóstőttős. Children: Henrik (1885–1885), Henrik (1887–dec), János (1891/1892–1948), Katalin (1894–dec, later Weiss), Anna Maria (1897–1943), Margit (1903–1955), and Caroline (later Bedes).",
-        "source": "FamilySearch GMB6-FYW and LHZL-R21; 1917 marriage ark:/61903/1:1:VFMS-WNK",
+        "fact": "Born November 30, 1862, Csikóstőttős, baptized Mágocs; married Anna Maria Czarth February 10, 1885; immigrated 1905; 1920 census Franklin, Milwaukee County; died January 5, 1939, Milwaukee; buried Greenfield, Wisconsin.",
+        "source": "FamilySearch GMB6-FYW",
         "url": "https://www.familysearch.org/tree/person/details/GMB6-FYW",
-        "certainty": "secondary"
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "The original Csikóstőttős parish registers for Henrik's birth, marriage, and death remain to be pulled as images."
+    "remainingMystery": "The original Csikóstőttős and Mágocs parish images remain to be pulled into this archive."
   },
   "p-anna-czarth": {
     "personId": "p-anna-czarth",
     "name": "Anna Maria Czarth",
     "branch": "maternal",
-    "headline": "Csikóstőttős mother of János Falk, named Anna Zarht on his 1917 Lebanon marriage record",
-    "story": "Anna Maria Czarth was born in 1867. FamilySearch records her as deceased; the death year is not given in this verified record. She married Henrik (Henry) Falk on February 10, 1885, in Csikóstőttős, Baranya, Hungary. The 1917 Lebanon marriage record of their son János spells her surname Zarht.\n\nShe was the mother of Henrik (1885–1885), Henrik (1887–deceased), János (1891/1892–1948), Katalin 'Katherine' (later Weiss), Anna Maria (1897–1943), Margit (1903–1955), and Caroline (later Bedes). János's 1948 Milwaukee obituary names his mother Anna. She is Luke's maternal 3× great-grandmother, Ahnentafel 49.",
-    "bio": "Anna Maria Czarth (1867–Deceased) married Henrik Falk on February 10, 1885, in Csikóstőttős. She was the mother of János Falk. The 1917 marriage record spells the surname Zarht.",
+    "headline": "Immigrated with Henrik in 1905; still living when he died in 1939",
+    "story": "Anna Maria Czarth was born on November 20, 1867, at Csikóstőttős. She married Henrik Falk on February 10, 1885, in the same village. Both immigrated from Hungary to the United States in 1905, and the 1920 census finds them in Franklin, Milwaukee County, Wisconsin.\n\nShe was still alive when Henrik died in January 1939; his obituary names her. Her own death date is not in this verified record. The 1917 Lebanon marriage of their son János spells her surname Zarht.",
     "newFacts": [
       {
-        "fact": "Married Henrik Falk on February 10, 1885, in Csikóstőttős. Named Anna Zarht as János Falk's mother on the 1917 Lebanon marriage record; named Anna as his mother in the 1948 Milwaukee obituary.",
-        "source": "FamilySearch LHZL-R21; marriage ark:/61903/1:1:VFMS-WNK; obituary ark:/61903/1:1:Q5S8-FLZJ",
+        "fact": "Born November 20, 1867, Csikóstőttős; immigrated 1905; 1920 census Franklin, Milwaukee County; still alive in Henrik Falk's 1939 obituary.",
+        "source": "FamilySearch LHZL-R21",
         "url": "https://www.familysearch.org/tree/person/details/LHZL-R21",
         "certainty": "primary"
       }
     ],
-    "remainingMystery": "Her exact death date and place, and the original Csikóstőttős parish entries, remain to be pulled."
+    "remainingMystery": "Her death date and place after 1939 remain to be found."
   },
   "p-william-day": {
     "personId": "p-william-day",
@@ -1052,7 +1020,6 @@
     "branch": "paternal",
     "headline": "Richhill Township farmer who married Mary L. Durbin in Jacksonville in 1874",
     "story": "William Albert Day was born in 1851 and died in 1913. On June 3, 1874, he married Mary L. Durbin in Jacksonville, Pennsylvania. They lived in Richhill Township, Greene County, in the far southwest of the state. Their daughter Dora Ethel Day was born there on August 31, 1876, and appears in the Richhill households of the 1880 and 1900 censuses.\n\nWilliam is Luke's paternal 3× great-grandfather, Ahnentafel 34. His Greene County home sat about forty miles from Toronto, Ohio, the river town where Dora later raised children with John William Allwein.",
-    "bio": "William Albert Day (1851–1913) married Mary L. Durbin on June 3, 1874, in Jacksonville, Pennsylvania, and lived in Richhill Township, Greene County. He was the father of Dora Ethel Day.",
     "newFacts": [
       {
         "fact": "Married Mary L. Durbin on June 3, 1874, in Jacksonville, PA; lived in Richhill Township, Greene County. Father of Dora Ethel Day, born there August 31, 1876.",
@@ -1061,7 +1028,7 @@
         "certainty": "secondary"
       }
     ],
-    "remainingMystery": "His occupation details, burial place, and the original Greene County marriage and death records remain to be pulled as images."
+    "remainingMystery": "His parents are now identified; occupation and burial images remain useful."
   },
   "p-mary-durbin": {
     "personId": "p-mary-durbin",
@@ -1069,7 +1036,6 @@
     "branch": "paternal",
     "headline": "Greene County mother of Dora Ethel Day, married in Jacksonville in 1874",
     "story": "Mary L. Durbin was born in 1856 and died in 1914. She married William Albert Day on June 3, 1874, in Jacksonville, Pennsylvania, and lived with him in Richhill Township, Greene County. Their daughter Dora Ethel Day was born in Richhill on August 31, 1876.\n\nMary is Luke's paternal 3× great-grandmother, Ahnentafel 35.",
-    "bio": "Mary L. Durbin (1856–1914) married William Albert Day on June 3, 1874, in Jacksonville, Pennsylvania, and lived in Richhill Township, Greene County. She was the mother of Dora Ethel Day.",
     "newFacts": [
       {
         "fact": "Married William Albert Day on June 3, 1874, in Jacksonville, PA; lived in Richhill Township. Mother of Dora Ethel Day.",
@@ -1078,6 +1044,2114 @@
         "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her parents, exact birthplace, and burial place remain to be confirmed from Greene County records."
+    "remainingMystery": "Her parents are now identified."
+  },
+  "p-john-george-onofrey": {
+    "personId": "p-john-george-onofrey",
+    "name": "John George Onofrey",
+    "branch": "maternal-hartman",
+    "headline": "Austrian immigrant who settled in Pennsylvania and fathered Helen C. Onofrey",
+    "story": "John George Onofrey was born on July 3, 1863, in Austria, and died on July 18, 1943, in Lancaster, Pennsylvania. FamilySearch records his immigration in 1881 or 1885. He married Mary Carolyn Balshai on July 21, 1887, in Northampton, Pennsylvania, and they were the parents of Helen C. Onofrey, Luke's maternal great-grandmother.\n\nHis household belongs to the late-nineteenth-century Austrian Catholic migration into eastern Pennsylvania mill and parish towns. The verified parent link places Helen's Onofrey family on that immigrant road rather than as an undocumented Lebanon surname.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 9Z3S-DHY is the Wave 3 index for John George Onofrey.",
+        "source": "FamilySearch 9Z3S-DHY",
+        "url": "https://www.familysearch.org/tree/person/details/9Z3S-DHY",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born July 3, 1863, in Austria; died July 18, 1943, in Lancaster, Pennsylvania; immigrated 1881/1885; married Mary Carolyn Balshai on July 21, 1887, in Northampton, Pennsylvania.",
+        "source": "FamilySearch 9Z3S-DHY",
+        "url": "https://www.familysearch.org/tree/person/details/9Z3S-DHY",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-balshai": {
+    "personId": "p-mary-balshai",
+    "name": "Mary Carolyn Balshai",
+    "branch": "maternal-hartman",
+    "headline": "Austrian-born mother of Helen Onofrey, later of Lebanon",
+    "story": "Mary Carolyn Balshai was born in 1864 in Austria and died in 1938 in Lebanon, Pennsylvania. FamilySearch places her immigration between 1885 and 1890. She married John George Onofrey on July 21, 1887, in Northampton, Pennsylvania, and was the mother of Helen C. Onofrey.\n\nHer later residence in Lebanon ties the Onofrey household to the same city where Helen married Guy Aloysius Hartman in 1929.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 9Z3S-DHB is the Wave 3 index for Mary Carolyn Balshai.",
+        "source": "FamilySearch 9Z3S-DHB",
+        "url": "https://www.familysearch.org/tree/person/details/9Z3S-DHB",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born 1864 in Austria; died 1938 in Lebanon, Pennsylvania; immigrated 1885–1890; married John George Onofrey on July 21, 1887.",
+        "source": "FamilySearch 9Z3S-DHB",
+        "url": "https://www.familysearch.org/tree/person/details/9Z3S-DHB",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-michael-snyder": {
+    "personId": "p-michael-snyder",
+    "name": "Michael B. Snyder",
+    "branch": "paternal",
+    "headline": "North Lebanon farmer and father of William John Snyder",
+    "story": "Michael B. Snyder was born on April 24, 1851, in Pennsylvania, and died on May 27, 1940. He farmed in North Lebanon Township and was the father of William John Snyder, who married Anna Elizabeth Seyfert in 1900.\n\nThe verified parent link closes a long-standing Snyder brick wall: William's 1952 death certificate and the surrounding censuses now sit behind a named North Lebanon farming household rather than an unknown couple.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 966Q-HDT is the Wave 3 index for Michael B. Snyder.",
+        "source": "FamilySearch 966Q-HDT",
+        "url": "https://www.familysearch.org/tree/person/details/966Q-HDT",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born April 24, 1851, in Pennsylvania; died May 27, 1940; North Lebanon farmer and father of William John Snyder.",
+        "source": "FamilySearch 966Q-HDT",
+        "url": "https://www.familysearch.org/tree/person/details/966Q-HDT",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-kate-smith": {
+    "personId": "p-kate-smith",
+    "name": "Kate Alice Smith",
+    "branch": "paternal",
+    "headline": "Lebanon mother of William John Snyder, who died in 1902",
+    "story": "Kate Alice Smith was born on February 24, 1860, and died on August 24, 1902, in Lebanon, Pennsylvania. She was the wife of Michael B. Snyder and the mother of William John Snyder.\n\nShe died when William was twenty-two, two years after his marriage to Anna Elizabeth Seyfert. Her dates give the Snyder household a documented mother as well as a farmer father.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 966Q-HDB is the Wave 3 index for Kate Alice Smith.",
+        "source": "FamilySearch 966Q-HDB",
+        "url": "https://www.familysearch.org/tree/person/details/966Q-HDB",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born February 24, 1860; died August 24, 1902, in Lebanon; wife of Michael B. Snyder and mother of William John Snyder.",
+        "source": "FamilySearch 966Q-HDB",
+        "url": "https://www.familysearch.org/tree/person/details/966Q-HDB",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-joseph-snyder": {
+    "personId": "p-joseph-snyder",
+    "name": "Joseph Snyder",
+    "branch": "paternal",
+    "headline": "German-born Snyder grandfather, linked as probable rather than proven",
+    "story": "Joseph Snyder was born on March 11, 1811, in Germany, and died on September 3, 1901, in Lebanon, Pennsylvania. FamilySearch places him as the father of Michael B. Snyder and the husband of Elizabeth Seifert.\n\nThat grandparent link is marked probable. The German birth and Lebanon death are recorded, but the parent-child chain still needs a primary baptism, census, or probate image before it can be treated as verified.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L51X-NXB is the Wave 3 index for Joseph Snyder.",
+        "source": "FamilySearch L51X-NXB",
+        "url": "https://www.familysearch.org/tree/person/details/L51X-NXB",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "A Lebanon baptism, census household, or probate file is still needed to prove that Joseph Snyder and Elizabeth Seifert were Michael B. Snyder's parents."
+  },
+  "p-elizabeth-seifert": {
+    "personId": "p-elizabeth-seifert",
+    "name": "Elizabeth Seifert",
+    "branch": "paternal",
+    "headline": "Pennsylvania Seifert wife of Joseph Snyder, with a Lebanon will lead",
+    "story": "Elizabeth Seifert was born on November 27, 1815, in Pennsylvania, and died on December 19, 1892, in Lebanon. She is recorded as the wife of Joseph Snyder. A Lebanon County will of Phillip Seyfert, 1862, Will Book C-D, page 112, is cited as a Seifert/Seyfert lead in this family circle.\n\nHer link as Michael B. Snyder's mother remains probable. The shared Seifert/Seyfert surname is a research clue, not yet a proven identity with Luke's verified Seyfert line.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L51X-VKN is the Wave 3 index for Elizabeth Seifert.",
+        "source": "FamilySearch L51X-VKN",
+        "url": "https://www.familysearch.org/tree/person/details/L51X-VKN",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Linked to Phillip Seyfert's 1862 Lebanon will, Vol. C-D, p. 112.",
+        "source": "FamilySearch L51X-VKN",
+        "url": "https://www.familysearch.org/tree/person/details/L51X-VKN",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-moses-steckbeck": {
+    "personId": "p-moses-steckbeck",
+    "name": "Moses Steckbeck",
+    "branch": "paternal-arnold",
+    "headline": "North Lebanon Steckbeck father of Elizabeth 'Lizzie' Arnold",
+    "story": "Moses Steckbeck was born on August 2, 1839, in Pennsylvania, and died on June 7, 1912. He and Harriet Glick were the parents of Elizabeth M. 'Lizzie' Steckbeck, who married William J. Arnold in 1888.\n\nThe 1904 Biographical Annals already named Moses and Harriet as Lizzie's parents. Wave 3 adds Moses's own dates and FamilySearch identity, so the Steckbeck line is no longer only a sentence in a son-in-law's biography.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LHZP-QF4 is the Wave 3 index for Moses Steckbeck.",
+        "source": "FamilySearch LHZP-QF4",
+        "url": "https://www.familysearch.org/tree/person/details/LHZP-QF4",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born August 2, 1839, in Pennsylvania; died June 7, 1912; father of Elizabeth M. Steckbeck Arnold.",
+        "source": "FamilySearch LHZP-QF4",
+        "url": "https://www.familysearch.org/tree/person/details/LHZP-QF4",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-harriet-glick": {
+    "personId": "p-harriet-glick",
+    "name": "Harriet (Herrietta) Glick",
+    "branch": "paternal-arnold",
+    "headline": "Christened at Zion Lutheran in Jonestown, mother of Lizzie Steckbeck",
+    "story": "Harriet, also recorded as Herrietta, Glick was born on April 9, 1843, in Lebanon County and died on May 4, 1907. She was christened on May 28, 1843, at Zion Evangelical Lutheran Church in Jonestown. She married Moses Steckbeck and was the mother of Elizabeth M. Steckbeck.\n\nHer christening is a church-book fact. The later question of her parents is less tidy, because FamilySearch also shows duplicate sibling entries and a recorded marriage of Peter Glick and Elizabeth Webbert in June 1844, after Harriet's May 1843 christening.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH8D-LRN is the Wave 3 index for Harriet (Herrietta) Glick.",
+        "source": "FamilySearch LH8D-LRN",
+        "url": "https://www.familysearch.org/tree/person/details/LH8D-LRN",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born April 9, 1843; christened May 28, 1843, at Zion Evangelical Lutheran, Jonestown; died May 4, 1907.",
+        "source": "FamilySearch LH8D-LRN",
+        "url": "https://www.familysearch.org/tree/person/details/LH8D-LRN",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-david-steckbeck": {
+    "personId": "p-david-steckbeck",
+    "name": "David Steckbeck",
+    "branch": "paternal-arnold",
+    "headline": "Probable Steckbeck grandfather of Lizzie Arnold",
+    "story": "David Steckbeck was born on December 14, 1811, and died on November 7, 1895. FamilySearch places him as the husband of Margaret Mary 'Polly' Arnold and the father of Moses Steckbeck.\n\nThe grandparent link is probable. The dates are recorded, but the Wave 3 instruction is to keep a yellow warning until a primary household or church record locks David and Polly as Moses's parents.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KC59-NJR is the Wave 3 index for David Steckbeck.",
+        "source": "FamilySearch KC59-NJR",
+        "url": "https://www.familysearch.org/tree/person/details/KC59-NJR",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-polly-arnold-steckbeck": {
+    "personId": "p-polly-arnold-steckbeck",
+    "name": "Margaret Mary \"Polly\" Arnold",
+    "branch": "paternal-arnold",
+    "headline": "Polly Arnold of the Steckbeck household, Find a Grave 14657235",
+    "story": "Margaret Mary 'Polly' Arnold was born on May 22, 1817, and died on August 5, 1902. Find a Grave memorial 14657235 is cited for her. She is recorded as David Steckbeck's wife and as Moses Steckbeck's mother.\n\nLike David's link, hers is probable. The Arnold surname places her in the same Lebanon County Catholic naming world as Moses Arnold's wife Sarah, but this record does not claim they are the same Arnold branch.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KNSX-DM7 is the Wave 3 index for Margaret Mary \"Polly\" Arnold.",
+        "source": "FamilySearch KNSX-DM7",
+        "url": "https://www.familysearch.org/tree/person/details/KNSX-DM7",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Find a Grave memorial 14657235.",
+        "source": "FamilySearch KNSX-DM7",
+        "url": "https://www.familysearch.org/tree/person/details/KNSX-DM7",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-peter-glick": {
+    "personId": "p-peter-glick",
+    "name": "Peter Glick (Klick)",
+    "branch": "paternal-arnold",
+    "headline": "Bethel Township Glick, with a christening-versus-marriage date conflict",
+    "story": "Peter Glick, also written Klick, was born on June 5, 1801, in Bethel Township, and died on February 18, 1887, in Schuylkill County. FamilySearch places him as Harriet Glick's father, with Elizabeth Webbert as her mother.\n\nA yellow warning stays on this couple. Harriet was christened in May 1843, while Peter and Elizabeth's recorded marriage is June 2, 1844, and FamilySearch also shows duplicate sibling entries. The people are plausible; the parent link is not clean enough to mark verified.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LHXG-S5G is the Wave 3 index for Peter Glick (Klick).",
+        "source": "FamilySearch LHXG-S5G",
+        "url": "https://www.familysearch.org/tree/person/details/LHXG-S5G",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elizabeth-webbert": {
+    "personId": "p-elizabeth-webbert",
+    "name": "Elizabeth Webbert",
+    "branch": "paternal-arnold",
+    "headline": "Zoar Lutheran Webbert wife, flagged for the 1843/1844 date conflict",
+    "story": "Elizabeth Webbert was born on April 28, 1801, and died on April 5, 1889, in Lebanon. She is associated with Zoar Lutheran and is recorded as Peter Glick's wife.\n\nThe same yellow warning applies to her as to Peter: Harriet's 1843 christening sits a year before the recorded 1844 marriage, and the FamilySearch sibling list is duplicated. The link remains probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZK8-BXD is the Wave 3 index for Elizabeth Webbert.",
+        "source": "FamilySearch LZK8-BXD",
+        "url": "https://www.familysearch.org/tree/person/details/LZK8-BXD",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-ericus-hartman": {
+    "personId": "p-ericus-hartman",
+    "name": "Ericus Joachim Hartman",
+    "branch": "maternal-hartman",
+    "headline": "Reading-born Hartman, baptized at St. Peter's, father of Samuel A. Hartman",
+    "story": "Ericus Joachim Hartman was born on August 9, 1821, in Reading, Pennsylvania, and died on January 9, 1907, in Lebanon. He was baptized on September 9, 1821, at St. Peter's Roman Catholic Church. He and Mary Greth were the parents of Samuel A. Hartman.\n\nThe baptism gives the Hartman line a Berks County Catholic starting point before the family appears in Lebanon parish and death records.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KLLV-FFL is the Wave 3 index for Ericus Joachim Hartman.",
+        "source": "FamilySearch KLLV-FFL",
+        "url": "https://www.familysearch.org/tree/person/details/KLLV-FFL",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born August 9, 1821, in Reading; baptized September 9, 1821, at St. Peter's Roman Catholic Church; died January 9, 1907, in Lebanon.",
+        "source": "FamilySearch KLLV-FFL",
+        "url": "https://www.familysearch.org/tree/person/details/KLLV-FFL",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-greth": {
+    "personId": "p-mary-greth",
+    "name": "Mary Greth",
+    "branch": "maternal-hartman",
+    "headline": "Lebanon Greth mother of Samuel Hartman",
+    "story": "Mary Greth was born on June 5, 1826, and died on February 11, 1878, in Lebanon, Pennsylvania. She was the wife of Ericus Joachim Hartman and the mother of Samuel A. Hartman.\n\nThe Greth surname later reappears on Isabella Arnold's mother's side, a reminder that Lebanon's Catholic families repeatedly married inside a small parish circle.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L6P9-W5K is the Wave 3 index for Mary Greth.",
+        "source": "FamilySearch L6P9-W5K",
+        "url": "https://www.familysearch.org/tree/person/details/L6P9-W5K",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born June 5, 1826; died February 11, 1878, in Lebanon; mother of Samuel A. Hartman.",
+        "source": "FamilySearch L6P9-W5K",
+        "url": "https://www.familysearch.org/tree/person/details/L6P9-W5K",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-joseph-feyerer": {
+    "personId": "p-joseph-feyerer",
+    "name": "Joseph Feyerer",
+    "branch": "maternal-hartman",
+    "headline": "Bavarian stone cutter who fathered Clara Feyerer in Lebanon",
+    "story": "Joseph Feyerer was born on January 21, 1815, in Bavaria, and died on January 8, 1894, in Lebanon, Pennsylvania. He worked as a stone cutter. He and Catharine Aurentz were the parents of Clara Feyerer, who married Samuel A. Hartman in 1878.\n\nClara's earlier mystery asked whether this Bavarian couple were indeed her parents. Wave 3 marks that parent link verified.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L55W-X37 is the Wave 3 index for Joseph Feyerer.",
+        "source": "FamilySearch L55W-X37",
+        "url": "https://www.familysearch.org/tree/person/details/L55W-X37",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born January 21, 1815, in Bavaria; died January 8, 1894, in Lebanon; stone cutter; father of Clara Feyerer.",
+        "source": "FamilySearch L55W-X37",
+        "url": "https://www.familysearch.org/tree/person/details/L55W-X37",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-catharine-aurentz": {
+    "personId": "p-catharine-aurentz",
+    "name": "Catharine Aurentz",
+    "branch": "maternal-hartman",
+    "headline": "Lebanon-born Aurentz wife of Bavarian stone cutter Joseph Feyerer",
+    "story": "Catharine Aurentz was born on May 4, 1820, in Lebanon, and died on December 26, 1891. She married Joseph Feyerer and was the mother of Clara Feyerer Hartman.\n\nHer Lebanon birth beside Joseph's Bavarian origin is the familiar pattern of this tree: an immigrant craftsman marrying into a county Catholic family.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L55W-XKD is the Wave 3 index for Catharine Aurentz.",
+        "source": "FamilySearch L55W-XKD",
+        "url": "https://www.familysearch.org/tree/person/details/L55W-XKD",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born May 4, 1820, in Lebanon; died December 26, 1891; mother of Clara Feyerer.",
+        "source": "FamilySearch L55W-XKD",
+        "url": "https://www.familysearch.org/tree/person/details/L55W-XKD",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-franz-falk": {
+    "personId": "p-franz-falk",
+    "name": "Franz Falk",
+    "branch": "maternal",
+    "headline": "Baranya Falk father of immigrant Henrik Falk",
+    "story": "Franz Falk was born on August 1, 1819, at Tófű / Egyházaskozár in Baranya, Hungary. FamilySearch attaches ten sources to his profile. He and Elisabeth Maiszinger were the parents of Henrik Falk, who married Anna Maria Czarth in Csikóstőttős in 1885.\n\nThe verified parent link answers the earlier open question of Henrik's parents and keeps the Falk line inside the German-Catholic villages of Baranya.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KCZ8-2WB is the Wave 3 index for Franz Falk.",
+        "source": "FamilySearch KCZ8-2WB",
+        "url": "https://www.familysearch.org/tree/person/details/KCZ8-2WB",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born August 1, 1819, at Tófű / Egyházaskozár, Baranya; 10 sources; father of Henrik Falk.",
+        "source": "FamilySearch KCZ8-2WB",
+        "url": "https://www.familysearch.org/tree/person/details/KCZ8-2WB",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elisabeth-maiszinger": {
+    "personId": "p-elisabeth-maiszinger",
+    "name": "Elisabeth Maiszinger",
+    "branch": "maternal",
+    "headline": "Csikóstőttős mother of Henrik Falk, with a possible duplicate parent set",
+    "story": "Elisabeth Maiszinger was christened at Csikóstőttős and died there on December 17, 1900. FamilySearch attaches nine sources and names her as Henrik Falk's mother, wife of Franz Falk.\n\nHer own person is verified. A research note remains: her FamilySearch page may carry a duplicate parent set, so the next generation above her is kept probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KJWX-CPS is the Wave 3 index for Elisabeth Maiszinger.",
+        "source": "FamilySearch KJWX-CPS",
+        "url": "https://www.familysearch.org/tree/person/details/KJWX-CPS",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Christened at Csikóstőttős; died December 17, 1900, at Csikóstőttős; 9 sources; possible duplicate parent set.",
+        "source": "FamilySearch KJWX-CPS",
+        "url": "https://www.familysearch.org/tree/person/details/KJWX-CPS",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-nick-zarth": {
+    "personId": "p-nick-zarth",
+    "name": "Nick (Nikolaus) Zarth",
+    "branch": "maternal",
+    "headline": "Tolna-born Zarth father of Anna Maria Czarth",
+    "story": "Nick, or Nikolaus, Zarth was born on September 2, 1839, at Felsőnána in Tolna County, and died on April 25, 1898, at Csikóstőttős. He was the father of Anna Maria Czarth, wife of Henrik Falk.\n\nThe 1917 Lebanon marriage of János Falk spelled the mother's surname Zarht. Nikolaus's verified profile keeps the Czarth/Zarth/Zarht spellings on one man.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LHZL-RNC is the Wave 3 index for Nick (Nikolaus) Zarth.",
+        "source": "FamilySearch LHZL-RNC",
+        "url": "https://www.familysearch.org/tree/person/details/LHZL-RNC",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born September 2, 1839, at Felsőnána, Tolna; died April 25, 1898, at Csikóstőttős; father of Anna Maria Czarth.",
+        "source": "FamilySearch LHZL-RNC",
+        "url": "https://www.familysearch.org/tree/person/details/LHZL-RNC",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-barbara-lenla": {
+    "personId": "p-barbara-lenla",
+    "name": "Barbara Lenla (Lemle / Lamle)",
+    "branch": "maternal",
+    "headline": "Baranya mother of Anna Maria Czarth, surname variously Lenla, Lemle, or Lamle",
+    "story": "Barbara Lenla, also written Lemle or Lamle, was born on August 14, 1843, at Kapos-Szekcső in Baranya. FamilySearch names her as Nick Zarth's wife and Anna Maria Czarth's mother.\n\nThe person is plausible and closely tied to the verified father, but the Wave 3 pass marks her probable because of the shifting surname and the thinner source trail.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LHZL-RVC is the Wave 3 index for Barbara Lenla (Lemle / Lamle).",
+        "source": "FamilySearch LHZL-RVC",
+        "url": "https://www.familysearch.org/tree/person/details/LHZL-RVC",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-conrad-falk": {
+    "personId": "p-conrad-falk",
+    "name": "Conrad Falk",
+    "branch": "maternal",
+    "headline": "Probable Baranya grandfather of Henrik Falk",
+    "story": "Conrad Falk lived from 1783 to 1831. FamilySearch places him as Franz Falk's father and as the husband of Anna Maria Bickelhaupt, married in 1800 at Egyházaskozár.\n\nThis generation is marked probable. The marriage place fits the later Falk villages, but the link is not treated as fully verified.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KJWX-CSY is the Wave 3 index for Conrad Falk.",
+        "source": "FamilySearch KJWX-CSY",
+        "url": "https://www.familysearch.org/tree/person/details/KJWX-CSY",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-anna-maria-bickelhaupt": {
+    "personId": "p-anna-maria-bickelhaupt",
+    "name": "Anna Maria Bickelhaupt",
+    "branch": "maternal",
+    "headline": "Married Conrad Falk in 1800 at Egyházaskozár",
+    "story": "Anna Maria Bickelhaupt lived from 1782 to 1845. She married Conrad Falk in 1800 at Egyházaskozár and is placed as Franz Falk's mother.\n\nThe link is probable, with a yellow warning, until the Egyházaskozár church books are read as images.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile G78J-TQL is the Wave 3 index for Anna Maria Bickelhaupt.",
+        "source": "FamilySearch G78J-TQL",
+        "url": "https://www.familysearch.org/tree/person/details/G78J-TQL",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-philipp-meisinger": {
+    "personId": "p-philipp-meisinger",
+    "name": "Philipp Meisinger",
+    "branch": "maternal",
+    "headline": "Probable father of Elisabeth Maiszinger",
+    "story": "Philipp Meisinger was born in 1799. FamilySearch places him as Elisabeth Maiszinger's father, with Anna Maria Szemelroth as her mother.\n\nBecause Elisabeth's page may carry a duplicate parent set, Philipp remains probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH7G-4BP is the Wave 3 index for Philipp Meisinger.",
+        "source": "FamilySearch LH7G-4BP",
+        "url": "https://www.familysearch.org/tree/person/details/LH7G-4BP",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-anna-maria-szemelroth": {
+    "personId": "p-anna-maria-szemelroth",
+    "name": "Anna Maria Szemelroth",
+    "branch": "maternal",
+    "headline": "Probable mother of Elisabeth Maiszinger",
+    "story": "Anna Maria Szemelroth was born in 1796. She is placed as Philipp Meisinger's wife and Elisabeth Maiszinger's mother.\n\nThe same probable warning applies: the next generation is indexed, not locked by a read parish image in this archive.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH7G-4TF is the Wave 3 index for Anna Maria Szemelroth.",
+        "source": "FamilySearch LH7G-4TF",
+        "url": "https://www.familysearch.org/tree/person/details/LH7G-4TF",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jakab-czart": {
+    "personId": "p-jakab-czart",
+    "name": "Jakab Czart",
+    "branch": "maternal",
+    "headline": "Probable father of Nikolaus Zarth",
+    "story": "Jakab Czart lived from 1807 to 1858. He married Eva Regina Engel in 1828 at Felsőnána and is placed as Nikolaus Zarth's father.\n\nThe Tolna marriage place matches Nikolaus's 1839 birthplace, but the parent link is still probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L644-TXF is the Wave 3 index for Jakab Czart.",
+        "source": "FamilySearch L644-TXF",
+        "url": "https://www.familysearch.org/tree/person/details/L644-TXF",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-eva-engel": {
+    "personId": "p-eva-engel",
+    "name": "Eva Regina Engel",
+    "branch": "maternal",
+    "headline": "Married Jakab Czart in 1828 at Felsőnána",
+    "story": "Eva Regina Engel lived from 1806 to 1858. She married Jakab Czart in 1828 at Felsőnána and is placed as Nikolaus Zarth's mother.\n\nThe link is probable and carries a yellow warning.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L644-TKF is the Wave 3 index for Eva Regina Engel.",
+        "source": "FamilySearch L644-TKF",
+        "url": "https://www.familysearch.org/tree/person/details/L644-TKF",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-johannes-lamle": {
+    "personId": "p-johannes-lamle",
+    "name": "Johannes Lamle",
+    "branch": "maternal",
+    "headline": "Probable father of Barbara Lenla / Lamle",
+    "story": "Johannes Lamle lived from 1818 to 1895. FamilySearch places him as Barbara Lenla's father, with Catarina Muller as her mother.\n\nBecause Barbara herself is probable, this further generation stays probable as well.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 26L8-XNK is the Wave 3 index for Johannes Lamle.",
+        "source": "FamilySearch 26L8-XNK",
+        "url": "https://www.familysearch.org/tree/person/details/26L8-XNK",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-catarina-muller": {
+    "personId": "p-catarina-muller",
+    "name": "Catarina Muller",
+    "branch": "maternal",
+    "headline": "Probable mother of Barbara Lenla / Lamle",
+    "story": "Catarina Muller lived from 1819 to 1900. She is placed as Johannes Lamle's wife and Barbara Lenla's mother.\n\nThe link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 26L8-XKS is the Wave 3 index for Catarina Muller.",
+        "source": "FamilySearch 26L8-XKS",
+        "url": "https://www.familysearch.org/tree/person/details/26L8-XKS",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-hiram-day": {
+    "personId": "p-hiram-day",
+    "name": "Hiram Day",
+    "branch": "paternal",
+    "headline": "Greene County Day father of William Albert Day",
+    "story": "Hiram Day was born on December 18, 1814, in Morris Township, and died on January 31, 1893, in Richhill Township, Greene County. He was the father of William Albert Day, Dora Ethel Day's father.\n\nThe verified link keeps the Day line in the same Richhill township where Dora was born in 1876.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZMM-BL1 is the Wave 3 index for Hiram Day.",
+        "source": "FamilySearch LZMM-BL1",
+        "url": "https://www.familysearch.org/tree/person/details/LZMM-BL1",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born December 18, 1814, Morris Township; died January 31, 1893, Richhill Township; father of William Albert Day.",
+        "source": "FamilySearch LZMM-BL1",
+        "url": "https://www.familysearch.org/tree/person/details/LZMM-BL1",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-ellen-thompson": {
+    "personId": "p-mary-ellen-thompson",
+    "name": "Mary Ellen Thompson",
+    "branch": "paternal",
+    "headline": "Hiram Day's wife, a Thompson dead end in Greene County",
+    "story": "Mary Ellen Thompson was born on October 12, 1819, and died on March 14, 1863, in Greene County. She is placed as Hiram Day's wife and William Albert Day's mother.\n\nThe link is probable, and her own parents are a dead end in the Wave 3 record.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZM9-PX8 is the Wave 3 index for Mary Ellen Thompson.",
+        "source": "FamilySearch LZM9-PX8",
+        "url": "https://www.familysearch.org/tree/person/details/LZM9-PX8",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Mary Ellen Thompson's parents have not been identified."
+  },
+  "p-stephen-durbin-jr": {
+    "personId": "p-stephen-durbin-jr",
+    "name": "Stephen Durbin Jr.",
+    "branch": "paternal",
+    "headline": "Waynesburg Durbin father of Mary L. Durbin",
+    "story": "Stephen Durbin Jr. was born about 1830 and died on March 18, 1857, in Waynesburg, Pennsylvania. He was the father of Mary L. Durbin, who married William Albert Day in 1874.\n\nHe died when Mary was about a year old. His widow Nancy later remarried.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KHCS-Q77 is the Wave 3 index for Stephen Durbin Jr..",
+        "source": "FamilySearch KHCS-Q77",
+        "url": "https://www.familysearch.org/tree/person/details/KHCS-Q77",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Died March 18, 1857, in Waynesburg; father of Mary L. Durbin.",
+        "source": "FamilySearch KHCS-Q77",
+        "url": "https://www.familysearch.org/tree/person/details/KHCS-Q77",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-nancy-throckmorton": {
+    "personId": "p-nancy-throckmorton",
+    "name": "Nancy J. Throckmorton",
+    "branch": "paternal",
+    "headline": "Widowed in 1857, remarried George W. Ferrell, lived to 1926",
+    "story": "Nancy J. Throckmorton was born on June 27, 1832, at Rogersville, and died on December 2, 1926, in Richhill Township. She married Stephen Durbin Jr. and was the mother of Mary L. Durbin. After Stephen's death in 1857 she married George W. Ferrell in 1858.\n\nHer long life means Mary Durbin's mother was still living when Dora Ethel Day's children were being born in Ohio and Lebanon.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KD1F-4HJ is the Wave 3 index for Nancy J. Throckmorton.",
+        "source": "FamilySearch KD1F-4HJ",
+        "url": "https://www.familysearch.org/tree/person/details/KD1F-4HJ",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born June 27, 1832, Rogersville; died December 2, 1926, Richhill Township; remarried George W. Ferrell in 1858.",
+        "source": "FamilySearch KD1F-4HJ",
+        "url": "https://www.familysearch.org/tree/person/details/KD1F-4HJ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-william-day-sr": {
+    "personId": "p-william-day-sr",
+    "name": "William Day",
+    "branch": "paternal",
+    "headline": "Probable father of Hiram Day",
+    "story": "William Day lived from 1783 to 1853. FamilySearch places him as Hiram Day's father, with Mary Sutton as Hiram's mother.\n\nThe link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZ2K-TNQ is the Wave 3 index for William Day.",
+        "source": "FamilySearch LZ2K-TNQ",
+        "url": "https://www.familysearch.org/tree/person/details/LZ2K-TNQ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-sutton": {
+    "personId": "p-mary-sutton",
+    "name": "Mary Sutton",
+    "branch": "paternal",
+    "headline": "Probable mother of Hiram Day",
+    "story": "Mary Sutton lived from 1786 to 1866. She is placed as William Day's wife and Hiram Day's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZ2K-TNZ is the Wave 3 index for Mary Sutton.",
+        "source": "FamilySearch LZ2K-TNZ",
+        "url": "https://www.familysearch.org/tree/person/details/LZ2K-TNZ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-stephen-durbin-sr": {
+    "personId": "p-stephen-durbin-sr",
+    "name": "Stephen Durbin Sr.",
+    "branch": "paternal",
+    "headline": "Probable father of Stephen Durbin Jr.",
+    "story": "Stephen Durbin Sr. lived from 1780 to 1847. He is placed as the father of Stephen Durbin Jr., with Mary Fink McDowell as the mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MWY1-821 is the Wave 3 index for Stephen Durbin Sr..",
+        "source": "FamilySearch MWY1-821",
+        "url": "https://www.familysearch.org/tree/person/details/MWY1-821",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-fink-mcdowell": {
+    "personId": "p-mary-fink-mcdowell",
+    "name": "Mary Fink McDowell",
+    "branch": "paternal",
+    "headline": "Probable mother of Stephen Durbin Jr.",
+    "story": "Mary Fink McDowell lived from 1790 to 1850. She is placed as Stephen Durbin Sr.'s wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KJDG-BLW is the Wave 3 index for Mary Fink McDowell.",
+        "source": "FamilySearch KJDG-BLW",
+        "url": "https://www.familysearch.org/tree/person/details/KJDG-BLW",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-james-throckmorton": {
+    "personId": "p-james-throckmorton",
+    "name": "James Robinson Throckmorton Sr.",
+    "branch": "paternal",
+    "headline": "Probable father of Nancy J. Throckmorton",
+    "story": "James Robinson Throckmorton Sr. lived from 1790 to 1885. He is placed as Nancy J. Throckmorton's father, with Jane Throckmorton as her mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LCXP-KFV is the Wave 3 index for James Robinson Throckmorton Sr..",
+        "source": "FamilySearch LCXP-KFV",
+        "url": "https://www.familysearch.org/tree/person/details/LCXP-KFV",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jane-throckmorton": {
+    "personId": "p-jane-throckmorton",
+    "name": "Jane Throckmorton",
+    "branch": "paternal",
+    "headline": "Probable mother of Nancy J. Throckmorton",
+    "story": "Jane Throckmorton lived from 1800 to 1839. She is placed as James Robinson Throckmorton Sr.'s wife and Nancy's mother. The shared surname is recorded as FamilySearch gives it; the link remains probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L5NP-NST is the Wave 3 index for Jane Throckmorton.",
+        "source": "FamilySearch L5NP-NST",
+        "url": "https://www.familysearch.org/tree/person/details/L5NP-NST",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-john-bright": {
+    "personId": "p-john-bright",
+    "name": "Johannes (John) Bright (Brecht)",
+    "branch": "maternal",
+    "headline": "Probable father of Myerstown iron worker Morris Bright",
+    "story": "Johannes, or John, Bright, also Brecht, was born on June 27, 1828, at Schaefferstown, and died on August 23, 1912, in Jackson Township. FamilySearch places him as Morris Bright's father, with Mary 'Polly' Wertz as Morris's mother.\n\nThe link is probable. Morris himself is verified; his parents still carry a yellow warning.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile GMST-SWM is the Wave 3 index for Johannes (John) Bright (Brecht).",
+        "source": "FamilySearch GMST-SWM",
+        "url": "https://www.familysearch.org/tree/person/details/GMST-SWM",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-polly-wertz": {
+    "personId": "p-polly-wertz",
+    "name": "Mary \"Polly\" Wertz",
+    "branch": "maternal",
+    "headline": "Probable mother of Morris Bright",
+    "story": "Mary 'Polly' Wertz was born on August 26, 1835, in Jackson Township, and died on May 23, 1913, in Myerstown. She is placed as John Bright's wife and Morris Bright's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L8P5-RHH is the Wave 3 index for Mary \"Polly\" Wertz.",
+        "source": "FamilySearch L8P5-RHH",
+        "url": "https://www.familysearch.org/tree/person/details/L8P5-RHH",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jared-lengel": {
+    "personId": "p-jared-lengel",
+    "name": "Jared James Lengel",
+    "branch": "maternal",
+    "headline": "Probable father of Jennie M. Lengle",
+    "story": "Jared James Lengel was born on January 26, 1828, at Rehrersburg, and died on December 18, 1880, in Bethel Township. He is placed as the father of Jennie M. Lengle, Morris Bright's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LHG6-GD7 is the Wave 3 index for Jared James Lengel.",
+        "source": "FamilySearch LHG6-GD7",
+        "url": "https://www.familysearch.org/tree/person/details/LHG6-GD7",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-catharine-swope": {
+    "personId": "p-catharine-swope",
+    "name": "Catharine Swope (Schwob)",
+    "branch": "maternal",
+    "headline": "Probable mother of Jennie M. Lengle",
+    "story": "Catharine Swope, also Schwob, was born on July 3, 1831, in North Lebanon Township, and died on November 24, 1907. She is placed as Jared Lengel's wife and Jennie's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L489-SQL is the Wave 3 index for Catharine Swope (Schwob).",
+        "source": "FamilySearch L489-SQL",
+        "url": "https://www.familysearch.org/tree/person/details/L489-SQL",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jonas-bright": {
+    "personId": "p-jonas-bright",
+    "name": "Jonas Bright",
+    "branch": "maternal",
+    "headline": "Probable Bright grandfather of Morris Bright",
+    "story": "Jonas Bright lived from 1802 to 1878. He is placed as John Bright's father, with Rebecca Leidig as the mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile K4LW-4HD is the Wave 3 index for Jonas Bright.",
+        "source": "FamilySearch K4LW-4HD",
+        "url": "https://www.familysearch.org/tree/person/details/K4LW-4HD",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-rebecca-leidig": {
+    "personId": "p-rebecca-leidig",
+    "name": "Rebecca Leidig",
+    "branch": "maternal",
+    "headline": "Probable mother of John Bright",
+    "story": "Rebecca Leidig lived from 1803 to 1876. She is placed as Jonas Bright's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH69-P5H is the Wave 3 index for Rebecca Leidig.",
+        "source": "FamilySearch LH69-P5H",
+        "url": "https://www.familysearch.org/tree/person/details/LH69-P5H",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-william-wertz": {
+    "personId": "p-william-wertz",
+    "name": "William Wertz",
+    "branch": "maternal",
+    "headline": "Probable father of Mary 'Polly' Wertz",
+    "story": "William Wertz lived from 1813 to 1848. He is placed as Polly Wertz's father, with Elinor Knoll as her mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile GBNH-ZST is the Wave 3 index for William Wertz.",
+        "source": "FamilySearch GBNH-ZST",
+        "url": "https://www.familysearch.org/tree/person/details/GBNH-ZST",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elinor-knoll": {
+    "personId": "p-elinor-knoll",
+    "name": "Elinor Knoll",
+    "branch": "maternal",
+    "headline": "Probable mother of Mary 'Polly' Wertz",
+    "story": "Elinor Knoll lived from 1814 to 1893. She is placed as William Wertz's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile P388-73N is the Wave 3 index for Elinor Knoll.",
+        "source": "FamilySearch P388-73N",
+        "url": "https://www.familysearch.org/tree/person/details/P388-73N",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jacob-lengel": {
+    "personId": "p-jacob-lengel",
+    "name": "Jacob Lengel",
+    "branch": "maternal",
+    "headline": "Probable father of Jared James Lengel",
+    "story": "Jacob Lengel lived from 1796 to 1858. He is placed as Jared Lengel's father, with Elizabeth Riedy as the mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZKX-7NN is the Wave 3 index for Jacob Lengel.",
+        "source": "FamilySearch LZKX-7NN",
+        "url": "https://www.familysearch.org/tree/person/details/LZKX-7NN",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elizabeth-riedy": {
+    "personId": "p-elizabeth-riedy",
+    "name": "Elizabeth Riedy",
+    "branch": "maternal",
+    "headline": "Probable mother of Jared James Lengel",
+    "story": "Elizabeth Riedy lived from 1795 to 1850. She is placed as Jacob Lengel's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZKX-7J3 is the Wave 3 index for Elizabeth Riedy.",
+        "source": "FamilySearch LZKX-7J3",
+        "url": "https://www.familysearch.org/tree/person/details/LZKX-7J3",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-christian-schwob": {
+    "personId": "p-christian-schwob",
+    "name": "Christian Heinrich Schwob (Swope)",
+    "branch": "maternal",
+    "headline": "Probable father of Catharine Swope",
+    "story": "Christian Heinrich Schwob, later Swope, lived from 1792 to 1877. He is placed as Catharine Swope's father, with Anna Marie Miller as her mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 9XVP-8ZF is the Wave 3 index for Christian Heinrich Schwob (Swope).",
+        "source": "FamilySearch 9XVP-8ZF",
+        "url": "https://www.familysearch.org/tree/person/details/9XVP-8ZF",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-anna-marie-miller": {
+    "personId": "p-anna-marie-miller",
+    "name": "Anna Marie Miller",
+    "branch": "maternal",
+    "headline": "Probable mother of Catharine Swope",
+    "story": "Anna Marie Miller lived from 1795 to 1869. She is placed as Christian Schwob's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile K86X-7PW is the Wave 3 index for Anna Marie Miller.",
+        "source": "FamilySearch K86X-7PW",
+        "url": "https://www.familysearch.org/tree/person/details/K86X-7PW",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elizabeth-arnold-seyfert": {
+    "personId": "p-elizabeth-arnold-seyfert",
+    "name": "Elizabeth Arnold",
+    "branch": "paternal",
+    "headline": "Ambrose Seyfert's mother, sister of Sarah Ann Arnold, buried at St. Mary's",
+    "story": "Elizabeth Arnold was born on May 12, 1834, in North Lebanon Township, and died on September 20, 1914. She married John Joseph Seyfert and was the mother of Ambrose Vincent Seyfert. She was buried at St. Mary Catholic Cemetery in Lebanon.\n\nHer parents were Jacob Arnold and Catharine Wolf — the same couple who were parents of Sarah Ann Arnold, wife of Moses Arnold. That makes Elizabeth and Sarah sisters, and it is one of the Arnold pedigree collapses on Luke's paternal side.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 9J99-HMR is the Wave 3 index for Elizabeth Arnold.",
+        "source": "FamilySearch 9J99-HMR",
+        "url": "https://www.familysearch.org/tree/person/details/9J99-HMR",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born May 12, 1834, North Lebanon; died September 20, 1914; buried St. Mary Catholic, Lebanon; mother of Ambrose Vincent Seyfert; daughter of Jacob Arnold and Catharine Wolf.",
+        "source": "FamilySearch 9J99-HMR",
+        "url": "https://www.familysearch.org/tree/person/details/9J99-HMR",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jacob-arnold": {
+    "personId": "p-jacob-arnold",
+    "name": "Jacob Arnold",
+    "branch": "paternal",
+    "headline": "Father of both Sarah Ann Arnold and Elizabeth Arnold Seyfert",
+    "story": "Jacob Arnold was born on August 26, 1796, at Steitztown in Dauphin County, and died on November 17, 1876. He married Catharine Wolf on October 13, 1816, in Lebanon. They were the parents of Sarah Ann Arnold, who married Moses Arnold, and of Elizabeth Arnold, who married John Joseph Seyfert.\n\nBecause Sarah and Elizabeth sit on two different descendant paths to Luke, Jacob appears twice on the fan chart. He is one person with one identifier.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile K86R-K1H is the Wave 3 index for Jacob Arnold.",
+        "source": "FamilySearch K86R-K1H",
+        "url": "https://www.familysearch.org/tree/person/details/K86R-K1H",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born August 26, 1796, Steitztown; died November 17, 1876; married Catharine Wolf October 13, 1816, Lebanon; father of Sarah Ann Arnold and Elizabeth Arnold.",
+        "source": "FamilySearch K86R-K1H",
+        "url": "https://www.familysearch.org/tree/person/details/K86R-K1H",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-catharine-wolf": {
+    "personId": "p-catharine-wolf",
+    "name": "Catharine Wolf",
+    "branch": "paternal",
+    "headline": "Lebanon Wolf mother of Sarah Ann and Elizabeth Arnold",
+    "story": "Catharine Wolf was born on December 16, 1794, in Lebanon, and died on November 23, 1870. She married Jacob Arnold on October 13, 1816, and was the mother of Sarah Ann Arnold and Elizabeth Arnold.\n\nA yellow warning sits on her own parents, not on her: Catharine's 1794 Lebanon birth is earlier than the reported about-1795 Cumberland County marriage of Abraham Wolf and Mary Shaner.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LYRQ-L4X is the Wave 3 index for Catharine Wolf.",
+        "source": "FamilySearch LYRQ-L4X",
+        "url": "https://www.familysearch.org/tree/person/details/LYRQ-L4X",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born December 16, 1794, Lebanon; died November 23, 1870; married Jacob Arnold October 13, 1816.",
+        "source": "FamilySearch LYRQ-L4X",
+        "url": "https://www.familysearch.org/tree/person/details/LYRQ-L4X",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-joseph-seifert": {
+    "personId": "p-joseph-seifert",
+    "name": "Joseph Seifert",
+    "branch": "paternal",
+    "headline": "Died in 1834, the year John Joseph Seyfert was born",
+    "story": "Joseph Seifert was born on February 6, 1806, at Shartlesville in Bern Township, Berks County, and died on March 7, 1834. He married Maria Anna Arnold. FamilySearch places him as John Joseph Seyfert's father.\n\nJohn Joseph himself is now verified as Ambrose's father. Joseph's own parent link remains probable: the 1834 death and the son's October 1834 birth fit a posthumous child, but the link is not marked verified.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZVK-2WQ is the Wave 3 index for Joseph Seifert.",
+        "source": "FamilySearch LZVK-2WQ",
+        "url": "https://www.familysearch.org/tree/person/details/LZVK-2WQ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-anna-arnold": {
+    "personId": "p-maria-anna-arnold",
+    "name": "Maria Anna \"Mary Ann\" Arnold",
+    "branch": "paternal",
+    "headline": "Arnold widow who remarried Joseph Reinsel, with 27 sources",
+    "story": "Maria Anna 'Mary Ann' Arnold was born on October 10, 1811, and died on January 22, 1905. FamilySearch attaches 27 sources. She married Joseph Seifert and later, in 1842, married Joseph Reinsel. She is placed as John Joseph Seyfert's mother.\n\nHer parents were Hermanus Arnold and Catharine Allwein. Catharine was a daughter of Conrad Allwein and Anna Catharina Weibel, so Mary Ann's line climbs back into the same Allwein immigrant family that already appears on both of Luke's Allwein sides.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 2R1S-K3R is the Wave 3 index for Maria Anna \"Mary Ann\" Arnold.",
+        "source": "FamilySearch 2R1S-K3R",
+        "url": "https://www.familysearch.org/tree/person/details/2R1S-K3R",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born October 10, 1811; died January 22, 1905; 27 sources; remarried Joseph Reinsel in 1842; daughter of Hermanus Arnold and Catharine Allwein.",
+        "source": "FamilySearch 2R1S-K3R",
+        "url": "https://www.familysearch.org/tree/person/details/2R1S-K3R",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-johannes-seyfert": {
+    "personId": "p-johannes-seyfert",
+    "name": "Johannes Seyfert",
+    "branch": "paternal",
+    "headline": "Probable father of Joseph Seifert",
+    "story": "Johannes Seyfert lived from 1778 to 1841. He is placed as Joseph Seifert's father, with Maria Magdalena Bergner as the mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LC7K-KQ4 is the Wave 3 index for Johannes Seyfert.",
+        "source": "FamilySearch LC7K-KQ4",
+        "url": "https://www.familysearch.org/tree/person/details/LC7K-KQ4",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-bergner": {
+    "personId": "p-maria-bergner",
+    "name": "Maria Magdalena Bergner",
+    "branch": "paternal",
+    "headline": "Probable mother of Joseph Seifert",
+    "story": "Maria Magdalena Bergner lived from 1774 to 1853. She is placed as Johannes Seyfert's wife and Joseph Seifert's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZG7-KFB is the Wave 3 index for Maria Magdalena Bergner.",
+        "source": "FamilySearch LZG7-KFB",
+        "url": "https://www.familysearch.org/tree/person/details/LZG7-KFB",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-hermanus-arnold": {
+    "personId": "p-hermanus-arnold",
+    "name": "Hermanus Arnold",
+    "branch": "paternal-arnold",
+    "headline": "Father of Harmonis Arnold and of Mary Ann Arnold, husband of Catharine Allwein",
+    "story": "Hermanus Arnold lived from 1767 to 1834. He married Catharine Allwein about 1792. Their children included Harmonis, father of Moses Arnold, and Maria Anna, mother of John Joseph Seyfert.\n\nHermanus is therefore a shared ancestor on two paternal paths. The 1904 Annals already called Moses's grandfather pioneer Herman Arnold; Wave 3 identifies that man with the Hermanus who married Conrad Allwein's daughter.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH8D-2DL is the Wave 3 index for Hermanus Arnold.",
+        "source": "FamilySearch LH8D-2DL",
+        "url": "https://www.familysearch.org/tree/person/details/LH8D-2DL",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Lived 1767–1834; married Catharine Allwein about 1792; father of Harmonis Arnold and Maria Anna Arnold.",
+        "source": "FamilySearch LH8D-2DL",
+        "url": "https://www.familysearch.org/tree/person/details/LH8D-2DL",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-catharine-allwein-arnold": {
+    "personId": "p-catharine-allwein-arnold",
+    "name": "Catharine Allwein (Arnold)",
+    "branch": "paternal-arnold",
+    "headline": "Conrad Allwein's daughter, reached on two Arnold paths and opening a third path to Conrad",
+    "story": "Catharine Allwein was born on March 25, 1774, in Berks County, and died on February 27, 1843, in North Lebanon Township. She married Hermanus Arnold about 1792. She was the mother of Harmonis Arnold and of Maria Anna Arnold, so she herself occupies two Ahnentafel positions on Luke's paternal side.\n\nShe was also the daughter of Conrad Allwein and Anna Catharina Weibel. That parentage creates a three-path pedigree collapse for Conrad: Luke already reaches him through Philip's two marriages, and now also through Catharine's Arnold and Seyfert descendants. Catharine is one woman, recorded once, with both of her Ahnentafel numbers.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LQTS-FBS is the Wave 3 index for Catharine Allwein (Arnold).",
+        "source": "FamilySearch LQTS-FBS",
+        "url": "https://www.familysearch.org/tree/person/details/LQTS-FBS",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born March 25, 1774, Berks County; died February 27, 1843, North Lebanon; married Hermanus Arnold about 1792; daughter of Conrad Allwein and Anna Catharina Weibel.",
+        "source": "FamilySearch LQTS-FBS",
+        "url": "https://www.familysearch.org/tree/person/details/LQTS-FBS",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jonathan-arnold": {
+    "personId": "p-jonathan-arnold",
+    "name": "Jonathan Arnold",
+    "branch": "paternal",
+    "headline": "Father of Isabella A. Arnold Seyfert",
+    "story": "Jonathan Arnold was born on May 22, 1821, and died on April 26, 1898. He and Elizabeth Greth were the parents of Isabella A. Arnold, who married Ambrose Vincent Seyfert.\n\nIsabella's parents had been an open mystery. Wave 3 names Jonathan and Elizabeth and then continues one more generation, with those grandparents marked probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZVK-THK is the Wave 3 index for Jonathan Arnold.",
+        "source": "FamilySearch LZVK-THK",
+        "url": "https://www.familysearch.org/tree/person/details/LZVK-THK",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born May 22, 1821; died April 26, 1898; father of Isabella A. Arnold.",
+        "source": "FamilySearch LZVK-THK",
+        "url": "https://www.familysearch.org/tree/person/details/LZVK-THK",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elizabeth-greth": {
+    "personId": "p-elizabeth-greth",
+    "name": "Elizabeth Greth",
+    "branch": "paternal",
+    "headline": "Greth mother of Isabella Arnold",
+    "story": "Elizabeth Greth was born on January 20, 1838, and died on May 8, 1898. She married Jonathan Arnold and was the mother of Isabella A. Arnold Seyfert. Her parents are placed as Samuel Greth and Christine Arnold, both probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZVK-TZC is the Wave 3 index for Elizabeth Greth.",
+        "source": "FamilySearch LZVK-TZC",
+        "url": "https://www.familysearch.org/tree/person/details/LZVK-TZC",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born January 20, 1838; died May 8, 1898; mother of Isabella A. Arnold.",
+        "source": "FamilySearch LZVK-TZC",
+        "url": "https://www.familysearch.org/tree/person/details/LZVK-TZC",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-peter-arnold": {
+    "personId": "p-peter-arnold",
+    "name": "Peter Arnold",
+    "branch": "paternal",
+    "headline": "Probable father of Jonathan Arnold",
+    "story": "Peter Arnold is placed as Jonathan Arnold's father, with Margaret Rebecca Arentz as Jonathan's mother. Dates were not supplied in the Wave 3 brief. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZP3-MN9 is the Wave 3 index for Peter Arnold.",
+        "source": "FamilySearch LZP3-MN9",
+        "url": "https://www.familysearch.org/tree/person/details/LZP3-MN9",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-margaret-arentz": {
+    "personId": "p-margaret-arentz",
+    "name": "Margaret Rebecca Arentz",
+    "branch": "paternal",
+    "headline": "Probable Arentz mother of Jonathan Arnold",
+    "story": "Margaret Rebecca Arentz is placed as Peter Arnold's wife and Jonathan Arnold's mother. The Arentz surname sits near the same Catholic family circle as Philip Allwein's second wife, but this record does not merge those identities. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LZP3-MJ9 is the Wave 3 index for Margaret Rebecca Arentz.",
+        "source": "FamilySearch LZP3-MJ9",
+        "url": "https://www.familysearch.org/tree/person/details/LZP3-MJ9",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-samuel-greth": {
+    "personId": "p-samuel-greth",
+    "name": "Samuel Greth",
+    "branch": "paternal",
+    "headline": "Probable father of Elizabeth Greth",
+    "story": "Samuel Greth is placed as Elizabeth Greth's father, with Christine Arnold as her mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MRD7-94D is the Wave 3 index for Samuel Greth.",
+        "source": "FamilySearch MRD7-94D",
+        "url": "https://www.familysearch.org/tree/person/details/MRD7-94D",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-christine-arnold": {
+    "personId": "p-christine-arnold",
+    "name": "Christine Arnold",
+    "branch": "paternal",
+    "headline": "Probable Arnold mother of Elizabeth Greth",
+    "story": "Christine Arnold is placed as Samuel Greth's wife and Elizabeth Greth's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L55Q-CXQ is the Wave 3 index for Christine Arnold.",
+        "source": "FamilySearch L55Q-CXQ",
+        "url": "https://www.familysearch.org/tree/person/details/L55Q-CXQ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-peter-hanisch": {
+    "personId": "p-peter-hanisch",
+    "name": "Peter Hanisch",
+    "branch": "maternal",
+    "headline": "Probable Hanich father of Terezija, a dead end",
+    "story": "Peter Hanisch is placed as Terezija Hanich Bachstädter's father. FamilySearch gives Yugoslavia as the associated country, a later political label for the Croatia-Slavonia world where Terezija was born in 1876.\n\nThe link is probable and a dead end: no further parents are attached.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile GMB8-8MS is the Wave 3 index for Peter Hanisch.",
+        "source": "FamilySearch GMB8-8MS",
+        "url": "https://www.familysearch.org/tree/person/details/GMB8-8MS",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Peter Hanisch's dates, village, and parents remain unidentified."
+  },
+  "p-theresa-becker": {
+    "personId": "p-theresa-becker",
+    "name": "Theresa Becker",
+    "branch": "maternal",
+    "headline": "Probable Becker mother of Terezija Hanich",
+    "story": "Theresa Becker is placed as Peter Hanisch's wife and Terezija Hanich's mother. The link is probable and a dead end.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile GMB8-67X is the Wave 3 index for Theresa Becker.",
+        "source": "FamilySearch GMB8-67X",
+        "url": "https://www.familysearch.org/tree/person/details/GMB8-67X",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Theresa Becker's dates, village, and parents remain unidentified."
+  },
+  "p-josephus-bachstetter": {
+    "personId": "p-josephus-bachstetter",
+    "name": "Josephus Bachstetter",
+    "branch": "maternal",
+    "headline": "Probable father of Joannes Bachstädter",
+    "story": "Josephus Bachstetter lived from 1788 to 1864. He is placed as Joannes Bachstädter's father, with Anna Maria Lesch as the mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LCGG-GDX is the Wave 3 index for Josephus Bachstetter.",
+        "source": "FamilySearch LCGG-GDX",
+        "url": "https://www.familysearch.org/tree/person/details/LCGG-GDX",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-anna-maria-lesch": {
+    "personId": "p-anna-maria-lesch",
+    "name": "Anna Maria Lesch",
+    "branch": "maternal",
+    "headline": "Probable mother of Joannes Bachstädter",
+    "story": "Anna Maria Lesch lived from 1788 to 1870. She is placed as Josephus Bachstetter's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LCGG-GDN is the Wave 3 index for Anna Maria Lesch.",
+        "source": "FamilySearch LCGG-GDN",
+        "url": "https://www.familysearch.org/tree/person/details/LCGG-GDN",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-laurentius-bauer": {
+    "personId": "p-laurentius-bauer",
+    "name": "Laurentius Bauer",
+    "branch": "maternal",
+    "headline": "Probable father of Maria Bauer",
+    "story": "Laurentius Bauer lived from 1775 to 1858. He is placed as Maria Bauer's father, with Theresia Tremmel as her mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L44F-5XR is the Wave 3 index for Laurentius Bauer.",
+        "source": "FamilySearch L44F-5XR",
+        "url": "https://www.familysearch.org/tree/person/details/L44F-5XR",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-theresia-tremmel": {
+    "personId": "p-theresia-tremmel",
+    "name": "Theresia Tremmel",
+    "branch": "maternal",
+    "headline": "Probable mother of Maria Bauer",
+    "story": "Theresia Tremmel lived from 1780 to 1846. She is placed as Laurentius Bauer's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L44F-5XT is the Wave 3 index for Theresia Tremmel.",
+        "source": "FamilySearch L44F-5XT",
+        "url": "https://www.familysearch.org/tree/person/details/L44F-5XT",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-harmonis-arnold": {
+    "personId": "p-harmonis-arnold",
+    "name": "Harmonis (Herman) Arnold",
+    "branch": "paternal-arnold",
+    "headline": "Farmer and Lebanon–Philadelphia freighter, also called Harmon Smith",
+    "story": "Harmonis, or Herman, Arnold was born on December 20, 1799, in Pennsylvania, and died on September 14, 1870, in North Lebanon Township. He was buried at St. Mary's Cemetery. FamilySearch attaches 26 sources. He farmed from 1831 to 1870 and also ran a freight route between Lebanon and Philadelphia. He is also recorded as Harmon Smith.\n\nHe married Elizabeth Schmidt on February 3, 1822, at Bernville. He was the father of Moses Arnold. His parents were Hermanus Arnold and Catharine Allwein, which ties Moses's well-documented farm biography to Conrad Allwein's daughter.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 2R1S-VRM is the Wave 3 index for Harmonis (Herman) Arnold.",
+        "source": "FamilySearch 2R1S-VRM",
+        "url": "https://www.familysearch.org/tree/person/details/2R1S-VRM",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born December 20, 1799; died September 14, 1870; buried St. Mary's; farmer 1831–1870; Lebanon–Philadelphia freight route; a.k.a. Harmon Smith; 26 sources; married Elizabeth Schmidt February 3, 1822, Bernville.",
+        "source": "FamilySearch 2R1S-VRM",
+        "url": "https://www.familysearch.org/tree/person/details/2R1S-VRM",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elizabeth-schmidt": {
+    "personId": "p-elizabeth-schmidt",
+    "name": "Elizabeth Schmidt",
+    "branch": "paternal-arnold",
+    "headline": "Christened at Goshenhoppen, married at Bernville, mother of Moses Arnold",
+    "story": "Elizabeth Schmidt was born on March 26, 1804, at Mount Pleasant in Berks County, and was christened at Goshenhoppen Church. She died on December 23, 1891, in Lebanon. She married Harmonis Arnold on February 3, 1822, at Bernville, and was the mother of Moses Arnold.\n\nThe 1904 Annals called her Elizabeth (Smith) Arnold of Bernville. Wave 3 restores the Schmidt form and the Goshenhoppen christening.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KZZ8-TMQ is the Wave 3 index for Elizabeth Schmidt.",
+        "source": "FamilySearch KZZ8-TMQ",
+        "url": "https://www.familysearch.org/tree/person/details/KZZ8-TMQ",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born March 26, 1804, Mount Pleasant, Berks; christened Goshenhoppen; died December 23, 1891, Lebanon; married February 3, 1822, Bernville.",
+        "source": "FamilySearch KZZ8-TMQ",
+        "url": "https://www.familysearch.org/tree/person/details/KZZ8-TMQ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-philip-schmidt": {
+    "personId": "p-philip-schmidt",
+    "name": "Philip Joseph Schmidt",
+    "branch": "paternal-arnold",
+    "headline": "Probable father of Elizabeth Schmidt",
+    "story": "Philip Joseph Schmidt lived from 1772 to 1813. He married Mary Magdalena on August 10, 1801, and is placed as Elizabeth Schmidt's father. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L512-W5H is the Wave 3 index for Philip Joseph Schmidt.",
+        "source": "FamilySearch L512-W5H",
+        "url": "https://www.familysearch.org/tree/person/details/L512-W5H",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-magdalena-schmidt": {
+    "personId": "p-mary-magdalena-schmidt",
+    "name": "Mary Magdalena",
+    "branch": "paternal-arnold",
+    "headline": "Probable mother of Elizabeth Schmidt; maiden surname not recorded here",
+    "story": "Mary Magdalena married Philip Joseph Schmidt on August 10, 1801. She is placed as Elizabeth Schmidt's mother. Her maiden surname is not given in the Wave 3 brief. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MRZN-D8B is the Wave 3 index for Mary Magdalena.",
+        "source": "FamilySearch MRZN-D8B",
+        "url": "https://www.familysearch.org/tree/person/details/MRZN-D8B",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-john-arnold-1765": {
+    "personId": "p-john-arnold-1765",
+    "name": "John Arnold",
+    "branch": "paternal",
+    "headline": "Probable father of Jacob Arnold",
+    "story": "John Arnold lived from 1765 to 1822. He married Maria Eva Schmitt on May 20, 1793, in Washington Township, Schuylkill County, and is placed as Jacob Arnold's father. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LHFL-5G1 is the Wave 3 index for John Arnold.",
+        "source": "FamilySearch LHFL-5G1",
+        "url": "https://www.familysearch.org/tree/person/details/LHFL-5G1",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-eva-schmitt": {
+    "personId": "p-maria-eva-schmitt",
+    "name": "Maria Eva Schmitt",
+    "branch": "paternal",
+    "headline": "Married John Arnold in 1793 in Schuylkill County",
+    "story": "Maria Eva Schmitt lived from 1763 to 1823. She married John Arnold on May 20, 1793, in Washington Township, Schuylkill County. She is placed as Jacob Arnold's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L24G-YYN is the Wave 3 index for Maria Eva Schmitt.",
+        "source": "FamilySearch L24G-YYN",
+        "url": "https://www.familysearch.org/tree/person/details/L24G-YYN",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-abraham-wolf": {
+    "personId": "p-abraham-wolf",
+    "name": "Abraham Wolf",
+    "branch": "paternal",
+    "headline": "Probable father of Catharine Wolf, with a marriage-date conflict",
+    "story": "Abraham Wolf lived from 1774 to 1824. He is placed as Catharine Wolf's father, with Mary Shaner as her mother, married about 1795 in Cumberland County.\n\nA yellow warning is required: Catharine was born in Lebanon on December 16, 1794, before that reported about-1795 Cumberland marriage. The parent couple may still be right, but the dates as attached do not sit cleanly together.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile G7CY-M1P is the Wave 3 index for Abraham Wolf.",
+        "source": "FamilySearch G7CY-M1P",
+        "url": "https://www.familysearch.org/tree/person/details/G7CY-M1P",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-shaner": {
+    "personId": "p-mary-shaner",
+    "name": "Mary Shaner",
+    "branch": "paternal",
+    "headline": "Probable mother of Catharine Wolf, flagged for the 1794/1795 conflict",
+    "story": "Mary Shaner was born in 1777. She is placed as Abraham Wolf's wife and Catharine Wolf's mother. The same date conflict applies: Catharine's 1794 Lebanon birth precedes the reported about-1795 Cumberland marriage. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L25J-CMQ is the Wave 3 index for Mary Shaner.",
+        "source": "FamilySearch L25J-CMQ",
+        "url": "https://www.familysearch.org/tree/person/details/L25J-CMQ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jonathan-lenich": {
+    "personId": "p-jonathan-lenich",
+    "name": "Jonathan Lenich",
+    "branch": "maternal",
+    "headline": "Bethel Township father of Catherine 'Kate' Lenich Allwein",
+    "story": "Jonathan Lenich was born on November 16, 1818, at Hamlin in Bethel Township, and died on August 10, 1896, at Fredericksburg in the same township. He and Mary Elizabeth Eckenroth were the parents of Catherine A. 'Kate' Lenich, wife of Henry A. Allwein.\n\nThe verified parent link closes Kate's earlier Lenich brick wall.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KZ3Z-BD7 is the Wave 3 index for Jonathan Lenich.",
+        "source": "FamilySearch KZ3Z-BD7",
+        "url": "https://www.familysearch.org/tree/person/details/KZ3Z-BD7",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born November 16, 1818, Hamlin, Bethel Township; died August 10, 1896, Fredericksburg; father of Catherine A. Lenich.",
+        "source": "FamilySearch KZ3Z-BD7",
+        "url": "https://www.familysearch.org/tree/person/details/KZ3Z-BD7",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-eckenroth": {
+    "personId": "p-mary-eckenroth",
+    "name": "Mary Elizabeth Eckenroth",
+    "branch": "maternal",
+    "headline": "Lebanon Eckenroth mother of Kate Lenich",
+    "story": "Mary Elizabeth Eckenroth was born on June 29, 1820, in Lebanon, and died on October 19, 1888. She married Jonathan Lenich about 1838 in Lebanon and was the mother of Catherine A. Lenich.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MMZ2-LZ7 is the Wave 3 index for Mary Elizabeth Eckenroth.",
+        "source": "FamilySearch MMZ2-LZ7",
+        "url": "https://www.familysearch.org/tree/person/details/MMZ2-LZ7",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born June 29, 1820, Lebanon; died October 19, 1888; married Jonathan Lenich about 1838.",
+        "source": "FamilySearch MMZ2-LZ7",
+        "url": "https://www.familysearch.org/tree/person/details/MMZ2-LZ7",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-heinrich-lenig": {
+    "personId": "p-heinrich-lenig",
+    "name": "Heinrich Lenig",
+    "branch": "maternal",
+    "headline": "Probable father of Jonathan Lenich",
+    "story": "Heinrich Lenig lived from 1776 to 1826. He is placed as Jonathan Lenich's father, with Maria Barbara Walborn as the mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile K23Q-PQZ is the Wave 3 index for Heinrich Lenig.",
+        "source": "FamilySearch K23Q-PQZ",
+        "url": "https://www.familysearch.org/tree/person/details/K23Q-PQZ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-walborn": {
+    "personId": "p-maria-walborn",
+    "name": "Maria Barbara Walborn",
+    "branch": "maternal",
+    "headline": "Probable mother of Jonathan Lenich",
+    "story": "Maria Barbara Walborn lived from 1775 to 1842. She is placed as Heinrich Lenig's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile K23Q-P7Q is the Wave 3 index for Maria Barbara Walborn.",
+        "source": "FamilySearch K23Q-P7Q",
+        "url": "https://www.familysearch.org/tree/person/details/K23Q-P7Q",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-peter-eckenroth": {
+    "personId": "p-peter-eckenroth",
+    "name": "Peter Eckenroth",
+    "branch": "maternal",
+    "headline": "Probable father of Mary Elizabeth Eckenroth",
+    "story": "Peter Eckenroth lived from 1785 to 1851. He is placed as Mary Elizabeth Eckenroth's father, with Sarah Young as her mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile P74B-HQZ is the Wave 3 index for Peter Eckenroth.",
+        "source": "FamilySearch P74B-HQZ",
+        "url": "https://www.familysearch.org/tree/person/details/P74B-HQZ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-sarah-young": {
+    "personId": "p-sarah-young",
+    "name": "Sarah Young",
+    "branch": "maternal",
+    "headline": "Probable mother of Mary Elizabeth Eckenroth",
+    "story": "Sarah Young lived from 1793 to 1849. She is placed as Peter Eckenroth's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MRRN-2FX is the Wave 3 index for Sarah Young.",
+        "source": "FamilySearch MRRN-2FX",
+        "url": "https://www.familysearch.org/tree/person/details/MRRN-2FX",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-michael-beamesderfer": {
+    "personId": "p-michael-beamesderfer",
+    "name": "Michael Beamesderfer (Biemensdorfer)",
+    "branch": "maternal",
+    "headline": "Christened at Schaefferstown, father of Adam Beamesderfer",
+    "story": "Michael Beamesderfer, also Biemensdorfer, was born on February 7, 1816, in Lebanon, christened at Schaefferstown, and died on December 21, 1888. He was buried at Schaefferstown Cemetery. He and Ellen Nora Adams were the parents of Adam Beamesderfer.\n\nFamilySearch had already named Michael and Ellen as Adam's parents, with ages at Adam's birth. Wave 3 adds Michael's own dates and burial.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MR5N-1GT is the Wave 3 index for Michael Beamesderfer (Biemensdorfer).",
+        "source": "FamilySearch MR5N-1GT",
+        "url": "https://www.familysearch.org/tree/person/details/MR5N-1GT",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born February 7, 1816, Lebanon; christened Schaefferstown; died December 21, 1888; buried Schaefferstown Cemetery.",
+        "source": "FamilySearch MR5N-1GT",
+        "url": "https://www.familysearch.org/tree/person/details/MR5N-1GT",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-ellen-adams": {
+    "personId": "p-ellen-adams",
+    "name": "Ellen Nora (Elenora) Adams",
+    "branch": "maternal",
+    "headline": "Mother of twelve, including Adam Beamesderfer",
+    "story": "Ellen Nora, or Elenora, Adams was born on March 30, 1816, and died on August 21, 1875. She married Michael Beamesderfer about 1835. They had twelve children, including Adam, born in 1855.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile K298-GCF is the Wave 3 index for Ellen Nora (Elenora) Adams.",
+        "source": "FamilySearch K298-GCF",
+        "url": "https://www.familysearch.org/tree/person/details/K298-GCF",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born March 30, 1816; died August 21, 1875; married about 1835; 12 children.",
+        "source": "FamilySearch K298-GCF",
+        "url": "https://www.familysearch.org/tree/person/details/K298-GCF",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-michael-beamesderfer-sr": {
+    "personId": "p-michael-beamesderfer-sr",
+    "name": "Michael Beamesderfer Sr.",
+    "branch": "maternal",
+    "headline": "Probable father of Michael Beamesderfer",
+    "story": "Michael Beamesderfer Sr. lived from 1786 to 1876. He is placed as the father of the younger Michael, with Eva Roth as the mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile G9MD-VCB is the Wave 3 index for Michael Beamesderfer Sr..",
+        "source": "FamilySearch G9MD-VCB",
+        "url": "https://www.familysearch.org/tree/person/details/G9MD-VCB",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-eva-roth": {
+    "personId": "p-eva-roth",
+    "name": "Eva Roth (Eva Jane Rhoades)",
+    "branch": "maternal",
+    "headline": "Probable mother of Michael Beamesderfer",
+    "story": "Eva Roth, also recorded as Eva Jane Rhoades, lived from 1787 to 1858. She is placed as Michael Beamesderfer Sr.'s wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile GGP5-DFZ is the Wave 3 index for Eva Roth (Eva Jane Rhoades).",
+        "source": "FamilySearch GGP5-DFZ",
+        "url": "https://www.familysearch.org/tree/person/details/GGP5-DFZ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-isaac-adams": {
+    "personId": "p-isaac-adams",
+    "name": "Isaac Adams",
+    "branch": "maternal",
+    "headline": "Probable father of Ellen Adams; no dates and no mother listed",
+    "story": "Isaac Adams is placed as Ellen Nora Adams's father. No birth or death dates are recorded in the Wave 3 brief, and no mother is listed. This is a partial dead end, marked probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile G1ZR-PQQ is the Wave 3 index for Isaac Adams.",
+        "source": "FamilySearch G1ZR-PQQ",
+        "url": "https://www.familysearch.org/tree/person/details/G1ZR-PQQ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Isaac Adams's dates, wife, and parents remain unidentified."
+  },
+  "p-john-mishler": {
+    "personId": "p-john-mishler",
+    "name": "John D. Mishler",
+    "branch": "maternal",
+    "headline": "Lancaster County Mishler, probable father of Elizabeth",
+    "story": "John D. Mishler was born on October 14, 1823, in Cocalico Township, Lancaster County, and died on June 21, 1899, in Lancaster. He married Lusanna Weit on October 2, 1841, and is placed as Elizabeth Mishler's father.\n\nThe link is probable: FamilySearch attaches only two or three sources.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KH34-QW5 is the Wave 3 index for John D. Mishler.",
+        "source": "FamilySearch KH34-QW5",
+        "url": "https://www.familysearch.org/tree/person/details/KH34-QW5",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-lusanna-weit": {
+    "personId": "p-lusanna-weit",
+    "name": "Lusanna Weit",
+    "branch": "maternal",
+    "headline": "Buried at Mount Airy Union Cemetery, probable mother of Elizabeth Mishler",
+    "story": "Lusanna Weit was born on March 21, 1821, and died on April 20, 1909. She was buried at Mount Airy Union Cemetery in Ephrata. She married John D. Mishler on October 2, 1841. The parent link to Elizabeth Mishler is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KHRP-FN2 is the Wave 3 index for Lusanna Weit.",
+        "source": "FamilySearch KHRP-FN2",
+        "url": "https://www.familysearch.org/tree/person/details/KHRP-FN2",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jacob-mischler": {
+    "personId": "p-jacob-mischler",
+    "name": "Jacob Mischler",
+    "branch": "maternal",
+    "headline": "Probable father of John D. Mishler",
+    "story": "Jacob Mischler lived from 1799 to 1889. He married Elizabeth Dornbach on April 5, 1820, and is placed as John D. Mishler's father. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L5N7-5LL is the Wave 3 index for Jacob Mischler.",
+        "source": "FamilySearch L5N7-5LL",
+        "url": "https://www.familysearch.org/tree/person/details/L5N7-5LL",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-elizabeth-dornbach": {
+    "personId": "p-elizabeth-dornbach",
+    "name": "Elizabeth Dornbach",
+    "branch": "maternal",
+    "headline": "Married Jacob Mischler in 1820",
+    "story": "Elizabeth Dornbach married Jacob Mischler on April 5, 1820. She is placed as John D. Mishler's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile PQNV-XV8 is the Wave 3 index for Elizabeth Dornbach.",
+        "source": "FamilySearch PQNV-XV8",
+        "url": "https://www.familysearch.org/tree/person/details/PQNV-XV8",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-christoph-wheit": {
+    "personId": "p-christoph-wheit",
+    "name": "Christoph Wheit",
+    "branch": "maternal",
+    "headline": "Probable father of Lusanna Weit",
+    "story": "Christoph Wheit lived from 1781 to 1859. He is placed as Lusanna Weit's father, with Maria Schlebach as her mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MR5V-ZMY is the Wave 3 index for Christoph Wheit.",
+        "source": "FamilySearch MR5V-ZMY",
+        "url": "https://www.familysearch.org/tree/person/details/MR5V-ZMY",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-schlebach": {
+    "personId": "p-maria-schlebach",
+    "name": "Maria Schlebach",
+    "branch": "maternal",
+    "headline": "Probable mother of Lusanna Weit",
+    "story": "Maria Schlebach lived from 1783 to 1857. She is placed as Christoph Wheit's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LVDK-5CN is the Wave 3 index for Maria Schlebach.",
+        "source": "FamilySearch LVDK-5CN",
+        "url": "https://www.familysearch.org/tree/person/details/LVDK-5CN",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-heinrich-frantz-jr": {
+    "personId": "p-heinrich-frantz-jr",
+    "name": "Heinrich (Henry) Frantz Jr.",
+    "branch": "paternal",
+    "headline": "Revolutionary and 1812 veteran, father of Barbara Frantz",
+    "story": "Heinrich, or Henry, Frantz Jr. was born on April 17, 1753, and died on December 5, 1836. He was buried at Plainfield Cemetery in Wind Gap, Northampton County. He served in the Revolutionary War beginning in January 1776 and later in the War of 1812. He and Maria Catharina Hahn were the parents of Barbara Frantz, Philip Allwein's first wife.\n\nBarbara's own record still carries a caution: FamilySearch shows a duplicate sibling Barbara Frantz born in 1783, and the places attached to her life wander among Berks, Northampton, and Lebanon.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L7TT-5M7 is the Wave 3 index for Heinrich (Henry) Frantz Jr..",
+        "source": "FamilySearch L7TT-5M7",
+        "url": "https://www.familysearch.org/tree/person/details/L7TT-5M7",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born April 17, 1753; died December 5, 1836; buried Plainfield Cemetery, Wind Gap; Revolutionary War from January 1776 and War of 1812.",
+        "source": "FamilySearch L7TT-5M7",
+        "url": "https://www.familysearch.org/tree/person/details/L7TT-5M7",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-hahn": {
+    "personId": "p-maria-hahn",
+    "name": "Maria Catharina Hahn",
+    "branch": "paternal",
+    "headline": "Hahn mother of Barbara Frantz",
+    "story": "Maria Catharina Hahn was born on May 18, 1756, and died on April 18, 1842, in Plainfield Township. She married Heinrich Frantz Jr. and was the mother of Barbara Frantz Allwein.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH29-FQ4 is the Wave 3 index for Maria Catharina Hahn.",
+        "source": "FamilySearch LH29-FQ4",
+        "url": "https://www.familysearch.org/tree/person/details/LH29-FQ4",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born May 18, 1756; died April 18, 1842, Plainfield Township; mother of Barbara Frantz.",
+        "source": "FamilySearch LH29-FQ4",
+        "url": "https://www.familysearch.org/tree/person/details/LH29-FQ4",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-heinrich-frantz": {
+    "personId": "p-heinrich-frantz",
+    "name": "Heinrich Frantz",
+    "branch": "paternal",
+    "headline": "Alsatian immigrant of 1747, buried at Tohickon",
+    "story": "Heinrich Frantz was born on November 15, 1716, at Diedendorf in Alsace, and died on March 14, 1777, in Northampton County. He was buried at Tohickon Cemetery in Bucks County. He immigrated in 1747 by way of Philadelphia and married on June 23, 1744. He was the father of Heinrich Frantz Jr.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile K2B3-518 is the Wave 3 index for Heinrich Frantz.",
+        "source": "FamilySearch K2B3-518",
+        "url": "https://www.familysearch.org/tree/person/details/K2B3-518",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born November 15, 1716, Diedendorf, Alsace; died March 14, 1777; buried Tohickon Cemetery, Bucks County; immigrated 1747 via Philadelphia; married June 23, 1744.",
+        "source": "FamilySearch K2B3-518",
+        "url": "https://www.familysearch.org/tree/person/details/K2B3-518",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-girardin": {
+    "personId": "p-maria-girardin",
+    "name": "Maria Susanna Girardin",
+    "branch": "paternal",
+    "headline": "Diedendorf-born wife of Heinrich Frantz, marked probable",
+    "story": "Maria Susanna Girardin was born on December 24, 1727, at Diedendorf, and died in January 1782 at Chestnut Hill in Northampton County. She is placed as Heinrich Frantz's wife. The person is well dated, but Wave 3 marks the link probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile G3TZ-YX5 is the Wave 3 index for Maria Susanna Girardin.",
+        "source": "FamilySearch G3TZ-YX5",
+        "url": "https://www.familysearch.org/tree/person/details/G3TZ-YX5",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-peter-hahn": {
+    "personId": "p-peter-hahn",
+    "name": "Peter Philip Hahn",
+    "branch": "paternal",
+    "headline": "Weaver and farmer who arrived on the Phoenix in 1744",
+    "story": "Peter Philip Hahn was born on December 15, 1715, in Germany, and died on November 12, 1800, in Plainfield Township. He was a weaver and farmer. He arrived on October 20, 1744, on the ship Phoenix, took a 25-acre land warrant in 1753, and belonged to the German Reformed church. He was the father of Maria Catharina Hahn.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile KDQ1-TZL is the Wave 3 index for Peter Philip Hahn.",
+        "source": "FamilySearch KDQ1-TZL",
+        "url": "https://www.familysearch.org/tree/person/details/KDQ1-TZL",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Arrived October 20, 1744, on the ship Phoenix; weaver and farmer; 25-acre land warrant 1753; German Reformed.",
+        "source": "FamilySearch KDQ1-TZL",
+        "url": "https://www.familysearch.org/tree/person/details/KDQ1-TZL",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-anna-hausmann": {
+    "personId": "p-anna-hausmann",
+    "name": "Anna Engel Hausmann",
+    "branch": "paternal",
+    "headline": "Probable wife of Peter Philip Hahn",
+    "story": "Anna Engel Hausmann was born on May 3, 1716, in Germany, and died on August 15, 1799, in Plainfield Township. She is placed as Peter Philip Hahn's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L8H5-RJ1 is the Wave 3 index for Anna Engel Hausmann.",
+        "source": "FamilySearch L8H5-RJ1",
+        "url": "https://www.familysearch.org/tree/person/details/L8H5-RJ1",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-george-adam-arentz": {
+    "personId": "p-george-adam-arentz",
+    "name": "George Adam Arentz",
+    "branch": "maternal",
+    "headline": "Bally Arentz father of Elizabeth, Philip Allwein's second wife",
+    "story": "George Adam Arentz was born on September 2, 1781, at Bally in Berks County, and died on August 2, 1855, in Lebanon. He married Margaret Mary Eck on January 22, 1805, at Goshenhoppen. He is placed as the father of Elizabeth Eck Arentz.\n\nWave 3 lists him as verified or probable. Because that status is mixed, this chronicle keeps a yellow warning on him.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LCWJ-4LV is the Wave 3 index for George Adam Arentz.",
+        "source": "FamilySearch LCWJ-4LV",
+        "url": "https://www.familysearch.org/tree/person/details/LCWJ-4LV",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-margaret-eck": {
+    "personId": "p-margaret-eck",
+    "name": "Margaret Mary Eck",
+    "branch": "maternal",
+    "headline": "Longswamp Eck mother of Elizabeth, dead in 1809",
+    "story": "Margaret Mary Eck was born on August 8, 1783, in Longswamp, and died on June 26, 1809, in Washington Township, Berks County. She married George Adam Arentz on January 22, 1805, at Goshenhoppen. She was the mother of Elizabeth Eck Arentz, born in 1805.\n\nMargaret died when Elizabeth was about four. The earlier Mary-versus-Margaret question on Elizabeth's record is settled here in favor of Margaret.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 2HM9-PVQ is the Wave 3 index for Margaret Mary Eck.",
+        "source": "FamilySearch 2HM9-PVQ",
+        "url": "https://www.familysearch.org/tree/person/details/2HM9-PVQ",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born August 8, 1783, Longswamp; died June 26, 1809, Washington Township; married January 22, 1805, Goshenhoppen.",
+        "source": "FamilySearch 2HM9-PVQ",
+        "url": "https://www.familysearch.org/tree/person/details/2HM9-PVQ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jacob-arentz": {
+    "personId": "p-jacob-arentz",
+    "name": "Jacob (James) Arentz",
+    "branch": "maternal",
+    "headline": "Verified person with two conflicting FamilySearch parent sets",
+    "story": "Jacob, or James, Arentz was born on November 14, 1737, at Assumstadt in Baden-Württemberg, and died on January 21, 1807, at Bally. He married Margaret Schmidt on April 22, 1770, at Goshenhoppen. He was the father of George Adam Arentz.\n\nThe man himself is well identified. A yellow warning remains because FamilySearch attaches two conflicting parent sets, and those European parents are not imported here.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LCZP-ZMV is the Wave 3 index for Jacob (James) Arentz.",
+        "source": "FamilySearch LCZP-ZMV",
+        "url": "https://www.familysearch.org/tree/person/details/LCZP-ZMV",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Which of the two FamilySearch parent sets, if either, belongs to Jacob Arentz remains unresolved."
+  },
+  "p-margaret-schmidt-arentz": {
+    "personId": "p-margaret-schmidt-arentz",
+    "name": "Margaret Schmidt",
+    "branch": "maternal",
+    "headline": "Wife of Jacob Arentz, mother of George Adam Arentz",
+    "story": "Margaret Schmidt was born in 1743 and died on July 6, 1811, in District Township, Berks County. She married Jacob Arentz on April 22, 1770, at Goshenhoppen and was the mother of George Adam Arentz.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LCZP-67R is the Wave 3 index for Margaret Schmidt.",
+        "source": "FamilySearch LCZP-67R",
+        "url": "https://www.familysearch.org/tree/person/details/LCZP-67R",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-joseph-eck": {
+    "personId": "p-joseph-eck",
+    "name": "Joseph Eck",
+    "branch": "maternal",
+    "headline": "Pennsylvania militia soldier and father of Margaret Mary Eck",
+    "story": "Joseph Eck was born on November 9, 1757, in Rockland Township, and died on August 6, 1827, in Berks County. He served in the Pennsylvania militia. He and Mary Agatha Riffel were the parents of Margaret Mary Eck. His parents were Johannes Eck and Maria Eva Catharine Stahl.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LR5W-9TB is the Wave 3 index for Joseph Eck.",
+        "source": "FamilySearch LR5W-9TB",
+        "url": "https://www.familysearch.org/tree/person/details/LR5W-9TB",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born November 9, 1757, Rockland Township; died August 6, 1827, Berks County; Pennsylvania militia soldier.",
+        "source": "FamilySearch LR5W-9TB",
+        "url": "https://www.familysearch.org/tree/person/details/LR5W-9TB",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-mary-riffel": {
+    "personId": "p-mary-riffel",
+    "name": "Mary Agatha Riffel",
+    "branch": "maternal",
+    "headline": "Longswamp mother of Margaret Mary Eck",
+    "story": "Mary Agatha Riffel was born on August 8, 1761, in Pennsylvania, and died on September 27, 1833, in Longswamp. She married Joseph Eck and was the mother of Margaret Mary Eck.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile MRC1-MZT is the Wave 3 index for Mary Agatha Riffel.",
+        "source": "FamilySearch MRC1-MZT",
+        "url": "https://www.familysearch.org/tree/person/details/MRC1-MZT",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-johannes-eck": {
+    "personId": "p-johannes-eck",
+    "name": "Johannes Eck",
+    "branch": "maternal",
+    "headline": "Son of gunmaker Jacob Egg, father of Joseph Eck",
+    "story": "Johannes Eck was the son of Jacob Egg, the 1741 Marlborough immigrant gunmaker, and the father of Joseph Eck. His wife was Maria Eva Catharine Stahl.\n\nJohannes is the hinge of an Eck pedigree collapse: his father Jacob Egg was also the father of Anna Maria Eck, who married Valentine Weibel. The same immigrant gunmaker therefore stands behind both Catharine Weibel Allwein and Elizabeth Eck Arentz.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile 9JHP-NT1 is the Wave 3 index for Johannes Eck.",
+        "source": "FamilySearch 9JHP-NT1",
+        "url": "https://www.familysearch.org/tree/person/details/9JHP-NT1",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Son of Jacob Egg; father of Joseph Eck; wife Maria Eva Catharine Stahl.",
+        "source": "FamilySearch 9JHP-NT1",
+        "url": "https://www.familysearch.org/tree/person/details/9JHP-NT1",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-maria-stahl": {
+    "personId": "p-maria-stahl",
+    "name": "Maria Eva Catharine Stahl",
+    "branch": "maternal",
+    "headline": "Wife of Johannes Eck",
+    "story": "Maria Eva Catharine Stahl was the wife of Johannes Eck and the mother of Joseph Eck. Wave 3 does not supply her dates.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LLCG-TCC is the Wave 3 index for Maria Eva Catharine Stahl.",
+        "source": "FamilySearch LLCG-TCC",
+        "url": "https://www.familysearch.org/tree/person/details/LLCG-TCC",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-valentine-weibel": {
+    "personId": "p-valentine-weibel",
+    "name": "Valentine (Johan) Weibel",
+    "branch": "both",
+    "headline": "Alsatian weaver and farmer, buried at Goshenhoppen",
+    "story": "Valentine, or Johan, Weibel was born in 1720 at Gundershoffen in Alsace, and died on February 28, 1777, in Greenwich Township, Berks County. He was buried at Goshenhoppen. He was a weaver and farmer. His will is dated February 20, 1777. He and Anna Maria Eck were the parents of Anna Catharina Weibel, who married Conrad Allwein in 1773.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH5Z-Z7J is the Wave 3 index for Valentine (Johan) Weibel.",
+        "source": "FamilySearch LH5Z-Z7J",
+        "url": "https://www.familysearch.org/tree/person/details/LH5Z-Z7J",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born 1720, Gundershoffen, Alsace; died February 28, 1777, Greenwich Township; buried Goshenhoppen; weaver and farmer; will dated February 20, 1777.",
+        "source": "FamilySearch LH5Z-Z7J",
+        "url": "https://www.familysearch.org/tree/person/details/LH5Z-Z7J",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-anna-maria-eck": {
+    "personId": "p-anna-maria-eck",
+    "name": "Anna Maria Eck",
+    "branch": "both",
+    "headline": "Swiss-born Eck daughter of Jacob Egg, with a 1722/1727 baptism conflict",
+    "story": "Anna Maria Eck was born on February 4, 1727, at Oberbuchsiten in Solothurn, Switzerland, and died on June 13, 1807, at Taneytown, Maryland. She was buried at Bally. She married Valentine Weibel and was the mother of Anna Catharina Weibel.\n\nA research note remains: records disagree between a 1722 and a 1727 baptism. She was a daughter of Jacob Egg, the same gunmaker who fathered Johannes Eck.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH5Z-XXX is the Wave 3 index for Anna Maria Eck.",
+        "source": "FamilySearch LH5Z-XXX",
+        "url": "https://www.familysearch.org/tree/person/details/LH5Z-XXX",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Born February 4, 1727, Oberbuchsiten, Switzerland; died June 13, 1807, Taneytown, Maryland; buried Bally; 1722 vs 1727 baptism conflict.",
+        "source": "FamilySearch LH5Z-XXX",
+        "url": "https://www.familysearch.org/tree/person/details/LH5Z-XXX",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-johann-jacob-wiebel": {
+    "personId": "p-johann-jacob-wiebel",
+    "name": "Johann Jacob Wiebel",
+    "branch": "both",
+    "headline": "Uncertain Weibel grandfather, with two conflicting parent sets",
+    "story": "Johann Jacob Wiebel lived from 1685 to February 1748 in Württemberg. He is placed as Valentine Weibel's father. The link is uncertain: FamilySearch attaches two conflicting parent sets, and those parents are not imported.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile GCG8-4XN is the Wave 3 index for Johann Jacob Wiebel.",
+        "source": "FamilySearch GCG8-4XN",
+        "url": "https://www.familysearch.org/tree/person/details/GCG8-4XN",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Which parent set, if either, belongs to Johann Jacob Wiebel remains unresolved."
+  },
+  "p-anna-kheen": {
+    "personId": "p-anna-kheen",
+    "name": "Anna Catharina Kheen",
+    "branch": "both",
+    "headline": "Probable Swiss mother of Valentine Weibel",
+    "story": "Anna Catharina Kheen was born in 1695 in Switzerland. She is placed as Johann Jacob Wiebel's wife and Valentine Weibel's mother. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LHFC-TLZ is the Wave 3 index for Anna Catharina Kheen.",
+        "source": "FamilySearch LHFC-TLZ",
+        "url": "https://www.familysearch.org/tree/person/details/LHFC-TLZ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-jacob-egg": {
+    "personId": "p-jacob-egg",
+    "name": "Jacob Egg",
+    "branch": "both",
+    "headline": "Gunmaker and locksmith of the 1741 Marlborough, father of two Eck lines",
+    "story": "Jacob Egg was born in 1698 and died in February 1748 in Upper Salford, Montgomery County. He was a gunmaker and locksmith. He arrived on September 23, 1741, on the ship Marlborough, and left a will in 1748.\n\nHe was the father of Anna Maria Eck, who married Valentine Weibel, and of Johannes Eck, grandfather of Elizabeth Eck Arentz. That is a true pedigree collapse: one immigrant craftsman stands behind both of Philip Allwein's wives' maternal Eck ancestry. He appears at more than one generation on the fan chart because those two Eck paths are not the same length.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile L4T1-VNJ is the Wave 3 index for Jacob Egg.",
+        "source": "FamilySearch L4T1-VNJ",
+        "url": "https://www.familysearch.org/tree/person/details/L4T1-VNJ",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Gunmaker and locksmith; arrived September 23, 1741, on the ship Marlborough; will 1748; died February 1748, Upper Salford; father of Anna Maria Eck and Johannes Eck.",
+        "source": "FamilySearch L4T1-VNJ",
+        "url": "https://www.familysearch.org/tree/person/details/L4T1-VNJ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
+  },
+  "p-anna-kilcher": {
+    "personId": "p-anna-kilcher",
+    "name": "Anna Maria Margaret Kilcher",
+    "branch": "both",
+    "headline": "Probable wife of gunmaker Jacob Egg",
+    "story": "Anna Maria Margaret Kilcher lived about 1700 to about 1740. She is placed as Jacob Egg's wife. The link is probable.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile LH2Q-2HJ is the Wave 3 index for Anna Maria Margaret Kilcher.",
+        "source": "FamilySearch LH2Q-2HJ",
+        "url": "https://www.familysearch.org/tree/person/details/LH2Q-2HJ",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": null
   }
 }

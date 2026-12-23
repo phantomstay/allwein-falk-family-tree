@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Dataset, Person } from "../types";
-import { confidenceLabel, confidenceReason, displayName, isSharedAncestor, isUncertain, lifespan, relationshipsFor } from "../lib/family";
+import { confidenceLabel, confidenceReason, displayName, isSharedAncestor, isUncertain, lifespan, relationshipsFor, sharedAncestorLabel } from "../lib/family";
 import { FAN_SIZE, FanChart, type FanHover } from "./FanChart";
 
 interface TreeViewProps {
@@ -12,7 +12,15 @@ interface TreeViewProps {
 
 export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeViewProps) {
   const stageRef = useRef<HTMLDivElement>(null);
-  const [maxGeneration, setMaxGeneration] = useState(10);
+  const maxAvailableGeneration = useMemo(() => {
+    const deepest = dataset.people.reduce((max, person) => {
+      const numbers = person.ahnenNumbers?.length ? person.ahnenNumbers : person.ahnenNumber ? [person.ahnenNumber] : [];
+      const personMax = numbers.reduce((inner, ahnen) => Math.max(inner, Math.floor(Math.log2(ahnen)) + 1), person.generation || 1);
+      return Math.max(max, personMax);
+    }, 10);
+    return Math.max(10, deepest);
+  }, [dataset.people]);
+  const [maxGeneration, setMaxGeneration] = useState(11);
   const [scale, setScale] = useState(1);
   const [fitScale, setFitScale] = useState(1);
   const [offset, setOffset] = useState({ x: 0, y: 0 });
@@ -66,6 +74,7 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
     const ahnen = person?.ahnenNumber;
     if (!ahnen) return;
     const generation = Math.floor(Math.log2(ahnen)) + 1;
+    if (generation > maxGeneration) setMaxGeneration(generation);
     const count = 2 ** (generation - 1);
     const index = ahnen - count;
     const span = 180 / count;
@@ -83,7 +92,7 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
       x: rect.width / 2 - x * nextScale,
       y: rect.height / 2 - y * nextScale,
     });
-  }, [focusToken]);
+  }, [focusToken, maxGeneration]);
 
   const zoomAt = (nextScale: number, clientX: number, clientY: number) => {
     const stage = stageRef.current;
@@ -185,7 +194,7 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
           <span>
             {lifespan(hover.person)} · {relationshipsFor(hover.person).join(" · ")}
           </span>
-          {isSharedAncestor(hover.person) ? <em>Shared ancestor (both lines)</em> : null}
+          {isSharedAncestor(hover.person) ? <em>{sharedAncestorLabel(hover.person)}</em> : null}
           {isUncertain(hover.person) ? (
             <em className="tooltip-warn">
               ⚠ {confidenceLabel(hover.person)} · {confidenceReason(hover.person)}
@@ -198,7 +207,7 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
       <div className="context-pill">
         <label className="pill-select">
           <select value={maxGeneration} onChange={(event) => setMaxGeneration(Number(event.target.value))} aria-label="Generations">
-            {Array.from({ length: 10 }, (_, index) => index + 1).map((generation) => (
+            {Array.from({ length: maxAvailableGeneration }, (_, index) => index + 1).map((generation) => (
               <option key={generation} value={generation}>
                 {generation} generations
               </option>
