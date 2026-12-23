@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import type { Artifact, Dataset } from "../types";
-import { artifactImageSrc, isArtisticReconstruction } from "../lib/family";
+import { artifactImageSrc, isArtisticReconstruction, isHistoricalImage } from "../lib/family";
 
 interface ArtifactsViewProps {
   dataset: Dataset;
@@ -111,6 +111,7 @@ function ArtifactCard({ artifact, onOpen }: { artifact: Artifact; onOpen: (id: s
       )}
       {reconstruction ? <span className="recon-chip on-card">Artistic reconstruction — not a photograph</span> : null}
       {artifact.imageKind === "archival-scan" ? <span className="scan-chip">Primary-source scan</span> : null}
+      {isHistoricalImage(artifact) ? <span className="history-chip on-card">Period image</span> : null}
       <span className="artifact-meta">
         <strong>{artifact.title}</strong>
         <em>

@@ -8,6 +8,7 @@ import {
   childrenOf,
   initials,
   isArtisticReconstruction,
+  isHistoricalImage,
   isMustRead,
   isSharedAncestor,
   sharedAncestorLabel,
@@ -175,18 +176,45 @@ export function PersonPanel({
                 <h3>Primary sources & artifacts</h3>
                 <span>{artifacts.length}</span>
               </div>
-              <div className="thumb-row">
-                {artifacts.map((artifact) => {
-                  const src = artifactImageSrc(artifact);
-                  return (
-                    <button key={artifact.id} type="button" className="thumb" onClick={() => onOpenArtifact(artifact.id)}>
-                      {src ? <img src={src} alt="" /> : <span className="thumb-doc">{artifact.type}</span>}
-                      {isArtisticReconstruction(artifact) ? <span className="recon-chip">Artistic reconstruction</span> : null}
-                      <em>{artifact.title}</em>
-                    </button>
-                  );
-                })}
-              </div>
+              {artifacts.some((artifact) => isHistoricalImage(artifact) && artifactImageSrc(artifact)) ? (
+                <div className="profile-paintings">
+                  {artifacts
+                    .filter((artifact) => isHistoricalImage(artifact) && artifactImageSrc(artifact))
+                    .map((artifact) => {
+                      const src = artifactImageSrc(artifact);
+                      return (
+                        <button
+                          key={artifact.id}
+                          type="button"
+                          className="profile-painting"
+                          onClick={() => onOpenArtifact(artifact.id)}
+                        >
+                          {src ? <img src={src} alt={artifact.title} /> : null}
+                          <span className="history-chip">Period image</span>
+                          <strong>{artifact.title}</strong>
+                          {artifact.summary ? <p>{artifact.summary}</p> : null}
+                          {artifact.archiveCitation ? <em>{artifact.archiveCitation}</em> : null}
+                        </button>
+                      );
+                    })}
+                </div>
+              ) : null}
+              {artifacts.some((artifact) => !isHistoricalImage(artifact) || !artifactImageSrc(artifact)) ? (
+                <div className="thumb-row">
+                  {artifacts
+                    .filter((artifact) => !isHistoricalImage(artifact) || !artifactImageSrc(artifact))
+                    .map((artifact) => {
+                      const src = artifactImageSrc(artifact);
+                      return (
+                        <button key={artifact.id} type="button" className="thumb" onClick={() => onOpenArtifact(artifact.id)}>
+                          {src ? <img src={src} alt="" /> : <span className="thumb-doc">{artifact.type}</span>}
+                          {isArtisticReconstruction(artifact) ? <span className="recon-chip">Artistic reconstruction</span> : null}
+                          <em>{artifact.title}</em>
+                        </button>
+                      );
+                    })}
+                </div>
+              ) : null}
             </section>
           ) : null}
           <section>
