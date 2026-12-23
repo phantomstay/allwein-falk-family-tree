@@ -159,7 +159,7 @@ export function artifactIdsForLabel(label: string): string[] {
     [/philip alwine/, "art-census-1850-philip"],
   ];
   for (const [pattern, id] of rules) {
-    if (pattern.test(text)) ids.push(id);
+    if (pattern.test(text) && !ids.includes(id)) ids.push(id);
   }
   return ids;
 }

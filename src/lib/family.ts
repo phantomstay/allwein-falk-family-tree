@@ -96,11 +96,17 @@ export function relationshipsFor(person: Person): string[] {
       ? [person.ahnenNumber]
       : [];
   if (numbers.length === 0) return person.familyAdded ? ["Family addition"] : ["Relative"];
-  return numbers.map((n) => relationshipLabel(n));
+  return [...new Set(numbers.map((n) => relationshipLabel(n)))];
 }
 
 export function isSharedAncestor(person: Person): boolean {
   return (person.ahnenNumbers?.length ?? 0) > 1 || person.branch === "both";
+}
+
+export function sharedAncestorLabel(person: Person): string {
+  if (person.branch === "both") return "Shared ancestor (both lines)";
+  if ((person.ahnenNumbers?.length ?? 0) > 1) return "Shared ancestor (pedigree collapse)";
+  return "Shared ancestor";
 }
 
 export function isUncertain(person: Person): boolean {
@@ -114,6 +120,8 @@ export function confidenceLabel(person: Person): string {
 }
 
 export function confidenceReason(person: Person): string {
+  const confidenceNote = person.confidenceNote?.trim();
+  if (confidenceNote) return confidenceNote;
   const note = person.notes?.trim();
   if (note) return note;
   const bio = person.bio?.trim();
@@ -126,7 +134,14 @@ export function personById(dataset: Dataset, id: string): Person | undefined {
 }
 
 export function childrenOf(dataset: Dataset, personId: string): Person[] {
-  return dataset.people.filter((person) => person.parentIds.includes(personId));
+  const seen = new Set<string>();
+  const children: Person[] = [];
+  for (const person of dataset.people) {
+    if (!person.parentIds.includes(personId) || seen.has(person.id) || person.id === personId) continue;
+    seen.add(person.id);
+    children.push(person);
+  }
+  return children;
 }
 
 export function artifactsForPerson(dataset: Dataset, person: Person): Artifact[] {
@@ -280,13 +295,18 @@ export function mergeOverlay(base: Dataset, overlay: FamilyOverlay): Dataset {
 
 export function slotPersonMap(dataset: Dataset): Map<number, Person> {
   const map = new Map<number, Person>();
+  const seenIds = new Set<string>();
   for (const person of dataset.people) {
+    if (seenIds.has(person.id)) continue;
+    seenIds.add(person.id);
     const numbers = person.ahnenNumbers?.length
       ? person.ahnenNumbers
       : person.ahnenNumber
         ? [person.ahnenNumber]
         : [];
-    for (const number of numbers) map.set(number, person);
+    for (const number of numbers) {
+      if (!map.has(number)) map.set(number, person);
+    }
   }
   return map;
 }

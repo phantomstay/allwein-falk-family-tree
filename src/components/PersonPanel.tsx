@@ -9,6 +9,7 @@ import {
   initials,
   isArtisticReconstruction,
   isSharedAncestor,
+  sharedAncestorLabel,
   lifespan,
   personById,
   relationshipsFor,
@@ -84,7 +85,7 @@ export function PersonPanel({
       <div className="badge-row">
         {person.confidence === "verified" ? <span className="badge">Verified</span> : null}
         {person.familyAdded ? <span className="badge">Family addition</span> : null}
-        {isSharedAncestor(person) ? <span className="badge shared">Shared ancestor (both lines)</span> : null}
+        {isSharedAncestor(person) ? <span className="badge shared">{sharedAncestorLabel(person)}</span> : null}
         {person.living ? <span className="badge">Living</span> : null}
       </div>
       <dl className="fact-grid">

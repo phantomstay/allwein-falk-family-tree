@@ -1,6 +1,6 @@
 # Allwein & Falk Family Tree
 
-A story-driven family chronicle for Luke Anthony Allwein. The five views — Tree, Artifacts, Timeline, Places, and Chronicle — use the verified research record in `public/data`, including Wave 1 primary-source scans.
+A story-driven family chronicle for Luke Anthony Allwein. The five views — Tree, Artifacts, Timeline, Places, and Chronicle — use the verified research record in `public/data`, including Wave 1 primary-source scans and the Wave 3 FamilySearch ancestor expansion.
 
 Mary E. (Arnold) Allwein is recorded as born on August 17, 1939.
 
@@ -8,6 +8,8 @@ Mary E. (Arnold) Allwein is recorded as born on August 17, 1939.
 
 ```bash
 npm install
+npm run validate
+npm run build
 npm run dev
 ```
 
@@ -21,7 +23,7 @@ A push to `main` builds the app and deploys `dist/` with `.github/workflows/depl
 
 ## Data
 
-- `public/data/dataset.json` — people, sources, artifacts, timeline, places, and open research questions
+- `public/data/dataset.json` — people, sources, artifacts, timeline, places, and open research questions. Shared ancestors keep one ID and list every Ahnentafel number in `ahnenNumbers`. Probable or uncertain links carry `confidenceNote` for the yellow warning labels.
 - `public/data/summary.md` — the family chronicle
 - `public/data/ancestor-stories.json` — headlines, narrative stories, sourced facts, and remaining mysteries for every non-living ancestor
 - `public/artifacts/` — historical images, maps, and the labeled artistic reconstruction of the 1741 ship *St. Andrew*

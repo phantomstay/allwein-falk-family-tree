@@ -155,7 +155,7 @@ export function FanChart({
         const hovered = hoverAhnen === wedge.ahnen;
         const screenChord = wedge.chord * scale;
         const label = fanLabel(wedge.person.name, wedge.generation);
-        const fontSize = wedge.generation <= 2 ? 15 : wedge.generation <= 5 ? 11 : 9;
+        const fontSize = wedge.generation <= 2 ? 15 : wedge.generation <= 5 ? 11 : wedge.generation <= 8 ? 9 : 8;
         const needed = Math.max(72, label.length * fontSize * 0.68);
         const showName = wedge.generation === 1 || (wedge.generation === 2 ? screenChord > 240 : screenChord > needed);
         const showYears = screenChord > needed + 18;
@@ -169,7 +169,7 @@ export function FanChart({
                 y={wedge.labelY - (showYears ? 5 : 0)}
                 textAnchor="middle"
                 className={hovered ? "fan-label is-hot" : "fan-label"}
-                style={{ fontSize: wedge.generation <= 2 ? 15 : wedge.generation <= 5 ? 11 : 9 }}
+                style={{ fontSize }}
               >
                 {wedge.generation === 1 ? "Luke Allwein" : label}
               </text>
@@ -186,7 +186,7 @@ export function FanChart({
             ) : null}
             {showShared ? (
               <text x={wedge.labelX} y={wedge.labelY + 20} textAnchor="middle" className={hovered ? "fan-shared is-hot" : "fan-shared"}>
-                both lines
+                {wedge.person.branch === "both" ? "both lines" : "shared"}
               </text>
             ) : null}
             {isUncertain(wedge.person) ? (
