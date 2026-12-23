@@ -215,7 +215,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "None — his life, career, and personality are warmly documented in his 2025 obituary and family memories."
+      "remainingMystery": "None — his life, career, and personality are warmly documented in his 2025 obituary and family memories.",
+      "mustRead": true,
+      "mustReadReason": "Thirty years at Lebanon Valley Offset, a sharp poker player, and the Fenwick Tavern bought for the free beer."
     },
     {
       "id": "p-mary-arnold",
@@ -587,7 +589,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "His exact Navy ship assignments and WWII service record, and the 1930 census of his childhood household, remain to be pulled."
+      "remainingMystery": "His exact Navy ship assignments and WWII service record, and the 1930 census of his childhood household, remain to be pulled.",
+      "mustRead": true,
+      "mustReadReason": "Son of Danube Swabian immigrants who served in both World War II theaters and worked at Bethlehem Steel."
     },
     {
       "id": "p-marjorie",
@@ -825,7 +829,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "His occupation in Ohio and Lebanon, and the full text of PA Death Certificate #50627, remain to be pulled. A World War I draft card is indexed at ark:/61903/1:1:7TPF-TV6Z."
+      "remainingMystery": "His occupation in Ohio and Lebanon, and the full text of PA Death Certificate #50627, remain to be pulled. A World War I draft card is indexed at ark:/61903/1:1:7TPF-TV6Z.",
+      "mustRead": true,
+      "mustReadReason": "Two Ohio chapters with Dora Day in Toronto and Knox Township, then a final return to Lebanon."
     },
     {
       "id": "p-ethel-day",
@@ -1266,7 +1272,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "The records disagree on the birth year (1891 on the FamilySearch tree, 1892 on the draft card and VA index). The original Csikóstőttős baptism and the full Milwaukee obituary text remain to be pulled."
+      "remainingMystery": "The records disagree on the birth year (1891 on the FamilySearch tree, 1892 on the draft card and VA index). The original Csikóstőttős baptism and the full Milwaukee obituary text remain to be pulled.",
+      "mustRead": true,
+      "mustReadReason": "Came from Csikóstőttős in 1903 as a boy, served in World War I, and died at the Milwaukee soldiers' home."
     },
     {
       "id": "p-anna-bach",
@@ -1382,7 +1390,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "PA Death Certificate #24205 remains to be pulled."
+      "remainingMystery": "PA Death Certificate #24205 remains to be pulled.",
+      "mustRead": true,
+      "mustReadReason": "Arrived at Ellis Island at age 13 on the Ivernia with her mother, not with her father."
     },
     {
       "id": "p-clement",
@@ -1822,7 +1832,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "His 1920/1930 Lebanon census occupation and 1940 death certificate remain useful follow-up images."
+      "remainingMystery": "His 1920/1930 Lebanon census occupation and 1940 death certificate remain useful follow-up images.",
+      "mustRead": true,
+      "mustReadReason": "1906 solo crossing on the Kronprinz Wilhelm from Bremen, six years before Terezija and Anna."
     },
     {
       "id": "p-terezija",
@@ -1881,7 +1893,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "Her Hanich parents remain a probable dead end."
+      "remainingMystery": "Her Hanich parents remain a probable dead end.",
+      "mustRead": true,
+      "mustReadReason": "1912 Ivernia arrival at Ellis Island from Fiume with daughter Anna, reuniting with Joseph."
     },
     {
       "id": "p-francis",
@@ -2700,7 +2714,9 @@
           "certainty": "secondary"
         }
       ],
-      "remainingMystery": "The exact location of his Bethel/North Lebanon blacksmith shop and his 1855 Lebanon County estate/probate file await digitization or courthouse lookup."
+      "remainingMystery": "The exact location of his Bethel/North Lebanon blacksmith shop and his 1855 Lebanon County estate/probate file await digitization or courthouse lookup.",
+      "mustRead": true,
+      "mustReadReason": "Bethel Township blacksmith-farmer whose two marriages split the paternal and maternal Allwein lines."
     },
     {
       "id": "p-barbara-frantz",
@@ -2835,7 +2851,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "The 1804 versus 1805 birth-year difference is narrowed toward March 4, 1805; the original baptism image is still the best check."
+      "remainingMystery": "The 1804 versus 1805 birth-year difference is narrowed toward March 4, 1805; the original baptism image is still the best check.",
+      "mustRead": true,
+      "mustReadReason": "Married widower Philip Allwein at 21 and raised the second Allwein brood that leads to the Falk line."
     },
     {
       "id": "p-conrad",
@@ -2974,7 +2992,9 @@
           "certainty": "secondary"
         }
       ],
-      "remainingMystery": "Two 1806 Dauphin County Sheriff's Deeds (Shff Vol. 1, pp. 100–101) to Conrad Allwine remain un-digitized at the courthouse, and the secondary family claim of an '1802 stone house on Short Road' is not yet verified by primary land records."
+      "remainingMystery": "Two 1806 Dauphin County Sheriff's Deeds (Shff Vol. 1, pp. 100–101) to Conrad Allwine remain un-digitized at the courthouse, and the secondary family claim of an '1802 stone house on Short Road' is not yet verified by primary land records.",
+      "mustRead": true,
+      "mustReadReason": "1773 Sharp Mountain triple Catholic wedding, Revolutionary militia service, and a three-path shared ancestor."
     },
     {
       "id": "p-catherine-weibel",
@@ -3024,7 +3044,9 @@
           "certainty": "secondary"
         }
       ],
-      "remainingMystery": "Her parents are now identified as Valentine Weibel and Anna Maria Eck."
+      "remainingMystery": "Her parents are now identified as Valentine Weibel and Anna Maria Eck.",
+      "mustRead": true,
+      "mustReadReason": "Goshenhoppen founding Catholic family, married beside her sister in the 1773 traveling-priest ceremony."
     },
     {
       "id": "p-hansjacob",
@@ -3114,7 +3136,9 @@
           "certainty": "secondary"
         }
       ],
-      "remainingMystery": "European parents remain disputed. The Leiden Allewijn couple on FamilySearch is rejected here because it conflicts with the Fürfeld/Palatinate evidence."
+      "remainingMystery": "European parents remain disputed. The Leiden Allewijn couple on FamilySearch is rejected here because it conflicts with the Fürfeld/Palatinate evidence.",
+      "mustRead": true,
+      "mustReadReason": "1741 St. Andrew crossing, Bern Township shoemaker, and the Leiden-versus-Palatinate origin mystery."
     },
     {
       "id": "p-katrina",
@@ -3293,7 +3317,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "His WWI military unit and exact postal-service years can be filled in from his WWI Service Compensation file / draft card and PA Death File #070863."
+      "remainingMystery": "His WWI military unit and exact postal-service years can be filled in from his WWI Service Compensation file / draft card and PA Death File #070863.",
+      "mustRead": true,
+      "mustReadReason": "World War I veteran and Lebanon postal worker who lost his first wife in 1924 and rebuilt the Oak Street household."
     },
     {
       "maidenName": "Onofrey",
@@ -3602,7 +3628,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "Pulling PA Death Certificate #045700 (May 20, 1961) will reveal the exact cause of his sudden death on his farm at age 49."
+      "remainingMystery": "Pulling PA Death Certificate #045700 (May 20, 1961) will reveal the exact cause of his sudden death on his farm at age 49.",
+      "mustRead": true,
+      "mustReadReason": "Third-generation dairy farmer and father of twelve, found dead on his farm in 1961 at age 49."
     },
     {
       "id": "p-mary-kovach-arnold",
@@ -3693,7 +3721,9 @@
           "certainty": "historical-context"
         }
       ],
-      "remainingMystery": "The exact village in Hungary/Slovakia where her parents Joseph A. Kovach Sr. and Mary Gomboz were born, and the ship manifest that brought them to America before 1911, sit behind FamilySearch/Ancestry immigration and 1920/1930 census logins."
+      "remainingMystery": "The exact village in Hungary/Slovakia where her parents Joseph A. Kovach Sr. and Mary Gomboz were born, and the ship manifest that brought them to America before 1911, sit behind FamilySearch/Ancestry immigration and 1920/1930 census logins.",
+      "mustRead": true,
+      "mustReadReason": "Born in the Pocahontas, West Virginia coal camps, then kept the Lebanon dairy farm for 72 years."
     },
     {
       "id": "p-wj-arnold",
@@ -3932,7 +3962,9 @@
           "certainty": "primary"
         }
       ],
-      "remainingMystery": "The 1904 Annals already named Harmon Arnold as Moses's father. Wave 3 identifies that man as Harmonis Arnold, son of Hermanus Arnold and Catharine Allwein, daughter of Conrad Allwein."
+      "remainingMystery": "The 1904 Annals already named Harmon Arnold as Moses's father. Wave 3 identifies that man as Harmonis Arnold, son of Hermanus Arnold and Catharine Allwein, daughter of Conrad Allwein.",
+      "mustRead": true,
+      "mustReadReason": "Lebanon's oldest dairyman for 35 years, and son of the Lebanon–Philadelphia freight teamster."
     },
     {
       "id": "p-sarah-ann-arnold",
@@ -4318,7 +4350,9 @@
         "src-fs-gmb6-fyw"
       ],
       "artifactIds": [],
-      "notes": "Baptized at Mágocs. Immigrated 1905 with Anna Maria Czarth. 1920 census: Franklin, Milwaukee County, Wisconsin. Buried Greenfield, Wisconsin."
+      "notes": "Baptized at Mágocs. Immigrated 1905 with Anna Maria Czarth. 1920 census: Franklin, Milwaukee County, Wisconsin. Buried Greenfield, Wisconsin.",
+      "mustRead": true,
+      "mustReadReason": "Csikóstőttős Falk who immigrated with Anna Maria Czarth in 1905 and settled in Milwaukee County."
     },
     {
       "id": "p-anna-czarth",
@@ -5395,7 +5429,9 @@
       ],
       "artifactIds": [],
       "notes": null,
-      "confidenceNote": null
+      "confidenceNote": null,
+      "mustRead": true,
+      "mustReadReason": "Bavarian stone cutter whose verified parent link brought the rare Feyerer name into the Hartman line."
     },
     {
       "id": "p-catharine-aurentz",
@@ -8162,7 +8198,9 @@
       ],
       "artifactIds": [],
       "notes": "Occupies Ahnentafel 161, 307 because of pedigree collapse.",
-      "confidenceNote": null
+      "confidenceNote": null,
+      "mustRead": true,
+      "mustReadReason": "Conrad Allwein's daughter, whose Arnold marriage opens the third path to the shared Allwein couple."
     },
     {
       "id": "p-jonathan-arnold",
@@ -8856,7 +8894,9 @@
       ],
       "artifactIds": [],
       "notes": null,
-      "confidenceNote": null
+      "confidenceNote": null,
+      "mustRead": true,
+      "mustReadReason": "North Lebanon farmer who also ran a freight route between Lebanon and Philadelphia."
     },
     {
       "id": "p-elizabeth-schmidt",
@@ -10369,7 +10409,9 @@
       ],
       "artifactIds": [],
       "notes": null,
-      "confidenceNote": null
+      "confidenceNote": null,
+      "mustRead": true,
+      "mustReadReason": "Revolutionary War service from January 1776 and later War of 1812 service."
     },
     {
       "id": "p-maria-hahn",
@@ -10634,7 +10676,9 @@
       ],
       "artifactIds": [],
       "notes": null,
-      "confidenceNote": null
+      "confidenceNote": null,
+      "mustRead": true,
+      "mustReadReason": "Weaver and farmer who arrived on the Phoenix in 1744 and took a 1753 land warrant."
     },
     {
       "id": "p-anna-hausmann",
@@ -11244,7 +11288,9 @@
       ],
       "artifactIds": [],
       "notes": "Occupies Ahnentafel 514, 646, 834, 1230 because of pedigree collapse.",
-      "confidenceNote": null
+      "confidenceNote": null,
+      "mustRead": true,
+      "mustReadReason": "Alsatian weaver and farmer from Gundershoffen, buried at Goshenhoppen, with a 1777 will."
     },
     {
       "id": "p-anna-maria-eck",
@@ -11506,7 +11552,9 @@
       ],
       "artifactIds": [],
       "notes": "Occupies Ahnentafel 1030, 1294, 1670, 2462, 3352 because of pedigree collapse.",
-      "confidenceNote": null
+      "confidenceNote": null,
+      "mustRead": true,
+      "mustReadReason": "1741 Marlborough gunmaker and locksmith who stands behind both Eck lines in this tree."
     },
     {
       "id": "p-anna-kilcher",

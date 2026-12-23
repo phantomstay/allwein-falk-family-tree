@@ -8,6 +8,7 @@ import {
   childrenOf,
   initials,
   isArtisticReconstruction,
+  isMustRead,
   isSharedAncestor,
   sharedAncestorLabel,
   lifespan,
@@ -85,9 +86,11 @@ export function PersonPanel({
       <div className="badge-row">
         {person.confidence === "verified" ? <span className="badge">Verified</span> : null}
         {person.familyAdded ? <span className="badge">Family addition</span> : null}
+        {isMustRead(person) ? <span className="badge must-read">Must-read story</span> : null}
         {isSharedAncestor(person) ? <span className="badge shared">{sharedAncestorLabel(person)}</span> : null}
         {person.living ? <span className="badge">Living</span> : null}
       </div>
+      {isMustRead(person) && person.mustReadReason ? <p className="must-read-reason">{person.mustReadReason}</p> : null}
       <dl className="fact-grid">
         <div>
           <dt>Birth</dt>

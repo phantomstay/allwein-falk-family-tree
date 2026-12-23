@@ -71,6 +71,13 @@ def main() -> int:
                 fail(errors, f"{pid} missing field {key}")
         if person.get("confidence") not in {"verified", "probable", "uncertain", "family-added"}:
             fail(errors, f"{pid} has unexpected confidence {person.get('confidence')!r}")
+        if "mustRead" in person and not isinstance(person.get("mustRead"), bool):
+            fail(errors, f"{pid} mustRead must be a boolean")
+        if "mustReadReason" in person and person.get("mustReadReason") is not None:
+            if not isinstance(person.get("mustReadReason"), str) or not person.get("mustReadReason").strip():
+                fail(errors, f"{pid} mustReadReason must be a non-empty string")
+            if person.get("mustRead") is not True:
+                fail(errors, f"{pid} has mustReadReason without mustRead true")
         if person.get("confidence") != "verified" and not (
             (person.get("confidenceNote") or "").strip() or (person.get("notes") or "").strip()
         ):
@@ -133,6 +140,7 @@ def main() -> int:
     print(f"people: {len(people)}")
     print(f"sources: {len(sources)}")
     print(f"shared ancestors: {sum(1 for person in people if len(person.get('ahnenNumbers') or []) > 1)}")
+    print(f"must-read stories: {sum(1 for person in people if person.get('mustRead') is True)}")
     print(f"max generation: {max((person.get('generation') or 0) for person in people)}")
     print(f"max Ahnentafel: {max(ahnen_owners) if ahnen_owners else 0}")
     if errors:

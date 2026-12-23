@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Dataset, Person } from "../types";
-import { confidenceLabel, confidenceReason, displayName, isSharedAncestor, isUncertain, lifespan, relationshipsFor, sharedAncestorLabel } from "../lib/family";
+import { BRANCH_MUST_READ_COLORS, confidenceLabel, confidenceReason, displayName, isMustRead, isSharedAncestor, isUncertain, lifespan, relationshipsFor, sharedAncestorLabel } from "../lib/family";
 import { FAN_SIZE, FanChart, type FanHover } from "./FanChart";
 
 interface TreeViewProps {
@@ -195,6 +195,7 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
             {lifespan(hover.person)} · {relationshipsFor(hover.person).join(" · ")}
           </span>
           {isSharedAncestor(hover.person) ? <em>{sharedAncestorLabel(hover.person)}</em> : null}
+          {isMustRead(hover.person) ? <em className="tooltip-must-read">Must-read story</em> : null}
           {isUncertain(hover.person) ? (
             <em className="tooltip-warn">
               ⚠ {confidenceLabel(hover.person)} · {confidenceReason(hover.person)}
@@ -202,7 +203,21 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
           ) : null}
         </div>
       ) : null}
-      <p className="tree-legend">Amber mark: this ancestor is not fully verified</p>
+      <p className="tree-legend">
+        <span className="legend-item">
+          <span className="legend-swatches" aria-hidden="true">
+            <i className="legend-swatch" style={{ background: BRANCH_MUST_READ_COLORS.paternal }} />
+            <i className="legend-swatch" style={{ background: BRANCH_MUST_READ_COLORS.arnold }} />
+            <i className="legend-swatch" style={{ background: BRANCH_MUST_READ_COLORS.falk }} />
+            <i className="legend-swatch" style={{ background: BRANCH_MUST_READ_COLORS.hartman }} />
+          </span>
+          Darker tone = Must-read story
+        </span>
+        <span className="legend-item">
+          <i className="legend-swatch amber" aria-hidden="true" />
+          Amber mark: this ancestor is not fully verified
+        </span>
+      </p>
 
       <div className="context-pill">
         <label className="pill-select">
