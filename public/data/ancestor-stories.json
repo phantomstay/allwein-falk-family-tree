@@ -1,0 +1,934 @@
+{
+  "p-johnr": {
+    "personId": "p-johnr",
+    "name": "John Richard \"Chub\" Allwein",
+    "branch": "paternal",
+    "headline": "Thirty years at Lebanon Valley Offset, a formidable poker hand, and the tavern he bought 'for the free beer'",
+    "story": "Born on July 24, 1939, to John Day Allwein and Marie Cecelia Snyder, John Richard Allwein picked up his lifelong nickname 'Chub' during his high school days in Lebanon. He married Mary E. Arnold—bringing together two of Lebanon County's oldest Catholic families for a 64-year marriage—and raised their children Gregory, Anthony, Thomas, and Jennifer.\n\nFor more than three decades, Chub was a mainstay at Lebanon Valley Offset, a major Lebanon printing firm where his dedication and loyalty stood out. Then in 1985, with his trademark mix of charm and humor, he talked Mary into buying the Fenwick Tavern, joking that he was mostly in it for the free beer. Outside of work and family, he was a devout parishioner at St. Cecilia's Catholic Church and a sharp, intuitive poker player who always knew when to hold 'em and when to fold 'em. He passed away peacefully on July 30, 2025, at age 86, and was laid to rest at Holy Cross Cemetery.",
+    "newFacts": [
+      {
+        "fact": "Worked more than 30 years at Lebanon Valley Offset and in 1985 convinced his wife Mary to buy the Fenwick Tavern—joking it was 'for the free beer.'",
+        "source": "John R. Allwein obituary, Thompson Funeral Home / LebTown (July 31, 2025)",
+        "url": "https://lebtown.com/obituary/john-r-allwein-1939-2025/",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Known as a formidable poker player with 'sharp mind and uncanny intuition'; survived by wife Mary (64 years), children Gregory, Anthony, Jennifer, sister Janice Raynes, and predeceased by son Thomas and sister Luanne Shaak.",
+        "source": "John R. Allwein obituary, LebTown (July 31, 2025)",
+        "url": "https://lebtown.com/obituary/john-r-allwein-1939-2025/",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "None — his life, career, and personality are warmly documented in his 2025 obituary and family memories."
+  },
+  "p-johnday": {
+    "personId": "p-johnday",
+    "name": "John Day Allwein",
+    "branch": "paternal",
+    "headline": "Born during the Allweins' brief Ohio River chapter before returning home to Lebanon",
+    "story": "Why was a Lebanon County Allwein born in Toronto, Jefferson County, Ohio, on July 1, 1908? Because his parents, John William Allwein and Dora Ethel Day, spent several years in the 1900s in that booming Ohio River industrial town—known as 'The Gem City' for its clay-products, brick, and steel plants across the river from Weirton and Steubenville. John Day's older sister Alberta was also born in Toronto, Ohio, in August 1904, but by the 1910 census the family had packed up and returned east to Lebanon, Pennsylvania.\n\nJohn Day grew up in Lebanon, lost his older sister Alberta when she was just ten in 1914 and his mother Ethel in 1920, and married Lebanon native Marie Cecelia Snyder in 1936. Together they raised John Richard ('Chub'), Luanne, and Janice in Lebanon's Catholic community. John Day died on March 11, 1969, at age 60, and was buried in Section 2a of Holy Cross Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch index for older sister Alberta E. Allwein (b. Aug 22, 1904, Toronto, Jefferson County, OH; d. 1914) confirms the family lived in Toronto, Ohio from at least 1904 through John Day's birth in 1908 before returning to Lebanon by the 1910 Census.",
+        "source": "FamilySearch indexed profile for Alberta E. Allwein (G6WY-F7S)",
+        "url": "https://ancestors.familysearch.org/en/G6WY-F7S/alberta-e-allwein-1904-1914",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Toronto, Ohio was a major Ohio River clay, brick, sewer-pipe, and iron/steel corridor in the 1900s, drawing Pennsylvania tradesmen and mill workers.",
+        "source": "Regional industrial history of Jefferson County, Ohio",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "His 1969 Pennsylvania death certificate (not yet in the public PHMC index, which stops at 1966) and 1936 Lebanon marriage license to Marie Snyder are still needed to confirm his occupation and resolve the 'John P.' vs. 'John Day' middle-initial discrepancy."
+  },
+  "p-johnwilliam": {
+    "personId": "p-johnwilliam",
+    "name": "John William Allwein",
+    "branch": "paternal",
+    "headline": "A Lebanon Allwein who ventured to Ohio's river mills before bringing his family back home",
+    "story": "Born on March 12, 1874, in Pennsylvania to Henry Marion Allwein and Annie McGinley, John William Allwein was one of the few paternal-line Allweins to leave Lebanon County for a stretch of his young adulthood. By 1904 he and his first wife, Dora Ethel Day, were living in Toronto, Jefferson County, Ohio, where their children Alberta (1904) and John Day (1908) were born.\n\nBy 1910, John William had brought his family back to Lebanon, Pennsylvania, where their daughter Dorothy was born in 1913. The next decade brought heavy personal loss: ten-year-old Alberta died in 1914, and Ethel died in 1920. John William rebuilt his household, marrying Agnes C. Reilly in 1923. Official Pennsylvania State Archives death records confirm he died in Lebanon on May 27, 1940, at age 66 (Certificate #50627), and was buried in Holy Cross Cemetery, Section 2a.",
+    "newFacts": [
+      {
+        "fact": "Lived in Toronto, Jefferson County, Ohio by August 1904 (age 30) with wife Dora Ethel Day before returning to Lebanon, PA by 1910.",
+        "source": "FamilySearch indexed profile for daughter Alberta E. Allwein (G6WY-F7S)",
+        "url": "https://ancestors.familysearch.org/en/G6WY-F7S/alberta-e-allwein-1904-1914",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Official PA State Archives Death Index confirms death in Lebanon on May 27, 1940 (Certificate #50627).",
+        "source": "PHMC Pennsylvania State Archives, 1940 Death Index (D-40 A-B.pdf, p. 34)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling PA Death Certificate #50627 and the 1910–1940 US Censuses will reveal his exact trade in Ohio and Lebanon and confirm why he moved to Toronto, Ohio."
+  },
+  "p-ethel-day": {
+    "personId": "p-ethel-day",
+    "name": "Ethel (Dora Ethel) Day Allwein",
+    "branch": "paternal",
+    "headline": "The Ohio-era mother whose family surname carried on in her son John Day Allwein",
+    "story": "Born around 1876–1877 and recorded on FamilySearch as Dora Ethel Day, Ethel married John William Allwein and lived with him in Toronto, Jefferson County, Ohio, where she gave birth to Alberta (August 1904) and John Day Allwein (July 1908)—passing her own maiden surname to her only son as his middle name.\n\nBy 1910, Ethel and John William had settled in Lebanon, Pennsylvania, where daughter Dorothy was born in 1913. Ethel endured the loss of ten-year-old Alberta in 1914 and died herself in 1920 at around age 43, leaving her young children in Lebanon.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch index for daughter Alberta E. Allwein lists Dora Ethel Day as age 27 in August 1904 in Toronto, Jefferson County, Ohio, placing her birth around 1876–1877.",
+        "source": "FamilySearch indexed profile for Alberta E. Allwein (G6WY-F7S)",
+        "url": "https://ancestors.familysearch.org/en/G6WY-F7S/alberta-e-allwein-1904-1914",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her parents, exact birthplace (likely Ohio or Pennsylvania), marriage record to John William Allwein, and 1920 PA death certificate remain behind paywalled census and vital-record databases."
+  },
+  "p-henry-marion": {
+    "personId": "p-henry-marion",
+    "name": "Henry Marion Allwein",
+    "branch": "paternal",
+    "headline": "Eldest son of a North Lebanon plasterer-farmer whose brother became a Lebanon banking leader",
+    "story": "Born on September 25, 1836, in North Lebanon Township, Henry Marion Allwein was the eldest son of William Allwein and Mary 'Polly' Mars, growing up on his father's well-cultivated farm alongside ten brothers and sisters. While his younger brother John M. Allwein went on to normal school, teaching, traveling sales for the American School Furniture Company, and serving as secretary of the Lebanon County Trust Company, Henry Marion stayed rooted in Lebanon County.\n\nHe married Annie E. McGinley—bridging the German-Catholic Allwein clan with an Irish-surnamed family—and fathered John William Allwein in 1874. Both Annie (1890) and Henry Marion (1894) died in their fifties, and the 1904 Biographical Annals of Lebanon County noted Henry as already deceased among William and Mary's nine children who had reached maturity.",
+    "newFacts": [
+      {
+        "fact": "Contemporary 1904 Biographical Annals of Lebanon County (p. 358–359) confirms Henry was the eldest of the nine surviving children of William and Mary (Mars) Allwein of North Lebanon Township and had died before 1904.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (J.H. Beers & Co., 1904), pp. 358–359",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      },
+      {
+        "fact": "FamilySearch profile (MSJT-62X) confirms birth on September 25, 1836 in North Lebanon Township to William Allwein (age 23) and Mary A. Mars (age 22).",
+        "source": "FamilySearch indexed profile (MSJT-62X)",
+        "url": "https://ancestors.familysearch.org/en/MSJT-62X/henry-marion-allwein-1836-1894",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "His occupation, exact 1894 death date, and Civil War–era draft or census records are still behind paywalled 1860–1880 US Censuses and local newspapers."
+  },
+  "p-annie-mcginley": {
+    "personId": "p-annie-mcginley",
+    "name": "Annie (Annie E.) McGinley Allwein",
+    "branch": "paternal",
+    "headline": "An Irish-Catholic thread woven into Lebanon County's German Allwein line",
+    "story": "Annie E. McGinley (1837–1890) married Henry Marion Allwein and became the mother of John William Allwein (born 1874). Her surname stands out immediately in a tree otherwise dominated by Pennsylvania German and Central European Catholic names: during the mid-19th century, Irish Catholic laborers and canal, railroad, and furnace workers settled in Lebanon County and worshipped side by side with German Catholics at St. Mary's Church in Lebanon.\n\nAnnie died in 1890 around age 53, four years before her husband Henry Marion.",
+    "newFacts": [
+      {
+        "fact": "Mid-19th-century Lebanon County's Catholic community at St. Mary's uniquely brought together older German-Catholic farm families (Allweins, Arnolds) and newly arrived Irish-Catholic railroad and ironworkers.",
+        "source": "Lebanon County Catholic parish history (St. Mary's, Lebanon)",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "Her parents, whether she was born in Ireland or Pennsylvania, and her exact marriage and burial records require checking the 1860–1880 US Censuses and St. Mary's parish registers."
+  },
+  "p-william": {
+    "personId": "p-william",
+    "name": "William Allwein",
+    "branch": "paternal",
+    "headline": "The North Lebanon plasterer and model farmer who raised eleven children on 'profitable harvests'",
+    "story": "Born on June 30, 1813, in Lebanon County to pioneer blacksmith-farmer Philip Allwein and his first wife Barbara Frantz, William Allwein carried his father's work ethic into a dual livelihood as both a skilled plasterer and a progressive North Lebanon Township farmer. According to the 1904 Biographical Annals of Lebanon County, 'his property was always under a high state of cultivation, and yielded profitable harvests.'\n\nAround 1835 he married Mary 'Polly' Mars, a Lancaster native of English descent, and together they had eleven children, nine of whom grew to adulthood—including two sons who followed him into the plastering trade (Frank M. and Nathaniel), a Lebanon grocer (Isaac), and banking executive John M. Allwein. A lifelong Democrat and faithful member of St. Mary's Catholic Church, William died in 1888 at age 75.",
+    "newFacts": [
+      {
+        "fact": "Described in the 1904 Biographical Annals of Lebanon County (pp. 358–359) as 'a farmer as well as plasterer' whose North Lebanon Township farm was 'always under a high state of cultivation, and yielded profitable harvests,' a lifelong Democrat and Roman Catholic.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), pp. 358–359",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Had eleven children with Mary Mars, nine reaching maturity: Henry, Maria, Frank M. (plasterer), Isaac (grocer), Amelia (on the home farm), Nathaniel (plasterer), John M. (teacher/salesman/trust company secretary), Polly (m. Aaron Witmer), and Aaron (on the home place).",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), p. 358",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "His exact 1888 death date and Lebanon County estate/will packet are not yet digitized on the open web."
+  },
+  "p-polly-mars": {
+    "personId": "p-polly-mars",
+    "name": "Mary \"Polly\" Mars Allwein",
+    "branch": "paternal",
+    "headline": "Born in Lancaster City of English descent, matriarch of eleven children on the Mt. Zion farm",
+    "story": "While the Allweins were deeply Pennsylvania German, William Allwein's wife Mary 'Polly' Mars brought an English heritage into the family. The 1904 Biographical Annals of Lebanon County explicitly notes that William and Mary were 'of German and English descent, respectively,' and reveals that Mary was born in 1814 in the city of Lancaster, Pennsylvania.\n\nAfter marrying William around 1835, Polly spent more than six decades on the family farm in North Lebanon Township near Mount Zion, raising eleven children—nine to adulthood—and outliving her husband by thirteen years. A longtime member of St. Mary's Catholic Church, she died of general debility at her home near Mt. Zion on March 5, 1901, just shy of her 87th birthday, and was buried in St. Mary's Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "Contemporary 1904 Biographical Annals of Lebanon County (p. 358) states she was 'of English descent' and 'was born in 1814 in the city of Lancaster' (noting death March 4/5, 1901).",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), p. 358",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Her Mars parents in Lancaster City and how she met William Allwein in the 1830s have not yet been traced in Lancaster County records."
+  },
+  "p-barbara-frantz": {
+    "personId": "p-barbara-frantz",
+    "name": "Barbara Frantz Allwein",
+    "branch": "paternal",
+    "headline": "Philip Allwein's first wife and mother of the paternal Allwein branch",
+    "story": "Born around 1783, Barbara Frantz married Lebanon County blacksmith and farmer Philip Allwein on March 25, 1804—the very spring Philip's father Conrad was buying land in Lebanon Township. For twenty-two years Barbara ran the bustling household beside Philip's busy blacksmith shop, bearing the older half of his fifteen children, including Luke's paternal ancestor William (born 1813) and Philip Jr. (born May 6, 1819 in North Lebanon Township).\n\nBarbara died in 1826 around age 43, leaving Philip with young children and leading to his 1827 remarriage to Elizabeth (Eck) Arentz—creating the two half-brother lines (William and Henry A.) that would reunite in Luke's parents 160 years later.",
+    "newFacts": [
+      {
+        "fact": "Duane F. Alwin's History of the Allwein Family in America (Part IV) confirms her March 25, 1804 marriage to Philip Allwein; FamilySearch (M775-D6S) shows she was age 35 when son Philip Jr. was born on May 6, 1819 in North Lebanon Township.",
+        "source": "Duane F. Alwin, A History of the Allwein Family in America, Ch. 3 Part IV (pa-roots.org) & FamilySearch M775-D6S",
+        "url": "https://www.pa-roots.org/data/read.php?482,1039397218,older",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her exact Frantz parents in Lebanon/Berks County and exact 1826 death date and burial plot require church-register or probate research."
+  },
+  "p-philip": {
+    "personId": "p-philip",
+    "name": "Philip Allwein",
+    "branch": "both",
+    "headline": "The early Lebanon County blacksmith whose shop was 'one of the busiest centers for miles around'—and father of fifteen",
+    "story": "Born on January 30, 1781, in Berks County to Revolutionary War militiaman Conrad Allwein and Catharine Weibel, Philip Allwein came to Lebanon County as a boy when his parents relocated there around 1785. He became both a farmer and a renowned village blacksmith; as the 1904 Biographical Annals of Lebanon County remembered nearly half a century after his death, 'Philip Allwein was one of the very early settlers of Lebanon county, and his little blacksmith shop was one of the busiest centers for miles around.'\n\nPhilip stands at the exact crossroads of Luke's entire family tree. With his first wife, Barbara Frantz (married 1804, died 1826), he fathered William Allwein—launching Luke's paternal Allwein line. After Barbara's death, the 46-year-old widower married 21-year-old Elizabeth (Eck) Arentz in 1827, fathering Henry A. 'Harry' Allwein—launching Luke's maternal Allwein line. In all, Philip raised fifteen children (Edward, Elijah, Henry, Adam, Sarah, Isabella, Rebecca, John, Samuel, Joseph, William, Elizabeth, Polly, Catherine, and Mary) before dying in Bethel Township on December 18, 1855, at age 74.",
+    "newFacts": [
+      {
+        "fact": "1904 Biographical Annals of Lebanon County (p. 358) records that 'his little blacksmith shop was one of the busiest centers for miles around' and names all 15 of his children.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), p. 358",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "The exact location of his Bethel/North Lebanon blacksmith shop and his 1855 Lebanon County estate/probate file await digitization or courthouse lookup."
+  },
+  "p-conrad": {
+    "personId": "p-conrad",
+    "name": "Conrad Allwein",
+    "branch": "both",
+    "headline": "Married in a secret-era triple Catholic wedding at Sharp Mountain, Revolutionary militiaman, and 1804 Lebanon landowner",
+    "story": "Born on May 23, 1753, in Hereford Township, Berks County, to 1741 Palatine immigrant Hans Jacob Allwein and Catharina, Conrad Allwein came of age in Pennsylvania's small colonial Catholic community served by circuit-riding Jesuit priests from Goshenhoppen. On May 16, 1773, Conrad married Anna Catharine Weibel at Christian Henrich's house at Sharp Mountain ('Asperum Collem')—one of three Catholic couples married there on the same day by Father John Baptist de Ritter, because couples had to gather whenever a traveling priest rode through.\n\nDuring the American Revolution, Conrad served as a Private in Captain Shradle's Company of the Berks County Militia and took the Berks County Oath of Allegiance (SAR Patriot #P-102828). Around 1785 he moved his growing family west to Lebanon, where a newly verified June 8, 1804 Dauphin County deed (Book 1O, pp. 325–329) shows 'Conrad Alwein of Lebanon township, yeoman' purchasing a lot fronting Hill Street near the Borough of Lebanon for £100. Conrad and Catharine 'held strictly to the Catholic faith' and raised at least eleven children—whose eldest daughter Catherine married Hermanus Arnold in 1793, foreshadowing the Allwein-Arnold bond centuries later. Conrad died on May 12, 1816, and was buried in St. Mary's Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "Married Catharine Weibel on May 16, 1773 by Father de Ritter at Christian Henrich's house at Sharp Mountain—one of three Catholic weddings held together during a traveling priest's visit.",
+        "source": "Duane F. Alwin, A History of the Allwein Family in America, Ch. 3 Part I (citing Goshenhoppen Mission Register)",
+        "url": "http://pa-roots.org/data/read.php?482,1039396898,older",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Verified Revolutionary War service as Private in Capt. Shradle's Co., Berks County Militia, and Oath of Allegiance (SAR #P-102828); verified June 8, 1804 Dauphin County deed (Book 1O, pp. 325–329) buying a Hill Street lot in Lebanon Township for £100.",
+        "source": "SAR Patriot Research System #P-102828 & Dauphin County Recorder of Deeds, Book 1O, pp. 325–329",
+        "url": "https://sarpatriots.sar.org/patriot/display/102828",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Eldest daughter Catherine Alwein (b. 1774) married Hermanus Arnold in 1793, marking an early marriage link between the Allwein and Arnold Catholic families.",
+        "source": "Duane F. Alwin, A History of the Allwein Family in America, Ch. 3 Part IV",
+        "url": "https://www.pa-roots.org/data/read.php?482,1039397218,older",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Two 1806 Dauphin County Sheriff's Deeds (Shff Vol. 1, pp. 100–101) to Conrad Allwine remain un-digitized at the courthouse, and the secondary family claim of an '1802 stone house on Short Road' is not yet verified by primary land records."
+  },
+  "p-catherine-weibel": {
+    "personId": "p-catherine-weibel",
+    "name": "Anna Catharine (Catherine) Weibel Allwein",
+    "branch": "both",
+    "headline": "Daughter of one of Goshenhoppen's founding Catholic families, wed alongside her sister in a 1773 triple ceremony",
+    "story": "Anna Catharine Weibel (1753–1805), daughter of Valentine Weibel and Anna Maria Eck, belonged to one of the very first Catholic families to settle the Goshenhoppen mission district of lower Berks County, Pennsylvania—a rare colonial sanctuary where German Catholics could practice openly under William Penn's charter.\n\nOn May 16, 1773, Catharine married Conrad Allwein at Christian Henrich's house at Sharp Mountain on the exact same day and in the same traveling-priest ceremony as her sister Elizabeth. After living in Windsor Township, Berks County, during the Revolutionary War, she moved with Conrad to Lebanon around 1785, raising at least eleven children in the Catholic faith before her death in 1805 at age 52.",
+    "newFacts": [
+      {
+        "fact": "Duane F. Alwin's history (citing Jerome Allwein's 1902 genealogy and Father de Ritter's register) notes that the Weibel family 'was among the first of the old Catholic families who settled at Goshenhoppen' and confirms the triple wedding at Christian Henrich's house on May 16, 1773.",
+        "source": "Duane F. Alwin, A History of the Allwein Family in America, Ch. 3 Part I",
+        "url": "http://pa-roots.org/data/read.php?482,1039396898,older",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her exact 1805 death date and burial location in Lebanon County have not been located in surviving church registers."
+  },
+  "p-hansjacob": {
+    "personId": "p-hansjacob",
+    "name": "Hans Jacob (Johannes Jacob) Allwein",
+    "branch": "both",
+    "headline": "Age 22 aboard the Palatine ship St. Andrew in 1741, later a Berks County Revolutionary War patriot",
+    "story": "On October 2, 1741, a 22-year-old German immigrant stepped onto the wharf at Philadelphia from the ship *St. Andrew*, commanded by Captain Charles Stedman, along with 262 Palatine passengers (103 men, 72 women, and 87 children). On the Provincial Council's original List 85 A, his name was written down simply as 'Hans Jacob Alwine | 22'—making him the founding immigrant ancestor of both of Luke's Allwein lines.\n\nHans Jacob made his way inland to Bern Township, Berks County, Pennsylvania, where he and his wife Catharina raised children including Maria Elisabeth (1742), Conrad (1753), and Catharine (1755). Nearly forty years after stepping off the *St. Andrew*, he supported the American Revolution by paying the 1779 Bern Township Supply Tax—earning official recognition as a Sons of the American Revolution Patriot (#P-327174). He died in Berks County shortly before October 22, 1781, when Letters of Administration were issued on his estate.",
+    "newFacts": [
+      {
+        "fact": "Original 1741 Philadelphia ship list visually verified from Strassburger & Hinke Vol. 1, List 85 A (pp. 303–305): 'Hans Jacob Alwine | 22' qualified Oct 2, 1741 aboard the St. Andrew (Capt. Charles Stedman) with 262 total Palatine passengers.",
+        "source": "Strassburger & Hinke, Pennsylvania German Pioneers (1934), Vol. 1, pp. 303–305",
+        "url": "https://archive.org/details/pennsylvaniagerm42stra",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Verified Revolutionary War Patriotic Service (1779 Bern Township Supply Tax, Berks County, PA Archives 3rd Series Vol. 18, p. 199) and Berks County Letters of Administration dated Oct 22, 1781.",
+        "source": "SAR Patriot Research System #P-327174",
+        "url": "https://sarpatriots.sar.org/patriot/display/327174",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "His exact German/Alsatian home village (variously claimed as Fürfeld in the Palatinate or Lorraine) and the full contents of his October 22, 1781 Berks County estate packet remain unverified in open records."
+  },
+  "p-katrina": {
+    "personId": "p-katrina",
+    "name": "Catharina (Katrina) Allwein",
+    "branch": "both",
+    "headline": "Frontier wife and founding matriarch of the Berks County Allwein family",
+    "story": "Catharina (1720–1790) was the wife of 1741 *St. Andrew* immigrant Hans Jacob Allwein and the founding matriarch of the Allwein family in America. By 1742—just one year after Hans Jacob arrived in Philadelphia—she and Hans Jacob welcomed their daughter Maria Elisabeth, followed over the next decade by Conrad (1753) and Catharine (1755) on their Berks County homestead.\n\nAlthough later family trees on FamilySearch sometimes list her maiden name as 'Maria Catharina Von Hottenstein,' genealogist Duane F. Alwin cautioned that much early Allwein lore mixes fact with speculation; what is clear is that she weathered the colonial frontier, the French and Indian War era in Berks County, and the American Revolution, surviving Hans Jacob by nearly a decade until her death around 1790.",
+    "newFacts": [
+      {
+        "fact": "Genealogist Duane F. Alwin's History of the Allwein Family in America (Ch. 1, Part I) highlights that while Catharina is well documented as Hans Jacob's wife and co-progenitor in Berks County, her European maiden surname ('Von Hottenstein' on FamilySearch) lacks contemporary primary proof.",
+        "source": "Duane F. Alwin, A History of the Allwein Family in America, Ch. 1 Parts I–II (pa-roots.org)",
+        "url": "https://www.pa-roots.org/data/read.php?117,268752,printview,page=1",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her verified maiden name, whether she sailed with Hans Jacob aboard the St. Andrew in 1741 or married him in Pennsylvania, and her exact burial site in Berks County remain unproven."
+  },
+  "p-marjorie": {
+    "personId": "p-marjorie",
+    "name": "Marjorie Ann Allwein Falk",
+    "branch": "maternal",
+    "headline": "Sterling Drug sterile-technique veteran, wartime Navy wife, and Myerstown's beloved 'Puzzle Lady'",
+    "story": "Born in Lebanon on September 22, 1920, to railway express clerk Clement Henry Allwein and Grace Odelia Bright, Marjorie Ann Allwein married Henry Frank Falk on January 27, 1940—when she was nineteen and Henry was nearly nineteen—shortly before World War II sent Henry into the U.S. Navy across both the Pacific and European theaters. While Henry served and later worked at Bethlehem Steel, Marjorie raised their five children (including Jacob Karl 'Jake' Falk, Clem, Virginia, Tom, and Susan) in the Lebanon and Myerstown area.\n\nMarjorie also built a career of her own at the Sterling Drug Company plant in Myerstown, working in the precision-driven Sterile Technique Department until retirement. A devoted member of Mary Gate of Heaven Catholic Church in Myerstown, she stayed sharp and social well into her eighties—earning the affectionate nickname 'the Puzzle Lady' at the ECC Retirement Village before her death on November 23, 2009, at age 89. She rests beside Henry in St. Gertrude's Cemetery.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (LKC3-9ZH) and son Jacob K. Falk's 2018 obituary confirm her five children: Jacob Karl, Clem, Virginia, Tom, and Susan (Falk) Solano.",
+        "source": "Jacob K. Falk obituary, Thompson Funeral Home (Aug 2018) & FamilySearch LKC3-9ZH",
+        "url": "https://www.thompsonfuneralhomelebanon.com/obituary/jacob-falk",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "None — her career at Sterling Drug, parish life, and family story are well documented."
+  },
+  "p-clement": {
+    "personId": "p-clement",
+    "name": "Clement Henry \"Clem\" Allwein",
+    "branch": "maternal",
+    "headline": "Railway Express clerk, Holy Name Society president, and half a century married to Grace Bright",
+    "story": "Born in Lebanon on March 15, 1895, Clement Henry 'Clem' Allwein was one of fourteen children born to Francis Aloysius 'Frank' Allwein and Amanda Elizabeth Beamesderfer. Coming of age during the heyday of Pennsylvania rail commerce, Clem built a steady career as a clerk for the Railway Express Agency and belonged to the Railway Brotherhood.\n\nIn November 1916 he married Myerstown native Grace Odelia Bright, and the two celebrated their golden 50th wedding anniversary in November 1966. Deeply active in Catholic civic life, Clem belonged to St. Gregory the Great Catholic Church, served as past president of its Holy Name Society, and was a member of the Knights of Columbus. He died on June 16, 1969, at age 74 at the Alpine Nursing Home in Hershey and was buried in Holy Cross Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "His career as a Railway Express clerk placed him at the hub of mid-century parcel and freight shipping along the Reading Railroad corridor through Lebanon County.",
+        "source": "Historical context of Railway Express Agency in Lebanon, PA & Clem Allwein's 1969 obituary",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "His 1969 PA death certificate (not yet public online) and WWI/WWII draft registration cards would confirm his exact Lebanon street address and employment timeline."
+  },
+  "p-grace-bright": {
+    "personId": "p-grace-bright",
+    "name": "Grace Odelia Bright Allwein",
+    "branch": "maternal",
+    "headline": "Myerstown daughter who spent 52 years with Clem Allwein and anchored her family at St. Mary's",
+    "story": "Born in Myerstown, Lebanon County, on March 25, 1896, to Morris and Jennie Bright, Grace Odelia Bright married Lebanon railway express clerk Clement Henry Allwein in November 1916. Together they raised their family in Lebanon—including daughter Marjorie Ann (born 1920)—and marked their 50th wedding anniversary in November 1966.\n\nA faithful member of St. Mary's Catholic Church in Lebanon, Grace outlived Clem by twelve years. In her final years she moved to western Pennsylvania to live with her daughter in Greenville, Mercer County, where she died on December 3, 1981, at age 85 before being brought home to Lebanon for burial beside Clem in Holy Cross Cemetery.",
+    "newFacts": [
+      {
+        "fact": "Her father Morris Bright is indexed on FamilySearch (LKHL-GKM) as born February 4, 1859 and died April 20, 1933.",
+        "source": "FamilySearch indexed profile for Morris Bright (LKHL-GKM)",
+        "url": "https://ancestors.familysearch.org/sw/LKHL-GKM/morris-bright-1859-1933",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her mother Jennie's maiden name and the names of Grace's siblings in Myerstown remain in the 1900–1910 US Censuses behind a FamilySearch/Ancestry login."
+  },
+  "p-morris-bright": {
+    "personId": "p-morris-bright",
+    "name": "Morris Bright",
+    "branch": "maternal",
+    "headline": "Myerstown patriarch (1859–1933) whose daughter Grace married into the Allwein line",
+    "story": "Morris Bright was a resident of Myerstown in eastern Lebanon County and the husband of Jennie Bright. Named in his daughter Grace Odelia (Bright) Allwein's 1981 obituary as 'the late Morris Bright' of Myerstown, he is indexed on FamilySearch (LKHL-GKM) as having been born on February 4, 1859, and dying on April 20, 1933, at age 74—living through Myerstown's transition from a quiet Union Canal and farming borough into a bustling railroad and manufacturing town.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (LKHL-GKM) indexes Morris Bright's exact lifespan as February 4, 1859 – April 20, 1933 (pending primary census/death-certificate verification).",
+        "source": "FamilySearch indexed profile (LKHL-GKM)",
+        "url": "https://ancestors.familysearch.org/sw/LKHL-GKM/morris-bright-1859-1933",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "His occupation, parents, and 1933 Pennsylvania death certificate (verifying the FamilySearch dates and his link to Jennie Bright) remain to be pulled from PHMC/Ancestry."
+  },
+  "p-jennie-bright": {
+    "personId": "p-jennie-bright",
+    "name": "Jennie Bright",
+    "branch": "maternal",
+    "headline": "Myerstown mother of Grace Odelia Bright Allwein",
+    "story": "Jennie Bright was the wife of Morris Bright of Myerstown, Lebanon County, and the mother of Grace Odelia Bright (born March 25, 1896). Recorded simply as 'Jennie Bright' in Grace's 1981 obituary, she raised her family in Myerstown at the turn of the 20th century.",
+    "newFacts": [],
+    "remainingMystery": "Her maiden surname, birth and death dates, and parents are not on the open web and will come from the 1900/1910 US Censuses for Jackson Township/Myerstown and Grace's 1916 marriage license."
+  },
+  "p-francis": {
+    "personId": "p-francis",
+    "name": "Francis Aloysius \"Frank\" Allwein",
+    "branch": "maternal",
+    "headline": "Son of twelve, father of fourteen—anchoring the maternal Allwein household in Lebanon",
+    "story": "Born on May 6, 1867, in Lebanon County to Henry A. 'Harry' Allwein and Catherine 'Kate' Lenich, Francis Aloysius 'Frank' Allwein grew up in a lively household of at least twelve children—and then outdid his parents by raising fourteen children of his own with his wife, Amanda Elizabeth Beamesderfer.\n\nFrank and Amanda's huge family—including Clement Henry 'Clem' Allwein (born 1895)—kept the maternal Allwein branch deeply rooted in Lebanon's Catholic parishes. Official Pennsylvania State Archives death records confirm Frank outlived Amanda by twelve years, dying in Lebanon on January 2, 1953, at age 85 (Certificate #5145), and was buried beside her in Holy Cross Cemetery.",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in Lebanon on January 2, 1953 (Certificate #5145).",
+        "source": "PHMC Pennsylvania State Archives, 1953 Death Index (D-53 A-B.pdf, p. 22)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "His occupation and Lebanon street address (and the full list of all fourteen children) await the 1900–1940 US Censuses and PA Death Certificate #5145."
+  },
+  "p-amanda": {
+    "personId": "p-amanda",
+    "name": "Amanda Elizabeth Beamesderfer Allwein",
+    "branch": "maternal",
+    "headline": "Mother of fourteen children who united the old Lebanon Beamesderfer and Allwein families",
+    "story": "Born on April 23, 1873, in Lebanon County to Adam Beamesderfer and Elizabeth Mishler—just four months after her young parents married in December 1872—Amanda Elizabeth Beamesderfer brought one of Lebanon County's classic Pennsylvania German surnames (rooted around Schaefferstown, Campbelltown, and Myerstown since the 18th century) into the maternal Allwein line.\n\nMarried to Francis Aloysius 'Frank' Allwein, Amanda bore and raised fourteen children in Lebanon, including Clement Henry Allwein. Official Pennsylvania State Archives records confirm she died in Lebanon on November 11, 1940, at age 67 (Certificate #102765), and was buried in Holy Cross Cemetery.",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in Lebanon on November 11, 1940 (Certificate #102765).",
+        "source": "PHMC Pennsylvania State Archives, 1940 Death Index (D-40 A-B.pdf, p. 32)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Her exact wedding date to Francis Aloysius Allwein and her cause of death await Lebanon County marriage records and PA Death Certificate #102765."
+  },
+  "p-adam-beam": {
+    "personId": "p-adam-beam",
+    "name": "Adam Beamesderfer",
+    "branch": "maternal",
+    "headline": "Married at seventeen to Elizabeth Mishler, carrying an old Lebanon County German family name",
+    "story": "Born in Lebanon, Pennsylvania, on March 20, 1855, Adam Beamesderfer is indexed on FamilySearch (KHNV-2F5) as the son of Michael Beamesderfer (then age 39) and Ellen Nora Adams (age 38). The Beamesderfers were deeply established across eastern Lebanon County—from Schaefferstown and Campbelltown to Myerstown—as noted repeatedly in the 1904 Biographical Annals of Lebanon County.\n\nAdam married Elizabeth Mishler on December 14, 1872, when he was just seventeen years old, and their daughter Amanda Elizabeth was born the following April. Adam lived to age 75, dying in 1930.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (KHNV-2F5) identifies his parents as Michael Beamesderfer (b. ~1816) and Ellen Nora Adams (b. ~1817), and confirms his Dec 14, 1872 marriage to Elizabeth Mishler.",
+        "source": "FamilySearch indexed profile (KHNV-2F5)",
+        "url": "https://ancestors.familysearch.org/de/KHNV-2F5/adam-beamesderfer-1855-1930",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "His occupation, exact 1930 death date, and burial site await his 1930 PA death certificate and the 1880–1920 US Censuses."
+  },
+  "p-elizabeth-mishler": {
+    "personId": "p-elizabeth-mishler",
+    "name": "Elizabeth Mishler Beamesderfer",
+    "branch": "maternal",
+    "headline": "Lebanon County Mishler daughter who wed Adam Beamesderfer in 1872",
+    "story": "Born around 1849 into a Pennsylvania German Mishler family (a surname long rooted in Lancaster and Lebanon Counties, especially around Reamstown and Schaefferstown), Elizabeth Mishler married 17-year-old Adam Beamesderfer on December 14, 1872. Their daughter Amanda Elizabeth Beamesderfer was born in April 1873 and went on to marry Francis Aloysius Allwein. Elizabeth died in 1924 around age 75.",
+    "newFacts": [
+      {
+        "fact": "The Mishler surname was historically concentrated in the Lancaster–Lebanon borderland (East Cocalico / Reamstown / Schaefferstown), right alongside the Beamesderfer family.",
+        "source": "Regional Pennsylvania German genealogy & FamilySearch Lancaster/Lebanon records",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "Her exact Mishler parents, exact birth/death dates, and 1924 PA death certificate remain behind FamilySearch/Ancestry logins."
+  },
+  "p-henry-a": {
+    "personId": "p-henry-a",
+    "name": "Henry A. \"Harry\" (John Henry) Allwein",
+    "branch": "maternal",
+    "headline": "Philip Allwein's son by his second marriage, patriarch of twelve children in Lebanon",
+    "story": "Born on August 9, 1837, in Bethel Township, Lebanon County, Henry A. 'Harry' Allwein (also recorded as John Henry Allwein) was the son of 56-year-old blacksmith-farmer Philip Allwein and his second wife, Elizabeth (Eck) Arentz—making him the younger half-brother of Luke's paternal ancestor William Allwein (who was already 24 and married when Harry was born).\n\nOn November 20, 1860—on the eve of the Civil War—Harry married Catherine A. 'Kate' Lenich. Together they raised at least twelve children in Lebanon, including Francis Aloysius 'Frank' (1867), Agnes Cecelia (1870), and Clara Regina (1876). The 1904 Biographical Annals of Lebanon County noted Henry as one of Philip's surviving children; FamilySearch (LZKD-983) records his death on November 30, 1919, at age 82.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (LZKD-983) provides his exact death date—November 30, 1919—and confirms his birth on August 9, 1837 in Bethel Township, Lebanon County, plus children Agnes Cecelia (b. Oct 20, 1870) and Clara Regina (b. Sept 23, 1876).",
+        "source": "FamilySearch indexed profiles (LZKD-983, LZKD-S1N, LZKD-34M)",
+        "url": "https://ancestors.familysearch.org/en/LZKD-983/henry-a-allwein-1837-1919",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "His occupation in Lebanon, whether he served in the Civil War, and his 1919 PA death certificate await census and PHMC/Ancestry lookup."
+  },
+  "p-catherine-lenich": {
+    "personId": "p-catherine-lenich",
+    "name": "Catherine A. \"Kate\" Lenich Allwein",
+    "branch": "maternal",
+    "headline": "Matriarch of at least twelve Lebanon Allwein children over a 59-year marriage",
+    "story": "Catherine A. 'Kate' Lenich (1841–1926) married Henry A. 'Harry' Allwein on November 20, 1860, at around age nineteen. Over nearly six decades of marriage in Lebanon County, she bore and raised at least twelve children—including Francis Aloysius (1867), Agnes Cecelia (1870), and Clara Regina (1876). She outlived Harry by seven years, dying in 1926 around age 85.",
+    "newFacts": [
+      {
+        "fact": "Indexed FamilySearch profiles for daughters Agnes Cecelia (1870–1960) and Clara Regina (1876–1953) confirm the family resided in Lebanon, Lebanon County throughout the 1870s.",
+        "source": "FamilySearch indexed profiles (LZKD-S1N, LZKD-34M)",
+        "url": "https://ancestors.familysearch.org/en/LZKD-S1N/agnes-cecelia-allwein-1870-1960",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her Lenich parents, exact birth/death dates, and 1926 PA death certificate require Ancestry/FamilySearch access."
+  },
+  "p-elizabeth-arentz": {
+    "personId": "p-elizabeth-arentz",
+    "name": "Elizabeth (Eck) Arentz Allwein",
+    "branch": "maternal",
+    "headline": "Born in Berks County's Longswamp Catholic community, married widower Philip Allwein at 21, and raised eleven more children",
+    "story": "Born on March 6, 1805 (baptized March 31, 1805, in the Goshenhoppen Catholic registers; Find a Grave notes 1804) in Longswamp, Berks County, Elizabeth came from two of eastern Pennsylvania's old German Catholic families—recorded on WikiTree (Arentz-98) as the daughter of George Adam Arentz and Mary Margaret (Eck) Arentz (while other records describe her as Elizabeth Eck, widowed from an Arentz marriage).\n\nIn 1827, at age 21, she married 46-year-old widower Philip Allwein in Lebanon County, stepping into a bustling blacksmith-farmer household and becoming mother to a large second brood of children—including John Edward, Rebecca, Mary Ann, Elijah, Anthony, John Henry ('Harry', Luke's maternal Allwein ancestor), John Adam, Anna Catherine, Jared, Joseph A., and Isabella. Outliving Philip by more than thirty years, she lived on Church Street in Lebanon until her death on February 1, 1887, at age 81, and was buried in St. Mary's Cemetery.",
+    "newFacts": [
+      {
+        "fact": "WikiTree (Arentz-98) records her parents as George Adam Arentz and Mary Margaret (Eck) Arentz of Longswamp, Berks County, and gives her death residence as Church Street, Lebanon, PA on February 1, 1887.",
+        "source": "WikiTree profile Arentz-98 (citing Goshenhoppen Registers & Lebanon records)",
+        "url": "https://www.wikitree.com/wiki/Arentz-98",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Her son Jared Allwein became a partner in the prominent Lebanon firm Joseph Bowman Company (Biographical Annals of Lebanon County, 1904), and her daughter Rebecca (b. Jan 6, 1830, Bethel Twp) married into the Arnold/Allwein circle.",
+        "source": "Biographical Annals of Lebanon County (1904) & FamilySearch KG33-SZ4",
+        "url": "https://ancestors.familysearch.org/en/KG33-SZ4/rebecca-a.-allwein-1830-1890",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Clarifying whether Arentz was her birth surname (as WikiTree states) or a brief first marriage (as Find a Grave suggests) requires checking the original 1805 Goshenhoppen baptismal entry."
+  },
+  "p-cc-arnold": {
+    "personId": "p-cc-arnold",
+    "name": "Charles \"C. Cyril\" Arnold",
+    "branch": "paternal-arnold",
+    "headline": "Third-generation Lebanon dairy farmer, father of twelve, and St. Gertrude's parish pillar who died too young on his own land",
+    "story": "Born on February 26, 1912, in Lebanon County to dairy farmer William John Arnold and Elizabeth 'Lizzie' Steckbeck, Charles Cyril Arnold—known to everyone as 'C. Cyril'—was the third straight generation of his family to work Lebanon County's rich dairy land, following his father and his grandfather Moses Arnold. He married Mary M. Kovach, the West Virginia–born daughter of Hungarian immigrants who had moved to Lebanon County, and together they settled on the farm at 2300 Weavertown Road (Lebanon RD 2), raising twelve children—including Luke's grandmother Mary E. (Arnold) Allwein, plus Cyril 'Sonny' (who went on to Penn State), Jack, Joe, Margaret, Edward, Mildred, Michael, and four siblings.\n\nDeeply woven into rural Catholic life, Cyril was an active member of St. Gertrude's Catholic Church, its Holy Name Society, the Knights of Columbus, and the volunteer Prescott Fire Company. Tragedy struck early: on the morning of May 20, 1961, Cyril was found dead on his North Lebanon Township farm at just 49 years old (PA Death Index File #045700), leaving Mary to carry on the dairy farm and finish raising their large family. He rests in Section 5 of Holy Cross Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in North Lebanon Township on May 20, 1961, age 49 (File #045700).",
+        "source": "PHMC Pennsylvania State Archives, 1961 Death Index (D-61 A-B.pdf, p. 51)",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Son Cyril C. 'Sonny' Arnold's 2020 Reading Eagle obituary names siblings Jack, Joe, Mary E. (wife of John Allwein), Margaret (Brandt), Edward, Mildred (Rogers), and Michael, confirming the family's South Lebanon/North Lebanon farming roots.",
+        "source": "Cyril C. Arnold obituary, Reading Eagle (April 2020)",
+        "url": "https://www.readingeagle.com/obituaries/cyril-c-arnold/",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling PA Death Certificate #045700 (May 20, 1961) will reveal the exact cause of his sudden death on his farm at age 49."
+  },
+  "p-mary-kovach-arnold": {
+    "personId": "p-mary-kovach-arnold",
+    "name": "Mary M. (Kovach) Arnold",
+    "branch": "paternal-arnold",
+    "headline": "Born in the Hungarian coal camps of Pocahontas, West Virginia, she ran her Lebanon dairy farm for 72 years and raised twelve children",
+    "story": "Mary M. Kovach's journey links two iconic chapters of American immigrant and agricultural history. Born on December 1, 1912, in the coal-mining town of Pocahontas, West Virginia, she was the daughter of Joseph Kovach (born ~1885) and Mary Gomboz (born ~1883)—part of the great wave of Hungarian immigrants recruited from overpopulated feudal villages in the Austro-Hungarian Empire to work Appalachia's booming Pocahontas coalfields between 1880 and 1920. Her older brother George Henry Kovach had been born in West Virginia just nineteen months earlier (April 18, 1911).\n\nWhy did the Kovachs leave the coalfields for Lebanon County? Many Hungarian and Slovak coal families moved north to Pennsylvania's steel, iron, and farming counties (especially Lebanon, Steelton, and Bethlehem) seeking steadier, safer work; FamilySearch records show Mary's brother George living in North Cornwall Township, Lebanon County, while her brother Joseph A. Kovach settled in Lebanon and worshipped at St. Cecilia's. Around 1932, Mary married dairy farmer C. Cyril Arnold and moved onto the farm at 2300 Weavertown Road, Lebanon—where she would live and work for an extraordinary 72 years. After Cyril's sudden death in 1961 left her a widow at 48, Mary kept the farm running and raised twelve children. She died peacefully at home on April 15, 2004, at age 91, and was buried beside Cyril in Holy Cross Cemetery, Section 5.",
+    "newFacts": [
+      {
+        "fact": "Her 2004 Patriot-News obituary confirms she was born Dec 1, 1912 in Pocahontas, West Virginia to Joseph and Mary (Gomboz) Kovach, lived at 2300 Weavertown Road, Lebanon, and ran her farm for 72 years.",
+        "source": "The Patriot-News (Harrisburg, PA), April 16, 2004",
+        "url": "https://obits.pennlive.com/us/obituaries/pennlive/name/mary-arnold-obituary?id=15649494",
+        "certainty": "primary"
+      },
+      {
+        "fact": "FamilySearch index for older brother George Henry Kovach (b. Apr 18, 1911, WV; d. 1991, G4CD-FDG) confirms parents Joseph A. Kovach Sr. (age 26, b. ~1885) and Mary Gomboz (age 28, b. ~1883) moved from West Virginia to North Cornwall Township, Lebanon County, PA.",
+        "source": "FamilySearch indexed profile for George Henry Kovach (G4CD-FDG)",
+        "url": "https://ancestors.familysearch.org/en/G4CD-FDG/george-henry-kovach-1911-1991",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Between 1870 and 1920, nearly 10% of Hungary's population emigrated to America, with labor recruiters drawing landless farmers directly to West Virginia's Pocahontas coalfields before many families relocated to Pennsylvania's steel and farm counties.",
+        "source": "West Virginia Mine Wars Museum, 'Hungarians in the Coalfields'",
+        "url": "https://wvminewars.org/news/hungarians-in-the-coalfields",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "The exact village in Hungary/Slovakia where her parents Joseph A. Kovach Sr. and Mary Gomboz were born, and the ship manifest that brought them to America before 1911, sit behind FamilySearch/Ancestry immigration and 1920/1930 census logins."
+  },
+  "p-wj-arnold": {
+    "personId": "p-wj-arnold",
+    "name": "William John (William J.) Arnold",
+    "branch": "paternal-arnold",
+    "headline": "A carpenter who worked a year out west in Fort Wayne, Indiana, before coming home to build a 200-acre Lebanon dairy operation",
+    "story": "Born on October 16, 1863, on his parents' South Lebanon Township homestead, William John Arnold was the son of pioneer dairyman Moses Arnold and Sarah (Arnold) Arnold—now verified directly from his own contemporary biography in the 1904 *Biographical Annals of Lebanon County* (pp. 718–719). After attending common school, William struck out at age nineteen to learn the carpenter's trade with J. B. Light & Co., working as a carpenter for eight years—including a formative year working out in Fort Wayne, Indiana.\n\nIn 1888 he returned home to Lebanon County, married Elizabeth 'Lizzie' Steckbeck on October 4, and turned to farming. Starting as a renter in North Lebanon Township, he bought an 83-acre farm four miles northeast of Lebanon and also rented the adjoining farm, managing 200 acres in all. Contemporary chroniclers praised his 'air of thrift and cultivation,' his large herd of dairy cows, and his 'first-class article of butter and other dairy products.' He and Lizzie raised a large Catholic family (including Stella, Maria, Raphael, Leroy, Hilda, and later C. Cyril, born in 1912). Official PA death records confirm he died in South Lebanon Township on November 22, 1945, at age 82 (Certificate #95573), and was buried in Holy Cross Cemetery, Section 4.",
+    "newFacts": [
+      {
+        "fact": "Full contemporary biography in the 1904 Biographical Annals of Lebanon County (pp. 718–719) confirms he was born Oct 16, 1863 in South Lebanon Twp to Moses and Sarah (Arnold) Arnold, apprenticed as a carpenter at 19 with J. B. Light & Co., worked a year in Fort Wayne, Indiana, then built a 200-acre dairy and butter operation 4 miles northeast of Lebanon.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), pp. 718–719",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Official PA State Archives Death Index confirms death in South Lebanon Township on November 22, 1945 (Certificate #95573).",
+        "source": "PHMC Pennsylvania State Archives, 1945 Death Index (D-45 A-B.pdf, p. 57)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling PA Death Certificate #95573 will add his exact cause of death and confirm the rest of his post-1904 children alongside C. Cyril Arnold."
+  },
+  "p-elizabeth-steckbeck": {
+    "personId": "p-elizabeth-steckbeck",
+    "name": "Elizabeth M. \"Lizzie\" (Steckbeck) Arnold",
+    "branch": "paternal-arnold",
+    "headline": "North Lebanon Steckbeck daughter who partnered with William J. Arnold to run a thriving 200-acre dairy farm",
+    "story": "Born in Lebanon County on March 27, 1869, Elizabeth M. 'Lizzie' Steckbeck was the daughter of Moses Steckbeck and Harriet (Klick) Steckbeck of North Lebanon Township—confirmed directly in her husband's 1904 *Biographical Annals of Lebanon County* biography (p. 719). The Steckbecks were an established Lebanon County Catholic farming family already intertwined with the Allweins (William Allwein's son John M. Allwein married Mary A. Steckbeck in 1880).\n\nOn October 4, 1888, nineteen-year-old Lizzie married William John Arnold just as he was launching his farming career in North Lebanon Township. Together they built a prosperous 200-acre dairy and butter farm and raised a large family—including Stella, Maria, Raphael, Leroy, Hilda, and their youngest son C. Cyril (born when Lizzie was nearly 43). Lizzie outlived William by two years, dying in Lebanon on November 7, 1947, at age 78, and resting beside him in Holy Cross Cemetery, Section 4.",
+    "newFacts": [
+      {
+        "fact": "Contemporary 1904 Biographical Annals of Lebanon County (p. 719) confirms her October 4, 1888 marriage to William J. Arnold, names her parents as Moses and Harriet Steckbeck of North Lebanon Township, and names their first five children: Stella, Maria, Raphael, Leroy, and Hilda.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), p. 719",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Her 1947 PA death certificate and the full list of children born between 1904 and 1912 await PHMC/Ancestry census lookup."
+  },
+  "p-moses-arnold": {
+    "personId": "p-moses-arnold",
+    "name": "Moses Arnold",
+    "branch": "paternal-arnold",
+    "headline": "Lebanon's 'oldest dairyman' for 35 years, bank stockholder, and son of a Lebanon–Philadelphia freight teamster",
+    "story": "Once marked 'probable' on our tree, Moses Arnold is now richly verified by his own full biography in the 1904 *Biographical Annals of Lebanon County* (pp. 764–765). Born on March 25, 1827, on his father's farm two miles southeast of Lebanon in South Lebanon Township, Moses was the son of Harmon Arnold (1799–1870)—a farmer, mill owner, and freight teamster who drove a commercial freight route between Lebanon and Philadelphia and built the family's brick homestead in 1831—and Elizabeth (Smith) Arnold of Bernville, Berks County, and grandson of Lebanon pioneer Herman Arnold.\n\nMoses spent his entire life on that South Lebanon homestead, earning 'the distinction of being the oldest dairyman in this section, having pursued that calling for thirty-five years'—launching the multi-generation Arnold dairy legacy that ran all the way through Mary Kovach Arnold in 2004. Beyond the farm, he was a stockholder in the Lebanon National Bank, a longtime director of the Lebanon County Live Stock Association, an elected school director and township assessor, and a devout member of St. Mary's Catholic Church. With his wife Sarah (Arnold) Arnold, he raised eight children—including William J. Arnold and Augustus P. Arnold (who married Rebecca Allwine, daughter of Philip and Sarah Allwine). Moses died on March 14, 1903, at age 75, and was buried in St. Mary's Cemetery.",
+    "newFacts": [
+      {
+        "fact": "Full 1904 Biographical Annals biography (pp. 764–765) verifies Moses (b. Mar 25, 1827; d. Mar 14, 1903) as father of William J. Arnold and son of Harmon Arnold (freight teamster between Lebanon & Philadelphia, built 1831 brick homestead) and Elizabeth (Smith) Arnold, grandson of pioneer Herman Arnold.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), pp. 764–765",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Known as 'the oldest dairyman in this section' (35 years), Lebanon National Bank stockholder, director of the Lebanon County Live Stock Association, school director, township assessor, and St. Mary's parishioner.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), pp. 764–765",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Whether Moses's grandfather 'Herman Arnold' is the same Hermanus Arnold who married Conrad Allwein's daughter Catherine Alwein in 1793 remains to be verified in primary Berks/Lebanon records."
+  },
+  "p-sarah-ann-arnold": {
+    "personId": "p-sarah-ann-arnold",
+    "name": "Sarah Ann Arnold",
+    "branch": "paternal-arnold",
+    "headline": "Born an Arnold, wed Moses Arnold, and raised eight children on the 1831 South Lebanon brick homestead",
+    "story": "Previously one of the most lightly documented ancestors on the tree, Sarah Ann Arnold is now confirmed by three separate contemporary biographies in the 1904 *Biographical Annals of Lebanon County*—those of her husband Moses (p. 765) and her sons William J. (p. 718) and Lorenzo H. (p. 719). All three confirm her maiden name was also **Arnold** ('Sarah [Arnold] Arnold'), reflecting how closely knit Lebanon County's historic Catholic Arnold clan was.\n\nSarah raised eight children on the 1831 brick homestead in South Lebanon Township—Isabella, Lorenzo, Sarah (who died at age 19), Augustus P., Catherine, William J., Moses J., and Jacob—and worshipped with her family at St. Mary's Catholic Church. Her husband's biography records that she died on **September 13, 1898**, at the age of sixty-seven (confirming a birth year of ~1831).",
+    "newFacts": [
+      {
+        "fact": "Three 1904 Biographical Annals biographies (pp. 718, 719, 765) independently confirm her maiden name was Arnold ('Sarah [Arnold] Arnold') and record her exact death date as September 13, 1898, aged 67.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), pp. 718, 719, 765",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Which branch of the Lebanon County Arnold family her own parents belonged to requires checking her ~1852 marriage record or the 1850 US Census."
+  },
+  "p-marie-snyder": {
+    "personId": "p-marie-snyder",
+    "name": "Marie Cecelia Snyder Allwein",
+    "branch": "paternal",
+    "headline": "Lebanon daughter of the Snyder and Seyfert families who raised 'Chub' Allwein in the heart of St. Cecilia's parish",
+    "story": "Born in Lebanon on November 7, 1917, to William John Snyder and Anna Elizabeth Seyfert, Marie Cecelia Snyder grew up surrounded by deep Lebanon County Catholic roots on both sides—Snyders, Seyferts, and Arnolds whose families had farmed North and South Lebanon Townships for generations. At age eighteen, in 1936, she married John Day Allwein, whose parents had returned to Lebanon from Ohio when John was a toddler.\n\nTogether Marie and John raised John Richard ('Chub'), Luanne, and Janice in Lebanon. After John Day died at age 60 in 1969, Marie lived nearly two more decades, seeing her grandchildren grow up before her death on April 21, 1988, at age 70. She rests beside John Day in Section 2a of Holy Cross Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "Son John R. 'Chub' Allwein's 2025 obituary confirms her surviving and predeceased children: John Richard ('Chub'), Luanne (Allwein) Shaak, and Janice (Allwein) Raynes.",
+        "source": "John R. Allwein obituary, LebTown (July 31, 2025)",
+        "url": "https://lebtown.com/obituary/john-r-allwein-1939-2025/",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Her 1988 obituary in the Lebanon Daily News and the 1936 marriage license to John Day Allwein (behind paywalls) would add her exact address, career/church activities, and siblings."
+  },
+  "p-wj-snyder": {
+    "personId": "p-wj-snyder",
+    "name": "William John Snyder",
+    "branch": "paternal",
+    "headline": "Half a century married to Anna Seyfert and laid to rest with a Requiem High Mass at St. Gertrude's",
+    "story": "Born in North Lebanon Township on June 2, 1880, William John Snyder married neighborhood native Anna Elizabeth Seyfert in 1900, when he was twenty and she was eighteen. Together they shared more than fifty-one years of marriage in Lebanon County and raised their family—including daughter Marie Cecelia (born 1917)—in the Catholic community of St. Gertrude's Parish.\n\nOfficial Pennsylvania State Archives death records confirm William died in Lebanon on March 25, 1952, at age 71 (Certificate #24597). Following a Requiem High Mass at St. Gertrude's Church, he was buried in Holy Cross Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in Lebanon on March 25, 1952 (Certificate #24597).",
+        "source": "PHMC Pennsylvania State Archives, 1952 Death Index (D-52 S.pdf, p. 153)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling PA Death Certificate #24597 and the 1900–1940 US Censuses will reveal his parents' names (currently a brick wall) and his lifelong occupation."
+  },
+  "p-anna-seyfert": {
+    "personId": "p-anna-seyfert",
+    "name": "Anna Elizabeth Seyfert Snyder",
+    "branch": "paternal",
+    "headline": "North Lebanon Seyfert daughter whose 84 years spanned horse-and-buggy farms to modern Lebanon",
+    "story": "Born in North Lebanon Township on November 11, 1881, to Ambrose Vincent Seyfert and Isabella A. Arnold, Anna Elizabeth Seyfert grew up alongside her brother Charles Andrew Seyfert in the closely connected Seyfert–Arnold rural Catholic community of North Lebanon. In 1900 she married fellow North Lebanon native William John Snyder, spending more than half a century at his side and raising daughter Marie Cecelia (1917) and her siblings.\n\nOutliving William by thirteen years, Anna lived into her mid-eighties in South Lebanon Township. Official Pennsylvania State Archives records confirm she died in South Lebanon Township on August 26, 1965, at age 84 (File #079298), and was buried beside William in Holy Cross Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in South Lebanon Township on August 26, 1965, age 84 (File #079298).",
+        "source": "PHMC Pennsylvania State Archives, 1965 Death Index (D-65 S.pdf, p. 195)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Her 1965 Lebanon Daily News obituary and PA Death File #079298 will list all of her children and confirm her South Lebanon address."
+  },
+  "p-ambrose-seyfert": {
+    "personId": "p-ambrose-seyfert",
+    "name": "Ambrose Vincent Seyfert",
+    "branch": "paternal",
+    "headline": "North Lebanon Township patriarch who passed away on Christmas Day 1927",
+    "story": "Born in North Lebanon Township on February 17, 1858—attributed on WikiTree to John Joseph Seyfert—Ambrose Vincent Seyfert spent his entire life in North Lebanon Township, Lebanon County. He married Isabella A. Arnold, forging yet another bond with Lebanon County's historic Arnold clan, and fathered Anna Elizabeth Seyfert (1881) and Charles Andrew Seyfert.\n\nTwo years after losing Isabella in April 1925, Ambrose died in Lebanon County on Christmas Day—December 25, 1927—at age 69, as verified in the official Pennsylvania State Archives 1927 Death Index (Certificate #115983).",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in Lebanon County on December 25, 1927 (Certificate #115983).",
+        "source": "PHMC Pennsylvania State Archives, 1927 Death Index (D-27 S.pdf, p. 78)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling PA Death Certificate #115983 will name both of Ambrose's parents directly (proving John Joseph Seyfert and revealing Ambrose's mother's name) as well as his occupation."
+  },
+  "p-isabella-arnold": {
+    "personId": "p-isabella-arnold",
+    "name": "Isabella A. Arnold Seyfert",
+    "branch": "paternal",
+    "headline": "Another Arnold-to-Seyfert bridge in Lebanon County's interwoven Catholic townships",
+    "story": "Born on April 28, 1857, Isabella A. Arnold married Ambrose Vincent Seyfert of North Lebanon Township and became the mother of Anna Elizabeth Seyfert (1881) and Charles Andrew Seyfert. Like Sarah (Arnold) Arnold and the Arnolds who intermarried with Allweins and Seiferts throughout the 19th century (the 1904 *Biographical Annals* notes another Sarah Arnold who married Jacob Seifert of Lebanon), Isabella's marriage reflects the tight geographic and parish network of Lebanon County's German Catholic families. She died in Lebanon on April 4, 1925, just weeks before her 68th birthday.",
+    "newFacts": [
+      {
+        "fact": "The 1904 Biographical Annals of Lebanon County (p. 352) documents repeated intermarriages between Lebanon's Arnold and Seifert/Seyfert families throughout the 1800s.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), p. 352",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "Pulling her 1925 Pennsylvania death certificate (PHMC 1925 Death Index / Ancestry) will identify her exact Arnold parents and show how she relates to Moses Arnold's line."
+  },
+  "p-jj-seyfert": {
+    "personId": "p-jj-seyfert",
+    "name": "John Joseph Seyfert",
+    "branch": "paternal",
+    "headline": "Born in October 1834—possibly the posthumous son of a Berks County Seifert who married an Arnold",
+    "story": "John Joseph Seyfert (October 10, 1834 – January 28, 1916) stands at the head of Luke's known Seyfert line, linked through WikiTree and MyHeritage family records as the father of Ambrose Vincent Seyfert (born 1858) and one other child. A tantalizing FamilySearch lead (LZVK-2WQ) points to a **Joseph Seifert (1806–1834)** born in Shartlesville, Bern Township, Berks County (son of Johannes Seyfert and Maria Magdalena Bergner) who married **Maria Anna 'Mary Ann' Arnold** and died in 1834—the very year John Joseph Seyfert was born!\n\nIf confirmed by primary records, that would trace the Seyferts along the exact same Berks County → Lebanon County corridor walked by the Allweins and Arnolds. John Joseph lived to age 81, dying in January 1916.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (LZVK-2WQ) identifies a potential father: Joseph Seifert (b. Feb 6, 1806, Shartlesville, Bern Twp, Berks Co., PA; d. 1834) who married Maria Anna 'Mary Ann' Arnold—matching the exact 1834 birth year of John Joseph Seyfert (needs primary verification).",
+        "source": "FamilySearch indexed profile (LZVK-2WQ) & MyHeritage index for John 'Joseph' Seyfert (1834–1916)",
+        "url": "https://ancestors.familysearch.org/en/LZVK-2WQ/joseph-seifert-1806-1834",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Negative check of the official 1916 PA Death Index under 'Seyfert' and 'Seifert' did not turn up John Joseph Seyfert—suggesting a variant spelling ('Syfert'/'Sifert') or an out-of-state death.",
+        "source": "PHMC Pennsylvania State Archives, 1916 Death Index (D-16 S.pdf)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling son Ambrose Vincent Seyfert's 1927 PA Death Certificate (#115983) and the 1850–1880 US Censuses will confirm John Joseph's wife's name and whether he was indeed the posthumous son of Joseph Seifert & Mary Ann Arnold."
+  },
+  "p-jacob-falk": {
+    "personId": "p-jacob-falk",
+    "name": "Jacob Karl \"Jake\" Falk",
+    "branch": "maternal",
+    "headline": "Second-generation Bethlehem Steel veteran, avid golfer and hunter, and the social heart of five children",
+    "story": "Born on March 8, 1942, to World War II Navy veteran Henry Frank Falk and Marjorie Ann Allwein, Jacob Karl 'Jake' Falk followed his father into the Bethlehem Steel Corporation plant in Lebanon, working there for many years until his retirement. Never one to sit still, Jake also worked over the years at A.S. Kettering in Palmyra, Kwik Quality Press in Lebanon, and Iron Valley Golf Course in Rexmont—fitting right in with his lifelong love of golf.\n\nFriends and family knew Jake as an avid hunter, outdoorsman, and warm social spirit who loved playing cards and games, traveling, watching all kinds of sports, and catching movies. After battling multiple illnesses with grit over his last twenty years alongside his companion Kathy English, Jake passed away peacefully in his sleep on August 15, 2018, at age 76. His Mass of Christian Burial was celebrated at Mary Gate of Heaven Catholic Church in Myerstown, leaving behind five children—Jeffrey, Jan, Joel, Stevie (Luke's mother, married to Tony Allwein), and Chris—and eleven grandchildren.",
+    "newFacts": [
+      {
+        "fact": "Full 2018 Thompson Funeral Home obituary confirms his career at Bethlehem Steel, A.S. Kettering (Palmyra), Kwik Quality Press (Lebanon), and Iron Valley Golf Course (Rexmont), plus his companion Kathy English, five children, eleven grandchildren, and siblings Clem, Virginia, Tom, and late sister Susan Falk Solano.",
+        "source": "Jacob K. Falk obituary, Thompson Funeral Home (August 2018)",
+        "url": "https://www.thompsonfuneralhomelebanon.com/obituary/jacob-falk",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "None — his work history, passions, and family legacy are fully documented in his 2018 obituary."
+  },
+  "p-henry-falk": {
+    "personId": "p-henry-falk",
+    "name": "Henry Frank Falk",
+    "branch": "maternal",
+    "headline": "Son of Danube Swabian immigrants who fought in both WWII theaters in the Navy and spent his career at Bethlehem Steel",
+    "story": "Born in Lebanon on January 29, 1921, Henry Frank Falk was the American-born son of Hungarian/Danube Swabian immigrants John (János) Falk and Anna Bachstadter—growing up in the tight-knit Central European Catholic neighborhood around St. Gertrude's Church in Lebanon. Just two days before his nineteenth birthday, on January 27, 1940, he married Marjorie Ann Allwein, uniting his newly arrived immigrant branch with Lebanon County's oldest 1741 Allwein family.\n\nWhen World War II erupted, Henry served in the U.S. Navy in **both** the Pacific and European theaters—seeing both sides of the global conflict before coming home to Lebanon County. He built a long career at the Bethlehem Steel Corporation plant in Lebanon—the very industrial powerhouse that had drawn his mother's family from Croatia-Slavonia a generation earlier—and lived in Myerstown, where he was an avid hunter, fisherman, and parishioner at St. Gertrude's. He died at home in Myerstown on July 21, 1982, at age 61, and was buried in St. Gertrude's Cemetery.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (LKC3-SDB) and his 1982 obituary confirm his dual-theater WWII Navy service (Pacific and European), Bethlehem Steel career, St. Gertrude's parish membership, and his mother's remarried name 'Anna Bahsteter Fisher.'",
+        "source": "Henry Frank Falk 1982 obituary & FamilySearch LKC3-SDB",
+        "url": "https://ancestors.familysearch.org/tl/LKC3-SDB/henry-frank-falk-1921-1982",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "His exact Navy ship assignments and WWII service record (via NARA/Fold3) and the 1930 US Census showing his childhood household with his mother Anna remain to be pulled."
+  },
+  "p-john-falk": {
+    "personId": "p-john-falk",
+    "name": "John (János) Falk",
+    "branch": "maternal",
+    "headline": "The Austro-Hungarian immigrant who married 17-year-old Anna Bachstadter in Lebanon in 1917—and remains our biggest maternal mystery",
+    "story": "Recorded in his marriage record as **János Falk** (the Hungarian form of John, paired with the German surname Falk—classic for the ethnic German Danube Swabians of the Kingdom of Hungary), John Falk married 17-year-old Anna Bachstadter in Lebanon, Pennsylvania, on June 18, 1917, just two months after the United States entered World War I. Together they became the parents of Henry Frank Falk, born in Lebanon on January 29, 1921.\n\nWhy was János Falk in Lebanon in 1917? Between 1890 and 1914, central Pennsylvania's iron and steel works—above all Bethlehem Steel in Lebanon and nearby Steelton—recruited heavily from Western Hungary and Croatia-Slavonia, creating a vibrant Danube Swabian and Hungarian Catholic community centered on St. Gertrude's Parish. Yet sometime after Henry's birth in 1921, János disappears from the open record, and Anna later remarried a man named Fisher—leaving János Falk's exact fate and European village one of the tree's most compelling unanswered questions.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile for wife Anna Bachstadter (GMPC-MNY) confirms the exact marriage date: June 18, 1917, in Lebanon, Pennsylvania, recorded under the Hungarian given name 'Janos Falk.'",
+        "source": "FamilySearch indexed profile for Anna Bachstadter (GMPC-MNY)",
+        "url": "https://ancestors.familysearch.org/nl/GMPC-MNY/anna-bachstadter-1899-1955",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "The pairing of the Hungarian given name 'János' with the German surname 'Falk' strongly points to the Danube Swabian (ethnic German Catholic) communities of Western Hungary / Croatia-Slavonia, the exact community that settled Lebanon's steel-mill neighborhoods.",
+        "source": "Danube Swabian & Lebanon PA steel-mill immigration history",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "János Falk's birthplace in Hungary/Croatia, ship manifest, WWI draft card, 1920 US Census entry, and what happened to him after 1921 (death vs. divorce before Anna's remarriage to Fisher) sit behind FamilySearch/Ancestry logins."
+  },
+  "p-anna-bach": {
+    "personId": "p-anna-bach",
+    "name": "Anna Bachstadter (Bahsteter) Falk",
+    "branch": "maternal",
+    "headline": "From a Croatian village to Ellis Island at age 12 to Lebanon's steel-mill neighborhood—and her newly solved remarriage as Anna Fisher",
+    "story": "At first glance, Anna Bachstadter's birth in Đulovac, Croatia, and death in Lebanon County, Pennsylvania, looked random—until we traced her whole family's 1912 voyage. Born on August 23, 1899, in Đulovac (then in Croatia-Slavonia inside the Austro-Hungarian Empire), Anna was part of a Danube Swabian (ethnic German Catholic) family: her parents, Joseph Bachstädter and Terezija Hanich, brought Anna and her siblings through **Ellis Island in 1912**, when Anna was twelve or thirteen years old, heading straight for Lebanon, Pennsylvania, where Bethlehem Steel and the iron mills were actively drawing Austro-Hungarian immigrants. Her youngest brother Peter was born in Lebanon in August 1913.\n\nAt seventeen, on June 18, 1917, Anna married fellow immigrant János Falk in Lebanon and bore Henry Frank Falk in 1921. Later in life—resolving an earlier family-tree mystery—Anna remarried a man named **Fisher**. Official Pennsylvania State Archives records confirm she died under the name **Anna Fisher** on March 10, 1955, in Jackson Township (the Myerstown area), Lebanon County, at age 55 (Certificate #24205).",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profiles (GMPC-MNY, GMB8-FR8) show Anna immigrated through Ellis Island in 1912 at age 12–13 with her parents Joseph Bachstädter and Terezija Hanich and siblings, settling immediately in Lebanon, PA (where brother Peter was born Aug 1913).",
+        "source": "FamilySearch indexed profiles (GMPC-MNY, GMB8-FR8)",
+        "url": "https://ancestors.familysearch.org/nl/GMPC-MNY/anna-bachstadter-1899-1955",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Official PA State Archives 1955 Death Index resolves her remarriage: recorded as 'FISHER ANNA | JKSN T [Jackson Twp] | Lebanon [38] | 03 10 55 | Cert #24205.'",
+        "source": "PHMC Pennsylvania State Archives, 1955 Death Index (D-55 E-F-G.pdf, p. 76)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling her original 1912 Ellis Island ship manifest scan, the first name of her second husband Mr. Fisher, and PA Death Certificate #24205 will complete her primary-source dossier."
+  },
+  "p-joseph-bach": {
+    "personId": "p-joseph-bach",
+    "name": "Joseph Bachstädter",
+    "branch": "maternal",
+    "headline": "Born in Veszprém County, Hungary, married in Croatia, and led his whole family across the Atlantic to Lebanon in 1912",
+    "story": "Born on July 14, 1872, in the Danube Swabian village of **Nagyesztergár, Veszprém County, Hungary**, Joseph Bachstädter was the son of Joannes Bachstädter (then 48) and Maria Bauer (then 42). As a young man he moved south across the Drava River into Croatia-Slavonia—another region of the Austro-Hungarian Empire dotted with German-speaking Catholic farming villages—where he married Terezija Hanich in Đulovac on February 17, 1896. Their children, including Anna (1899) and Joseph Michael (1903), were born there.\n\nIn 1912, at age forty—just two years before World War I tore the Austro-Hungarian Empire apart—Joseph made the bold decision to bring Terezija and his children through Ellis Island to Lebanon, Pennsylvania, where central Pennsylvania's iron and steel mills offered industrial wages impossible to match in rural Slavonia. Their youngest son Peter was born in Lebanon in August 1913, and Joseph lived out his remaining twenty-eight years in Lebanon, dying on **February 26, 1940**, at age 67.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (GMB8-FR8) reveals his exact death date—February 26, 1940—confirms his parents Joannes Bachstädter (age 48) and Maria Bauer (age 42) in Nagyesztergár, Veszprém, Hungary, and confirms his Feb 17, 1896 marriage to Terezija Hanich in Đulovac.",
+        "source": "FamilySearch indexed profile (GMB8-FR8)",
+        "url": "https://ancestors.familysearch.org/no/GMB8-FR8/joseph-bachst%C3%A4dter-1872-1940",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "FamilySearch also indexes son Joseph Michael Bahsteter (1903–1981, GMB8-JN2), showing how the family's German surname was Americanized to 'Bahsteter' in Pennsylvania.",
+        "source": "FamilySearch indexed profile (GMB8-JN2)",
+        "url": "https://ancestors.familysearch.org/nl/GMB8-JN2/joseph-michael-bahsteter-1903-1981",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "His 1912 Ellis Island ship manifest, 1920/1930 US Census occupation in Lebanon, and 1940 PA death certificate (under Bachstadter/Bahsteter) remain to be pulled."
+  },
+  "p-terezija": {
+    "personId": "p-terezija",
+    "name": "Terezija Hanich Bachstädter",
+    "branch": "maternal",
+    "headline": "She crossed the Atlantic at 36 with her children, bore a son in Lebanon in 1913, and lived to age 86",
+    "story": "Born on June 24, 1876, in the Austro-Hungarian Empire (indexed on FamilySearch under the Croatian-spelled given name Terezija and German-origin surname Hanich), she married Joseph Bachstädter on February 17, 1896, in Đulovac, Croatia-Slavonia, at age nineteen. Over the next sixteen years she bore Anna (1899), Joseph Michael (1903), and their siblings in Đulovac before packing up her household to sail to America in 1912.\n\nJust a year after arriving through Ellis Island, Terezija gave birth to her youngest child, Peter, in Lebanon, Pennsylvania, in August 1913. She outlived Joseph by twenty-two years—and tragically outlived her daughter Anna by seven—passing away on June 26, 1962, two days after her 86th birthday.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (GMPS-KKQ) confirms her lifespan as June 24, 1876 – June 26, 1962, and her February 17, 1896 marriage to Joseph Bachstädter in Đulovac.",
+        "source": "FamilySearch indexed profile (GMPS-KKQ)",
+        "url": "https://ancestors.familysearch.org/tl/GMPS-KKQ/terezija-hanich-1876-1962",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her exact birthplace in Croatia/Hungary, her Hanich parents, and her 1962 PA death certificate (likely indexed under Bahsteter/Bachstadter) await FamilySearch/PHMC lookup."
+  },
+  "p-joannes-bach": {
+    "personId": "p-joannes-bach",
+    "name": "Joannes Bachstädter",
+    "branch": "maternal",
+    "headline": "Born around 1824 in Hungary's Bakony hills—patriarch of the Danube Swabian Bachstädter line",
+    "story": "Joannes (Johann) Bachstädter lived in **Nagyesztergár**, a small Catholic village in the Bakony hills of Veszprém County, western Hungary—a region resettled in the 18th century by German Catholic 'Danube Swabian' colonists invited by the Habsburg crown after the Ottoman retreat. FamilySearch's index of his son Joseph's July 14, 1872 baptism notes that Joannes was **48 years old** at Joseph's birth, placing Joannes's own birth around **1824**—nearly two centuries ago, during the era of the Austrian Empire.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile for son Joseph Bachstädter (GMB8-FR8) states Joannes was age 48 when Joseph was born on July 14, 1872 in Nagyesztergár, Veszprém County, Hungary—placing Joannes's birth around 1824.",
+        "source": "FamilySearch indexed profile (GMB8-FR8)",
+        "url": "https://ancestors.familysearch.org/nl/GMB8-FR8/joseph-bachst%C3%A4dter-1872-1940",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Nagyesztergár in Veszprém County was a historic Danube Swabian (ethnic German Catholic) settlement in the Bakony Mountains of western Hungary, explaining why the family bore German surnames (Bachstädter, Bauer, Hanich) while living in Hungary and Croatia.",
+        "source": "Regional history of Veszprém County Danube Swabians",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "Pulling the actual 1872 Nagyesztergár Catholic baptismal register image on FamilySearch (free login) will confirm Joannes's occupation, exact birth/death dates, and parents."
+  },
+  "p-maria-bauer": {
+    "personId": "p-maria-bauer",
+    "name": "Maria Bauer Bachstädter",
+    "branch": "maternal",
+    "headline": "Born around 1830 in western Hungary, mother of emigrant Joseph Bachstädter",
+    "story": "Maria Bauer was the wife of Joannes Bachstädter in the Danube Swabian Catholic village of Nagyesztergár, Veszprém County, Hungary. According to FamilySearch's index of her son Joseph's birth on July 14, 1872, Maria was **42 years old** when Joseph was born—placing her birth around **1830** and suggesting Joseph may have been one of the youngest of several children raised in rural Veszprém County.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile for son Joseph Bachstädter (GMB8-FR8) records Maria Bauer as age 42 at Joseph's July 14, 1872 birth in Nagyesztergár, placing her birth around 1830.",
+        "source": "FamilySearch indexed profile (GMB8-FR8)",
+        "url": "https://ancestors.familysearch.org/nl/GMB8-FR8/joseph-bachst%C3%A4dter-1872-1940",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Her exact birth, marriage, and death dates and Bauer parents sit in the digitized Nagyesztergár Catholic parish registers behind a free FamilySearch login."
+  },
+  "p-guy-a-hartman": {
+    "personId": "p-guy-a-hartman",
+    "name": "Guy Aloysius (Guy A.) Hartman",
+    "branch": "maternal-hartman",
+    "headline": "World War I veteran, Lebanon postal worker, and father of a Navy-Marine medic",
+    "story": "Born in Lebanon, Pennsylvania, on September 3, 1895, to Samuel A. Hartman and Clara (Feyerer) Hartman, Guy Aloysius Hartman grew up in Lebanon's St. Mary's Catholic community. As a young man in his early twenties, he served his country in World War I before returning home to Lebanon and building a steady career as a U.S. postal employee.\n\nGuy's early adulthood saw sharp sorrow: he married Julia May Huber in 1922, only to lose her two years later in 1924. In 1929 he rebuilt his life by marrying Helen C. Onofrey; together they lived at 1314 Oak Street in Lebanon and raised children including Mary Carolyn, Helen M. (Mishoe), and Guy R. Hartman (who graduated from Lebanon Catholic High School in 1950 and served as a U.S. Navy medic assigned to the Marines). After a three-year illness, Guy died at the Veterans Administration Hospital in South Lebanon on July 26, 1963, at age 67 (PA Death Index File #070863), and was buried in Holy Cross Cemetery, Section 2a.",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in South Lebanon Township on July 26, 1963, age 67 (File #070863).",
+        "source": "PHMC Pennsylvania State Archives, 1963 Death Index (D-63 H-I-J.pdf, p. 52)",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Son Guy R. Hartman's 2020 LebTown obituary confirms the family's devotion to St. Mary's Catholic Church and Lebanon Catholic High School, and names Guy R.'s service as a Navy medic with the Marines.",
+        "source": "Guy R. Hartman obituary, Thompson Funeral Home / LebTown (April 13, 2020)",
+        "url": "https://lebtown.com/obituary/guy-r-hartman-1932-2020/",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "His WWI military unit and exact postal-service years can be filled in from his WWI Service Compensation file / draft card and PA Death File #070863."
+  },
+  "p-helen-onofrey": {
+    "personId": "p-helen-onofrey",
+    "name": "Helen C. (Onofrey) Hartman",
+    "branch": "maternal-hartman",
+    "headline": "Bringing Slovak/Carpatho-Rusyn Pennsylvania heritage into the Oak Street Hartman household",
+    "story": "Helen C. Onofrey (1899–1976) married World War I veteran and Lebanon postal worker Guy Aloysius Hartman in 1929, stepping into a warm Catholic home at 1314 Oak Street in Lebanon and raising children including Mary Carolyn, Helen M. (Mishoe), and Guy R. Hartman (1932–2020). She outlived Guy by thirteen years, passing away in 1976 at age 77 and resting beside him in Section 2a of Holy Cross Cemetery, Lebanon.\n\nWhere did the distinctive **Onofrey** surname come from? Onofrey (also spelled Onufrey) is a classic **Slovak / Carpatho-Rusyn** surname from eastern Slovakia (especially Prešov region) that arrived in Pennsylvania's anthracite coal and steel corridor in the late 1800s. Notably, FamilySearch records show an Onofrey presence right in Lebanon, PA during Helen's youth (including George F. Onofrey, b. ~1894, whose daughter Eleanor Anna Onofrey was born in Lebanon in March 1915) alongside George Onufrey (b. 1869, Tulčík, Prešov, Slovakia) just over the mountain in Schuylkill County—strongly pointing to the Slovak/Carpatho-Rusyn migration into central Pennsylvania.",
+    "newFacts": [
+      {
+        "fact": "FamilySearch records document an Onofrey family living in Lebanon, PA by 1915 (George F. Onofrey, b. ~1894, father of Eleanor Anna Onofrey, b. Mar 27, 1915 in Lebanon, G8HJ-YBH) and a closely spelled Schuylkill County family from Tulčík, Prešov, Slovakia (George Onufrey, 1869–1928, G9CP-B2Z).",
+        "source": "FamilySearch indexed profiles (G8HJ-YBH, G9CP-B2Z)",
+        "url": "https://ancestors.familysearch.org/en/G8HJ-YBH/eleanor-anna-onofrey-1915-2005",
+        "certainty": "secondary"
+      },
+      {
+        "fact": "Onofrey/Onufrey is a traditional Slovak and Carpatho-Rusyn surname concentrated in Pennsylvania's anthracite coal and steel belt (Schuylkill, Lackawanna, and Lebanon Counties) from the 1880s–1910s immigration wave.",
+        "source": "Pennsylvania Slovak/Carpatho-Rusyn immigration history",
+        "certainty": "historical-context"
+      }
+    ],
+    "remainingMystery": "Helen's exact parents (whether she was a sister of Lebanon's George F. Onofrey or daughter of a Schuylkill/Lebanon Onofrey immigrant) and her 1976 obituary/death record remain behind FamilySearch/Ancestry logins."
+  },
+  "p-samuel-hartman": {
+    "personId": "p-samuel-hartman",
+    "name": "Samuel A. Hartman",
+    "branch": "maternal-hartman",
+    "headline": "Lebanon Hartman patriarch who wed Bavarian-descended Clara Feyerer in 1878",
+    "story": "Born on June 28, 1851, Samuel A. Hartman married Clara Feyerer in 1878 (confirmed in Pennsylvania marriage indexes) and settled in Lebanon, Pennsylvania, where they worshipped at St. Mary's Catholic Church and raised their family—including future World War I veteran and postal worker Guy Aloysius Hartman, born in September 1895.\n\nOfficial Pennsylvania State Archives death records verify that Samuel died in Lebanon on December 18, 1909, at age 58 (Certificate #113004), when Guy was just fourteen years old. He was buried in St. Mary's Cemetery, Lebanon.",
+    "newFacts": [
+      {
+        "fact": "Official PA State Archives Death Index confirms death in Lebanon on December 18, 1909 (Certificate #113004).",
+        "source": "PHMC Pennsylvania State Archives, 1909 Death Index (D-09 H-I-J.pdf, p. 51)",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Pulling PA Death Certificate #113004 (Dec 18, 1909) will immediately reveal Samuel A. Hartman's parents, exact birthplace, and occupation—breaking the Hartman brick wall."
+  },
+  "p-clara-feyerer": {
+    "personId": "p-clara-feyerer",
+    "name": "Clara (Claire) Feyerer Hartman",
+    "branch": "maternal-hartman",
+    "headline": "Likely daughter of a Bavarian immigrant who settled in North Lebanon and married into the Aurentz family",
+    "story": "Born on March 15, 1855, Clara (also spelled Claire) Feyerer married Samuel A. Hartman in 1878 and raised their family in Lebanon, Pennsylvania—including son Guy Aloysius Hartman (born 1895). After Samuel's death in 1909, Clara lived another twenty years in Lebanon, seeing Guy return safely from World War I and marry Helen Onofrey in 1929 before Clara passed away on November 29, 1929, at age 74.\n\nWhere did the rare surname **Feyerer** in Lebanon County come from? A standout FamilySearch lead (L55W-X37) points directly to **Joseph Feyerer (born January 21, 1815, in Bavaria, Germany; died January 8, 1894, in Lebanon, PA)**, who lived in North Lebanon Township in the 1860 census with his wife **Catharine Aurentz** and their children—almost certainly Clara's parents, connecting the Hartman branch straight back to 19th-century Bavaria!",
+    "newFacts": [
+      {
+        "fact": "FamilySearch profile (L55W-X37) identifies Joseph Feyerer (b. Jan 21, 1815, Bavaria, Germany; d. Jan 8, 1894, Lebanon, PA), who lived in North Lebanon Township in 1860 with wife Catharine Aurentz and had at least one son and one daughter—a strong lead for Clara's parents (pending 1860/1870 census & 1929 death certificate verification).",
+        "source": "FamilySearch indexed profile for Joseph Feyerer (L55W-X37)",
+        "url": "https://ancestors.familysearch.org/en/L55W-X37/joseph-feyerer-1815-1894",
+        "certainty": "secondary"
+      }
+    ],
+    "remainingMystery": "Pulling Clara's November 29, 1929 PA death certificate (and the 1860/1870 North Lebanon census) will confirm whether Bavarian immigrant Joseph Feyerer and Catharine Aurentz were indeed her parents."
+  },
+  "p-joseph-kovach": {
+    "personId": "p-joseph-kovach",
+    "name": "Joseph Kovach",
+    "branch": "paternal-arnold",
+    "headline": "Father of Mary Kovach, named in her 2004 Lebanon obituary",
+    "story": "Joseph Kovach is known in this chronicle because his daughter Mary remembered him in print. The Patriot-News of Harrisburg, April 16, 2004, said Mary M. Kovach Arnold was \"the daughter of the late Joseph and Mary Gomboz Kovach.\" By that spring both parents were dead.\n\nMary was born in Pocahontas, West Virginia, on December 1, 1912, so Joseph and Mary Gomboz were already tied to that coal-country town by then. The saved record does not give Joseph's birthplace, immigration date, occupation, or the date of his death. Those pages are still unwritten.",
+    "newFacts": [
+      {
+        "fact": "Named as the father of Mary M. Kovach Arnold in her April 16, 2004 Patriot-News obituary.",
+        "source": "The Patriot-News (Harrisburg, PA), April 16, 2004",
+        "url": "https://obits.pennlive.com/us/obituaries/pennlive/name/mary-arnold-obituary?id=15649494",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Joseph Kovach's birthplace, immigration, occupation, marriage record, and death details have not yet been recovered."
+  },
+  "p-mary-gomboz": {
+    "personId": "p-mary-gomboz",
+    "name": "Mary Gomboz Kovach",
+    "branch": "paternal-arnold",
+    "headline": "Mother of Mary Kovach Arnold, remembered by her maiden name Gomboz",
+    "story": "Mary Gomboz was the wife of Joseph Kovach and the mother of Mary M. Kovach Arnold. The 2004 Patriot-News notice names \"the late Joseph and Mary Gomboz Kovach,\" preserving her maiden name in the public record.\n\nNo birth, death, or immigration details for Mary Gomboz appear in the saved research. She is here because a daughter's obituary named her, not because a fuller life has yet been recovered.",
+    "newFacts": [
+      {
+        "fact": "Named as the mother of Mary M. Kovach Arnold, with maiden name Gomboz, in the April 16, 2004 Patriot-News obituary.",
+        "source": "The Patriot-News (Harrisburg, PA), April 16, 2004",
+        "url": "https://obits.pennlive.com/us/obituaries/pennlive/name/mary-arnold-obituary?id=15649494",
+        "certainty": "primary"
+      }
+    ],
+    "remainingMystery": "Mary Gomboz Kovach's birthplace, dates, and immigration details remain unknown."
+  }
+}

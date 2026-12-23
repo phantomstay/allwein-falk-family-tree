@@ -1,6 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Dataset, Person } from "../types";
-import { artifactImageSrc, personById, safeHttpUrl } from "../lib/family";
+import { artifactImageSrc, isArtisticReconstruction, personById, safeHttpUrl } from "../lib/family";
 
 interface DocumentViewerProps {
   dataset: Dataset;
@@ -17,11 +17,15 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
   );
   const artifact = dataset.artifacts[index];
   const [zoom, setZoom] = useState(1);
+  const [offset, setOffset] = useState({ x: 0, y: 0 });
   const [infoOpen, setInfoOpen] = useState(true);
   const [textMode, setTextMode] = useState<"parsed" | "original">("parsed");
+  const drag = useRef<{ x: number; y: number; ox: number; oy: number } | null>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setZoom(1);
+    setOffset({ x: 0, y: 0 });
     setTextMode(artifact?.parsedEnglishText ? "parsed" : "original");
   }, [artifactId, artifact?.parsedEnglishText]);
 
@@ -35,6 +39,18 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
     return () => window.removeEventListener("keydown", onKey);
   });
 
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const onWheel = (event: WheelEvent) => {
+      event.preventDefault();
+      const factor = event.deltaY > 0 ? 0.9 : 1.1;
+      setZoom((value) => Math.min(4, Math.max(0.5, value * factor)));
+    };
+    stage.addEventListener("wheel", onWheel, { passive: false });
+    return () => stage.removeEventListener("wheel", onWheel);
+  }, [artifactId]);
+
   if (!artifact) return null;
 
   const step = (delta: number) => {
@@ -44,6 +60,7 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
 
   const src = artifactImageSrc(artifact);
   const href = safeHttpUrl(artifact.sourceUrl);
+  const reconstruction = isArtisticReconstruction(artifact);
   const people = artifact.personIds
     .map((id) => personById(dataset, id))
     .filter((person): person is Person => Boolean(person));
@@ -73,10 +90,27 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
       <button type="button" className="viewer-nav next" onClick={() => step(1)} aria-label="Next artifact">
         ›
       </button>
-      <div className="viewer-stage">
-        <div className="viewer-canvas" style={{ transform: `scale(${zoom})` }}>
+      <div
+        className="viewer-stage"
+        ref={stageRef}
+        onPointerDown={(event) => {
+          drag.current = { x: event.clientX, y: event.clientY, ox: offset.x, oy: offset.y };
+          (event.currentTarget as HTMLDivElement).setPointerCapture(event.pointerId);
+        }}
+        onPointerMove={(event) => {
+          if (!drag.current) return;
+          setOffset({
+            x: drag.current.ox + (event.clientX - drag.current.x),
+            y: drag.current.oy + (event.clientY - drag.current.y),
+          });
+        }}
+        onPointerUp={() => {
+          drag.current = null;
+        }}
+      >
+        <div className="viewer-canvas" style={{ transform: `translate(${offset.x}px, ${offset.y}px) scale(${zoom})` }}>
           {src ? (
-            <img src={src} alt={artifact.title} />
+            <img src={src} alt={artifact.title} draggable={false} />
           ) : (
             <article className="paper-doc">
               <header>
@@ -92,6 +126,11 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
           )}
         </div>
       </div>
+      {reconstruction ? (
+        <div className="recon-banner" role="note">
+          Artistic reconstruction — not an archival scan or photograph
+        </div>
+      ) : null}
       <div className="viewer-caption">
         <strong>{artifact.title}</strong>
         <span>{artifact.archiveCitation || artifact.summary}</span>
@@ -101,8 +140,17 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
           −
         </button>
         <span>{Math.round(zoom * 100)}%</span>
-        <button type="button" onClick={() => setZoom((value) => Math.min(3, value + 0.15))} aria-label="Zoom in">
+        <button type="button" onClick={() => setZoom((value) => Math.min(4, value + 0.15))} aria-label="Zoom in">
           +
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setZoom(1);
+            setOffset({ x: 0, y: 0 });
+          }}
+        >
+          Reset
         </button>
       </div>
       {infoOpen ? (
@@ -112,7 +160,14 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
             {artifact.location ? ` · ${artifact.location}` : ""}
           </p>
           <h2>{artifact.title}</h2>
+          {reconstruction ? <p className="recon-note">This image is an artistic reconstruction. It is not an archival scan or a photograph of the ship.</p> : null}
           <p>{artifact.summary}</p>
+          {artifact.archiveCitation ? (
+            <>
+              <h3>Citation</h3>
+              <p>{artifact.archiveCitation}</p>
+            </>
+          ) : null}
           <h3>Observations</h3>
           {artifact.observations.length === 0 ? <p className="muted">No separate observations are recorded.</p> : null}
           <ul>
@@ -121,7 +176,7 @@ export function DocumentViewer({ dataset, artifactId, onClose, onChange, onSelec
             ))}
           </ul>
           <div className="parsed-head">
-            <h3>Parsed text</h3>
+            <h3>Transcription</h3>
             <div className="lang-toggle">
               <button type="button" className={textMode === "parsed" ? "is-active" : ""} onClick={() => setTextMode("parsed")}>
                 English

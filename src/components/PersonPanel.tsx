@@ -4,8 +4,10 @@ import type { Dataset, PersonalNote, Person } from "../types";
 import {
   artifactImageSrc,
   artifactsForPerson,
+  bioParagraphs,
   childrenOf,
   initials,
+  isArtisticReconstruction,
   isSharedAncestor,
   lifespan,
   personById,
@@ -65,6 +67,7 @@ export function PersonPanel({
             {relationshipsFor(person).join(" · ")}
             {person.ahnenNumbers?.length ? ` · Ahnentafel ${person.ahnenNumbers.join(" & ")}` : ""}
           </p>
+          {person.headline ? <p className="person-headline">{person.headline}</p> : null}
           <p className="person-life">
             {lifespan(person)}
             {person.birthPlace ? ` · ${person.birthPlace}` : ""}
@@ -108,11 +111,57 @@ export function PersonPanel({
 
       {tab === "story" ? (
         <div className="panel-body">
-          <p className="bio">{person.bio || "No biography is recorded for this person."}</p>
+          {person.story || person.bio ? (
+            <div className="bio-story">
+              {bioParagraphs(person.story || person.bio).map((paragraph) => (
+                <p key={paragraph} className="bio">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          ) : (
+            <p className="bio">No biography is recorded for this person.</p>
+          )}
+          {person.newFacts && person.newFacts.length > 0 ? (
+            <section>
+              <div className="section-head">
+                <h3>Sourced facts</h3>
+                <span>{person.newFacts.length}</span>
+              </div>
+              <ul className="fact-list">
+                {person.newFacts.map((item) => {
+                  const href = safeHttpUrl(item.url);
+                  return (
+                    <li key={item.fact}>
+                      <span className={`certainty-chip certainty-${item.certainty}`}>{item.certainty}</span>
+                      <p>{item.fact}</p>
+                      <em>
+                        {item.source}
+                        {href ? (
+                          <>
+                            {" · "}
+                            <a href={href} target="_blank" rel="noreferrer">
+                              Open source
+                            </a>
+                          </>
+                        ) : null}
+                      </em>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ) : null}
+          {person.remainingMystery && !/^none\b/i.test(person.remainingMystery.trim()) ? (
+            <section className="mystery-callout">
+              <h3>Still open</h3>
+              <p>{person.remainingMystery}</p>
+            </section>
+          ) : null}
           {artifacts.length > 0 ? (
             <section>
               <div className="section-head">
-                <h3>Artifacts</h3>
+                <h3>Primary sources & artifacts</h3>
                 <span>{artifacts.length}</span>
               </div>
               <div className="thumb-row">
@@ -121,6 +170,7 @@ export function PersonPanel({
                   return (
                     <button key={artifact.id} type="button" className="thumb" onClick={() => onOpenArtifact(artifact.id)}>
                       {src ? <img src={src} alt="" /> : <span className="thumb-doc">{artifact.type}</span>}
+                      {isArtisticReconstruction(artifact) ? <span className="recon-chip">Artistic reconstruction</span> : null}
                       <em>{artifact.title}</em>
                     </button>
                   );

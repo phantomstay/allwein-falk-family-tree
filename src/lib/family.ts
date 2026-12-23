@@ -144,8 +144,21 @@ export function publicUrl(path: string): string {
 export function artifactImageSrc(artifact: Artifact): string | null {
   if (artifact.imageDataUrl) return artifact.imageDataUrl;
   if (!artifact.localImagePath) return null;
-  const file = artifact.localImagePath.split("/").pop();
+  const path = artifact.localImagePath.replace(/^\/+/, "");
+  if (path.startsWith("artifacts/")) return publicUrl(path);
+  const file = path.split("/").pop();
   return file ? publicUrl(`artifacts/${file}`) : null;
+}
+
+export function isArtisticReconstruction(artifact: Artifact): boolean {
+  return artifact.imageKind === "artistic-reconstruction" || artifact.type === "artistic-reconstruction";
+}
+
+export function bioParagraphs(bio: string): string[] {
+  return bio
+    .split(/\n\s*\n/)
+    .map((part) => part.trim())
+    .filter(Boolean);
 }
 
 export function safeHttpUrl(url: string | null | undefined): string | null {
@@ -183,7 +196,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
   if (!q) return [];
   const hits: SearchHit[] = [];
   for (const person of dataset.people) {
-    const hay = `${person.name} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`.toLowerCase();
+    const hay = `${person.name} ${person.headline ?? ""} ${person.story ?? ""} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`.toLowerCase();
     if (hay.includes(q)) {
       hits.push({
         kind: "person",

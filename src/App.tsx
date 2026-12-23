@@ -17,7 +17,7 @@ const VIEWS: Array<{ id: ViewId; label: string }> = [
   { id: "artifacts", label: "Artifacts" },
   { id: "timeline", label: "Timeline" },
   { id: "places", label: "Places" },
-  { id: "summary", label: "Summary" },
+  { id: "summary", label: "Chronicle" },
 ];
 
 const IMPORTED_KEY = "allwein-falk-imported-dataset-v1";
@@ -97,7 +97,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <header className="top-brand">Allwein & Falk · Family Tree</header>
+      <header className="top-brand">Allwein & Falk · Family Chronicle</header>
       <div className="top-actions">
         <button type="button" className="search-btn" onClick={() => setSearchOpen(true)}>
           Search <kbd>⌘K</kbd>
