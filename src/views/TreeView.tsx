@@ -20,7 +20,7 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
     }, 10);
     return Math.max(10, deepest);
   }, [dataset.people]);
-  const [maxGeneration, setMaxGeneration] = useState(11);
+  const [maxGeneration, setMaxGeneration] = useState(maxAvailableGeneration);
   const [scale, setScale] = useState(1);
   const [fitScale, setFitScale] = useState(1);
   const [offset, setOffset] = useState({ x: 0, y: 0 });
