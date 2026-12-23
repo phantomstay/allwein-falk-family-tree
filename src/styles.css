@@ -297,6 +297,17 @@ button.confidence-warn {
 .panel-body h3, .place-panel h3, .viewer-info h3 { font-family: var(--serif); font-size: 22px; margin: 16px 0 8px; }
 .thumb-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; }
 .bio-story { display: grid; gap: 12px; }
+.profile-paintings { display: grid; gap: 16px; margin: 4px 0 12px; }
+.profile-painting {
+  display: grid; gap: 6px; width: 100%; padding: 0; border: 0; background: transparent; text-align: left;
+}
+.profile-painting img {
+  width: 100%; height: auto; max-height: 240px; object-fit: contain; object-position: center;
+  border-radius: 14px; background: #efe8da; border: 1px solid var(--line);
+}
+.profile-painting strong { font-family: var(--serif); font-size: 18px; font-weight: 600; line-height: 1.2; }
+.profile-painting p { margin: 0; font-size: 13px; line-height: 1.45; color: #3f3c37; }
+.profile-painting em { font-style: normal; font-size: 12px; line-height: 1.4; color: var(--muted); }
 .thumb { width: 108px; flex: 0 0 auto; border: 0; background: transparent; text-align: left; padding: 0; position: relative; }
 .thumb img, .thumb-doc { width: 108px; height: 78px; object-fit: cover; border-radius: 10px; background: #efe8da; }
 .recon-chip, .scan-chip {
@@ -306,7 +317,13 @@ button.confidence-warn {
 }
 .recon-chip { background: #f4e3b2; color: #6d5314; border: 1px solid #e0c57a; }
 .scan-chip { background: #e7efe3; color: #3e5340; border: 1px solid #c9d7c4; }
-.recon-chip.on-card { margin: 0; }
+.history-chip {
+  display: inline-block; margin-top: 6px; border-radius: 999px; padding: 2px 7px;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.02em;
+  justify-self: start; align-self: start; width: max-content; max-width: 100%;
+  background: #e7eef4; color: #3d4c5c; border: 1px solid #c9d5e0;
+}
+.recon-chip.on-card, .history-chip.on-card { margin: 0; }
 .recon-banner {
   position: absolute; left: 50%; top: 64px; transform: translateX(-50%);
   z-index: 3; background: #f4e3b2; color: #6d5314; border: 1px solid #e0c57a;

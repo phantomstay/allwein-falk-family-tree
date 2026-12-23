@@ -186,6 +186,10 @@ export function isArtisticReconstruction(artifact: Artifact): boolean {
   return artifact.imageKind === "artistic-reconstruction" || artifact.type === "artistic-reconstruction";
 }
 
+export function isHistoricalImage(artifact: Artifact): boolean {
+  return artifact.imageKind === "historical-image";
+}
+
 export function bioParagraphs(bio: string): string[] {
   return bio
     .split(/\n\s*\n/)
