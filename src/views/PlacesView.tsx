@@ -159,9 +159,9 @@ export function PlacesView({ dataset, focusPlaceId, onSelectPerson, onOpenEvent 
           </p>
           <p className="bio">{selected.description}</p>
           <div className="count-row">
-            <span>{selected.personIds.length} people</span>
-            <span>{selected.eventIds.length} events</span>
-            <span>{artifactCount} artifacts</span>
+            <span>{selected.personIds.length} {selected.personIds.length === 1 ? "person" : "people"}</span>
+            <span>{selected.eventIds.length} {selected.eventIds.length === 1 ? "event" : "events"}</span>
+            <span>{artifactCount} {artifactCount === 1 ? "artifact" : "artifacts"}</span>
           </div>
           <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Filter people and events" aria-label="Filter this place" />
           <h3>People</h3>

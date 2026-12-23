@@ -191,6 +191,13 @@ export interface SearchHit {
   detail: string;
 }
 
+function foldSearch(value: string): string {
+  return value
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase();
+}
+
 function matchesQuery(hay: string, query: string): boolean {
   if (hay.includes(query)) return true;
   const tokens = query.split(/\s+/).filter(Boolean);
@@ -198,11 +205,11 @@ function matchesQuery(hay: string, query: string): boolean {
 }
 
 export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
-  const q = query.trim().toLowerCase();
+  const q = foldSearch(query.trim());
   if (!q) return [];
   const hits: SearchHit[] = [];
   for (const person of dataset.people) {
-    const hay = `${person.name} ${person.headline ?? ""} ${person.story ?? ""} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`.toLowerCase();
+    const hay = foldSearch(`${person.name} ${person.headline ?? ""} ${person.story ?? ""} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`);
     if (matchesQuery(hay, q)) {
       hits.push({
         kind: "person",
@@ -213,7 +220,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
     }
   }
   for (const place of dataset.places) {
-    const hay = `${place.name} ${place.region} ${place.country} ${place.description}`.toLowerCase();
+    const hay = foldSearch(`${place.name} ${place.region} ${place.country} ${place.description}`);
     if (matchesQuery(hay, q)) {
       hits.push({
         kind: "place",
@@ -224,7 +231,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
     }
   }
   for (const artifact of dataset.artifacts) {
-    const hay = `${artifact.title} ${artifact.summary ?? ""} ${artifact.originalText ?? ""} ${artifact.location ?? ""}`.toLowerCase();
+    const hay = foldSearch(`${artifact.title} ${artifact.summary ?? ""} ${artifact.originalText ?? ""} ${artifact.location ?? ""}`);
     if (matchesQuery(hay, q)) {
       hits.push({
         kind: "artifact",
@@ -235,7 +242,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
     }
   }
   for (const entry of dataset.timeline) {
-    const hay = `${entry.title} ${entry.narrative} ${entry.summary} ${entry.dateDisplay}`.toLowerCase();
+    const hay = foldSearch(`${entry.title} ${entry.narrative} ${entry.summary} ${entry.dateDisplay}`);
     if (matchesQuery(hay, q)) {
       hits.push({
         kind: "timeline",
@@ -246,7 +253,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
     }
   }
   const rank = (hit: SearchHit) => {
-    const title = hit.title.toLowerCase();
+    const title = foldSearch(hit.title);
     if (title === q) return 0;
     if (title.startsWith(q)) return 1;
     if (title.includes(q)) return 2;

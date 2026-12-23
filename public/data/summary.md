@@ -12,7 +12,7 @@ Luke Anthony Allwein was born on March 28, 1998, in Hershey, Pennsylvania. He is
 
 One surprise runs through this history. The Allwein name comes to Luke from both sides. His father's family is Allwein, and his mother's grandmother, Marjorie, was born an Allwein. Both lines lead back to the same man, Philip Allwein (1781–1855), a grandson of the immigrant Hans Jacob Allwein.
 
-This chronicle is written so that a reader can sit with the people, not only with their dates. The documents are here too — passenger lists, a 1804 deed, death-index pages — because a warm story still has to be an honest one.
+This chronicle is written so that a reader can sit with the people, not only with their dates. The documents are here too — passenger lists, a 1804 deed, death-index pages, and the 1850 census page for Philip Allwein — because a warm story still has to be an honest one.
 
 ---
 
@@ -60,7 +60,7 @@ C. Cyril's parents were **William John Arnold** (October 16, 1863 – November 2
 
 John R. Allwein's parents were John and Marie. His sister Louise (Luanne) Shaak's 2018 obituary names them more fully as "the late John P. and Marie C. (Snyder) Allwein."[^4] Find a Grave shows Marie Cecelia Snyder Allwein (November 7, 1917 – April 21, 1988), born in Lebanon, married in 1936 to **John Day Allwein** (July 1, 1908 – March 11, 1969).[^5][^6] Both are buried in Section 2a of Holy Cross Cemetery, Lebanon.
 
-John Day was born in **Toronto, Jefferson County, Ohio**, not in Pennsylvania.[^6] The family was already in Ohio by 1904, when his sister Alberta was born there.[^7] Louise's obituary says "John P.," while the gravestone memorial says "John Day." A different John P. Allwein (1910–1977) married a Katherine Conlin, so he is not this man. Luke and his family have confirmed that John Day Allwein and Marie Cecelia Snyder are his paternal great-grandparents. That family confirmation is why both links are marked verified.
+John Day was born in **Toronto, Jefferson County, Ohio**, on July 1, 1908, not in Pennsylvania.[^6] His parents, John William Allwein and Dora Ethel Day, were then in the first of two Ohio chapters. Alberta E. had been born in Toronto on August 22, 1904,[^7] and Pauline M. about 1907. The 1910 census finds the household temporarily back in Lebanon Ward 7, with all three children recorded as born in Ohio.[^73] Louise's obituary says "John P.," while the gravestone memorial says "John Day." A different John P. Allwein (1910–1977) married a Katherine Conlin, so he is not this man. Luke and his family have confirmed that John Day Allwein and Marie Cecelia Snyder are his paternal great-grandparents. That family confirmation is why both links are marked verified.
 
 ### The Snyder and Seyfert Household
 
@@ -70,7 +70,13 @@ Anna's parents were Ambrose Vincent Seyfert (1858–1927) and Isabella A. Arnold
 
 ### From John William back to William and Polly
 
-John Day's parents were John William Allwein (March 12, 1874 – May 27, 1940) and Ethel (Dora Ethel) Day (1876–1920).[^6][^11] The death index records John William's death in Lebanon on May 27, 1940, certificate #50627.[^60] *[See artifact: PA Death Certificate Index, 1940: John William Allwein.]* John William's parents were Henry Marion Allwein (1836–1894) and Annie McGinley (1837–1890).[^11] FamilySearch says Henry Marion was born on September 25, 1836, in North Lebanon Township, the son of **William Allwein and Mary A. Mars**.[^12]
+John Day's parents were John William Allwein (March 12, 1874 – May 27, 1940) and Dora Ethel Day.[^6][^11] Dora was born on **August 31, 1876**, in **Richhill Township, Greene County, Pennsylvania**, far southwestern Pennsylvania, about forty miles across the Ohio River from Toronto. That geography explains the couple's Ohio connection.[^74] She lived in Richhill Township in the 1880 and 1900 censuses.[^75][^76] Her parents were **William Albert Day** (1851–1913) and **Mary L. Durbin** (1856–1914), who married on June 3, 1874, in Jacksonville, Pennsylvania, and lived in Richhill Township.[^77][^78]
+
+The 1900 census finds John William still **single at age 26** in Lebanon, living with his sisters Mary G., Frances C., Margaret L., Martha R., and brother Lewis A.[^79] He married Dora between 1900 and 1904. From 1904 to 1908 they lived in Toronto, Jefferson County, Ohio. The 1910 census finds them temporarily in Lebanon Ward 7: household 121, John W. 36, Ethel 33, Alberta 5 born Ohio, Pauline 3 born Ohio, John D. 1 born Ohio.[^73] The census image is at https://www.familysearch.org/ark:/61903/3:1:33S7-9RJB-NJM. Between 1914 and 1920 they moved back to **Knox Township, Jefferson County, Ohio**, near Toronto. The 1920 census finds them there with Ohio-born daughters Dorothy M. (about 1914) and Ethel F. (about October 1915). Infant Josephine Margaret was born and died in Ohio in 1917.[^80][^81]
+
+Dora died about 1922. John William then returned to Lebanon for good and married **Agnes C. Reilly / Fitzgibbon** on **November 27, 1923**.[^82] He lived in Lebanon through the 1930 and 1940 censuses.[^83][^84] The death index records his death in Lebanon on May 27, 1940, certificate #50627.[^60] *[See artifact: PA Death Certificate Index, 1940: John William Allwein.]* A World War I draft card for John William Allwein is indexed at FamilySearch.[^85]
+
+John William's parents were Henry Marion Allwein (1836–1894) and Annie McGinley (1837–1890).[^11] FamilySearch says Henry Marion was born on September 25, 1836, in North Lebanon Township, the son of **William Allwein and Mary A. Mars**.[^12]
 
 William was born on June 30, 1813, in Lebanon, and married Mary "Polly" Mars about 1835.[^13] The 1904 *Biographical Annals of Lebanon County* describe him as a plasterer and farmer, a Catholic and a Democrat, who died in 1888.[^61] Polly died on March 5, 1901, at her home near Mt. Zion. Her death notice calls her "wife of the late William Allwein" and a member of St. Mary's Church.[^14] *[See artifact: Lebanon Daily News death notice for Mrs. Mary Allwein, 1901.]*
 
@@ -98,23 +104,27 @@ Grace Odelia Bright was born in Myerstown on March 25, 1896, "to the late Morris
 
 Francis Aloysius "Frank" Allwein (May 6, 1867 – January 2, 1953) was the son of Henry A. "Harry" Allwein and Catherine A. "Kate" Lenich.[^21] The death index records his death in Lebanon on January 2, 1953, certificate #5145.[^62] His wife, Amanda Elizabeth Beamesderfer (April 23, 1873 – November 11, 1940), was the daughter of Adam Beamesderfer and Elizabeth Mishler.[^22] The death index records Amanda's death in Lebanon on November 11, 1940, certificate #102765.[^63] Find a Grave lists fourteen children of Francis and Amanda, among them Clement.[^22] *[See artifacts: PA Death Certificate Index, 1953: Francis Aloysius Allwein, and PA Death Certificate Index, 1940: Amanda Elizabeth Allwein.]*
 
-Henry A. Allwein was born on August 9, 1837, in Bethel Township, the son of **Philip Allwein** and Philip's second wife, **Elizabeth (Eck) Arentz**.[^23][^24] He married Catherine Lenich on November 20, 1860.[^24]
+Henry A. Allwein was born on August 9, 1837, in Bethel Township, the son of **Philip Allwein** and Philip's second wife, **Elizabeth (Eck) Arentz**.[^23][^24] The 1850 census lists him as Henry, age 12, in school, in Philip's Bethel Township household.[^99] He married Catherine Lenich on November 20, 1860.[^24]
 
 ---
 
 ## Chapter Five: From Croatia-Slavonia and Hungary to Pennsylvania
 
-The Falk surname reaches Luke through his mother, Stephanie. Her great-grandparents were **John (János) Falk** and **Anna Bachstadter**. They married in Lebanon on June 18, 1917.[^35] Nothing in the research record gives John's birthplace or dates. Henry's 1982 obituary says only that John was already dead. The surname Falk, like Bachstädter, Bauer, and Hanich, belongs to the Danube Swabian — ethnic German — and Austro-Hungarian naming world of Veszprém County and of the German and Croatian settlements of Slavonia. That historical setting is context for the names. It is not, by itself, proof of John's own birthplace.
+The Falk surname reaches Luke through his mother, Stephanie. Her great-grandparents were **John (János) Falk** and **Anna Bachstadter**. János was born in **Csikóstőttős, Baranya, Hungary**, a Danube Swabian German-Catholic village in southern Hungary. FamilySearch gives **September 15, 1891**; his World War I draft card and the VA Master Index give **September 15, 1892**.[^86][^87][^88] He was the son of **Henrik (Henry) Falk** (1862–1939) and **Anna Maria Czarth** (1867–Deceased), who married on **February 10, 1885**, in Csikóstőttős. Their children included Henrik (1885–1885), Henrik (1887–deceased), János, Katalin "Katherine" (1894–deceased, later Weiss), Anna Maria (1897–1943), Margit (1903–1955), and Caroline (later Bedes).[^89][^90]
 
-Anna's road is longer, and it can now be followed as a family journey. She was born on August 23, 1899, in **Đulovac**, in the Bjelovar-Bilogora country of Croatia. At the time this was part of Croatia-Slavonia within the Kingdom of Hungary.[^35] Her parents were **Joseph Bachstädter** and **Terezija Hanich**, who married in Đulovac on February 17, 1896.[^36] Joseph was born on July 14, 1872, in **Nagyesztergár, Veszprém County, Hungary**. FamilySearch names his parents as Joannes Bachstädter and Maria Bauer; that link is still probable, because the Nagyesztergár baptism register was not read in this pass.[^36] *[See artifacts: Map of Veszprém County, 1914, and Ethnographic map of Croatia-Slavonia, 1910.]*
+János immigrated to the United States in **1903**, around age 11 or 12. On **June 18, 1917**, he married 17-year-old **Anna Bahsteter (Bachstadter)** in Lebanon. The marriage record names his parents as "Henry Falk and Anna Zarht."[^91] The 1920 census, indexed as **"John Filk"** in Lebanon Ward 9, lists him as age 27, immigrated 1903, with wife Anna and son John age 1.[^92] He and Anna had two sons: **John Joseph Falk Jr.** (1918–1997) and **Henry Frank Falk** (1921–1982).[^93][^17]
 
-Anna did not come to Pennsylvania alone, and she did not come by chance. FamilySearch indexes a **1912 arrival at Ellis Island, New York**, for Anna, then twelve or thirteen, traveling **with her parents Joseph and Terezija and with her siblings**.[^71] That year is **indexed on FamilySearch** (person pages `GMPC-MNY`, `GMB8-FR8`, and `G9FX-5B6`). The original ship-manifest image has not yet been pulled and remains a Wave 2 target. Until that image is in the archive, the 1912 Ellis Island year should be read as a FamilySearch index finding, not as a transcribed manifest.
+After 1921 János and Anna divorced. Anna remarried **Jacob John Fischer** (1901–1969) on **August 21, 1928**, in Lebanon; they had three more children, including Joseph Fisher.[^94] János is a confirmed World War I veteran on the VA Master Index. By the 1940 census he lived divorced at the **National Home for Disabled Soldiers** in **Milwaukee, Wisconsin**, and was recorded as born in Hungary.[^95] He died in Milwaukee on **August 13, 1948**. The obituary names his mother Anna, sisters Katherine Weiss and Caroline Bedes, and sons John Jr. and Henry.[^96] He is buried at **Arlington Park Cemetery, Greenfield, Wisconsin** (Find a Grave Memorial #143091058).[^97]
 
-The household then settled in Lebanon. Their youngest son, **Peter Joseph Bahsteter**, was born in **Lebanon on August 18, 1913**, which places the family in the city within a year of the indexed arrival.[^71] Joseph lived in Lebanon until his death on **February 26, 1940**, and was buried in Lebanon.[^36][^71]
+Anna's road is longer, and it can now be followed as a family journey. She was born on August 23, 1899, in **Đulovac**, in the Bjelovar-Bilogora country of Croatia. At the time this was part of Croatia-Slavonia within the Kingdom of Hungary.[^35] Her parents were **Joseph Bachstädter** and **Terezija Hanich**, who married in Đulovac on February 17, 1896.[^36] Seven children of that household were born in Đulovac between 1896 and 1906. Joseph was born on July 14, 1872, in **Nagyesztergár, Veszprém County, Hungary**. FamilySearch names his parents as Joannes Bachstädter and Maria Bauer; that link is still probable, because the Nagyesztergár baptism register was not read in this pass.[^36] *[See artifacts: Map of Veszprém County, 1914, and Ethnographic map of Croatia-Slavonia, 1910.]*
+
+Anna arrived at **Ellis Island on November 24, 1912**, traveling with her parents Joseph and Terezija and with her siblings.[^71][^98] The original ship-manifest image has not yet been pulled. Until that image is in the archive, the Ellis Island date should be read as a FamilySearch finding, not as a transcribed manifest.
+
+The household then settled in Lebanon. Their youngest son, **Peter Joseph Bahsteter**, was born in **Lebanon on August 18, 1913**, which places the family in the city within a year of the arrival.[^71] Joseph lived in Lebanon until his death on **February 26, 1940**, and was buried in Lebanon.[^36][^71]
 
 The timing fits a larger movement. Between 1890 and 1914, iron and steel mills in central Pennsylvania — including Bethlehem Steel in Lebanon and the mills at Steelton — recruited heavily from Austria-Hungary and Slavonia. Those arrivals built tight-knit Catholic immigrant communities, among them **St. Gertrude's Parish** in Lebanon. Anna's own son Henry Frank Falk later spent his working life at Bethlehem Steel and belonged to St. Gertrude's.[^17] The girl who came through Ellis Island in 1912 grew up in the same mill-and-parish world that her son would later inhabit as a workman.
 
-Henry F. Falk's obituary called his mother "Anna Bahsteter Fisher" and named a brother, Joseph Fisher. That printed hint is now confirmed. The Pennsylvania Death Certificate Index for 1955 records **FISHER ANNA**, Jackson Township, March 10, 1955, certificate #24205.[^64] Anna died as **Anna Fisher** in Jackson Township, Lebanon County. *[See artifact: PA Death Certificate Index, 1955: Anna Fisher.]* Certificate #24205, when pulled, should name her parents and birthplace.
+Henry F. Falk's obituary called his mother "Anna Bahsteter Fisher" and named a brother, Joseph Fisher. The Pennsylvania Death Certificate Index for 1955 records **FISHER ANNA**, Jackson Township, March 10, 1955, certificate #24205.[^64] Anna died as **Anna Fisher** in Jackson Township, Lebanon County. *[See artifact: PA Death Certificate Index, 1955: Anna Fisher.]* Certificate #24205, when pulled, should name her parents and birthplace.
 
 ---
 
@@ -132,14 +142,16 @@ The surname is spelled Feyerer on Find a Grave and in the marriage index, and Fr
 
 ## Chapter Seven: Philip Allwein's 15 Children and the Half-Fifth-Cousin Crossover
 
-Philip Allwein was born on January 30, 1781, in Berks County, and died on December 18, 1855, in Bethel, Lebanon County.[^15][^27] The 1904 *Biographical Annals of Lebanon County*, page 480, call him an early Lebanon County farmer and blacksmith and say he had 15 children, among them William and Henry.[^61] *[See artifact: Biographical Annals of Lebanon County, 1904, p. 480.]*
+Philip Allwein was born on January 30, 1781, in Berks County, and died on December 18, 1855, in Bethel, Lebanon County.[^15][^27] He learned blacksmithing from **John Arentz**, of the family circle of his second wife Elizabeth. The 1904 *Biographical Annals of Lebanon County*, page 480, call him an early Lebanon County farmer and blacksmith and say he had 15 children, among them William and Henry.[^61] *[See artifact: Biographical Annals of Lebanon County, 1904, p. 480.]*
+
+The 1850 US Federal Census, enumerated on October 16, 1850, by Phillip Stine, finds Philip in Bethel Township as **"Philip Alwine,"** age 69, a **Farmer** with **$3,006 in real estate**.[^99] That was the highest real-estate value of all seven households on page 207B, about 1.6 times the next farmer, Joseph Light at $1,911. On adjacent pages 207A and 208A, larger landowners and millers sat higher (Michael Rohr $6,570, miller Samuel Stoever $6,557, Josiah Light $3,546, Abraham Light $3,400), so Philip stood as a solid upper-tier yeoman landowner. The household, all born in Pennsylvania, was Elizabeth 46, Edward 22, Mary Ann 18 in school, Elijah 16 in school, Henry 12 in school — Harry, Jake Falk's direct ancestor — twins Adam and Catharine, both 9 and in school, and Isabella 3, fathered when Philip was about 66. *[See artifact: 1850 US Federal Census, Bethel Township, p. 207B: Philip Alwine.]*
 
 He married twice:
 
 - **Barbara Frantz** (married March 25, 1804). Their son **William** (born 1813) began the line that runs down through Henry Marion, John William, John Day, and John R. to Anthony and Luke.
 - **Elizabeth (Eck) Arentz** (married 1827). Their son **Henry A.** (born 1837) began the line that runs down through Francis, Clement, and Marjorie to Jake Falk, Stephanie, and Luke.
 
-William and Henry A. were half-brothers. So on both sides, Luke descends from Philip, and through him from Philip's parents, **Conrad Allwein and Catharine (Weibel) Allwein**.[^15] In the language of cousinship, Luke's father and mother meet in Philip as descendants of half-siblings — a half-fifth-cousin crossover hidden inside one surname.
+William and Henry A. were half-brothers. So on both sides, Luke descends from Philip, and through him from Philip's parents, **Conrad Allwein and Catharine (Weibel) Allwein**.[^15] Chub Allwein and Jake Falk are **half 4th cousins**: both stand five generations down from Philip, one through Barbara Frantz and one through Elizabeth Arentz. Luke's father and mother meet in Philip as descendants of those half-siblings.
 
 ---
 
@@ -196,11 +208,13 @@ For these reasons the dataset does not include any European parents for Hans Jac
 
 ## Epilogue: Migration Arcs
 
-- **Allwein (both sides):** disputed European origin → Philadelphia (1741, *St. Andrew*) → Bern Township, Berks County → Hereford and the Goshenhoppen mission country → Lebanon Township (deed of 1804) → one branch in Toronto, Ohio, around 1904–1908 → Lebanon → Hershey (1998).
+- **Allwein (both sides):** disputed European origin → Philadelphia (1741, *St. Andrew*) → Bern Township, Berks County → Hereford and the Goshenhoppen mission country → Lebanon Township (deed of 1804) → Bethel Township (1850 census) → one branch in Toronto, Ohio (1904–1908), a brief return to Lebanon (1910), and a second Ohio chapter in Knox Township (1914–1920) → Lebanon → Hershey (1998).
+- **Day / Durbin (paternal):** Richhill Township, Greene County, Pennsylvania; Dora Ethel Day born there in 1876; married John William Allwein between 1900 and 1904.
 - **Arnold / Steckbeck / Kovach (paternal):** Lebanon County Arnolds and Steckbecks; Mary Kovach born in Pocahontas, West Virginia (1912); 72 years on a Weavertown Road farm; Mary (Arnold) married John Richard "Chub" Allwein.
 - **Snyder / Seyfert (paternal):** North and South Lebanon Township households; Marie Cecelia Snyder married John Day Allwein in 1936.
 - **Hartman / Feyerer / Onofrey (maternal):** Lebanon County; Guy A. Hartman and Helen (Onofrey); Mary Carolyn Hartman married Jake Falk.
-- **Falk / Bachstädter:** Nagyesztergár, Veszprém County, Hungary (1872) → Đulovac, Croatia-Slavonia (1896–1899) → Ellis Island, New York (1912, indexed on FamilySearch pending the manifest image) → Lebanon (Peter Joseph Bahsteter born 1913; Anna married János Falk in 1917; Joseph died 1940) → Anna died as Anna Fisher in Jackson Township (1955) → Myerstown and Lebanon.
+- **Falk / Czarth:** Csikóstőttős, Baranya, Hungary (Henrik Falk and Anna Maria Czarth married 1885; János born 1891/1892) → United States (1903) → Lebanon (married Anna Bachstadter 1917) → after divorce, Milwaukee soldiers' home (1940) → died Milwaukee 1948, buried Greenfield, Wisconsin.
+- **Bachstädter / Hanich:** Nagyesztergár, Veszprém County, Hungary (1872) → Đulovac, Croatia-Slavonia (1896–1899) → Ellis Island, New York (Anna arrived November 24, 1912) → Lebanon (Peter Joseph Bahsteter born 1913; Anna married János Falk in 1917; remarried Jacob John Fischer in 1928; Joseph died 1940) → Anna died as Anna Fisher in Jackson Township (1955) → Myerstown and Lebanon.
 
 ---
 
@@ -272,5 +286,32 @@ For these reasons the dataset does not include any European parents for Hans Jac
 [^68]: Dauphin County Recorder of Deeds, Deed Book 1O, pp. 325–329, June 8, 1804.
 [^69]: Ralph Beaver Strassburger and William John Hinke, *Pennsylvania German Pioneers* (1934), Vol. 1, List 85 A, pp. 303–305, https://archive.org/details/pennsylvaniagerm42stra
 [^70]: SAR Patriot Research System #P-327174, Hans Jacob Allwein, https://sarpatriots.sar.org/patriot/display/327174
-[^71]: FamilySearch person pages GMPC-MNY (Anna Bachstadter), GMB8-FR8 (Joseph Bachstädter), and G9FX-5B6. The 1912 Ellis Island arrival is indexed on FamilySearch pending the original ship-manifest image. FamilySearch also records Peter Joseph Bahsteter's birth in Lebanon on August 18, 1913, and Joseph Bachstädter's death in Lebanon on February 26, 1940.
+[^71]: FamilySearch person pages GMPC-MNY (Anna Bachstadter), GMB8-FR8 (Joseph Bachstädter), and G9FX-5B6. FamilySearch also records Peter Joseph Bahsteter's birth in Lebanon on August 18, 1913, and Joseph Bachstädter's death in Lebanon on February 26, 1940.
 [^72]: *Biographical Annals of Lebanon County, Pennsylvania* (J.H. Beers & Co., 1904), William J. Arnold, pp. 718–719; Lorenzo H. Arnold, p. 719; Moses Arnold, pp. 764–765, https://archive.org/details/biographicalanna00jhbe
+[^73]: 1910 US Census, Lebanon Ward 7, Pennsylvania, FamilySearch ark:/61903/1:1:MG42-LW9; image ark:/61903/3:1:33S7-9RJB-NJM, https://www.familysearch.org/ark:/61903/3:1:33S7-9RJB-NJM
+[^74]: FamilySearch, Dora Ethel Day (KZXN-TPV), born August 31, 1876, Richhill Township, Greene County, Pennsylvania, https://www.familysearch.org/tree/person/details/KZXN-TPV
+[^75]: 1880 US Census, Richhill Township, Greene County, Pennsylvania, FamilySearch ark:/61903/1:1:MWFF-52R
+[^76]: 1900 US Census, Richhill Township, Greene County, Pennsylvania, FamilySearch ark:/61903/1:1:M3SY-DH4
+[^77]: FamilySearch, William Albert Day (K8KV-HW3), https://www.familysearch.org/tree/person/details/K8KV-HW3
+[^78]: FamilySearch, Mary L. Durbin (KHLR-LG9), https://www.familysearch.org/tree/person/details/KHLR-LG9
+[^79]: 1900 US Census, Lebanon, Pennsylvania, FamilySearch ark:/61903/1:1:M33G-1H5, https://www.familysearch.org/ark:/61903/1:1:M33G-1H5
+[^80]: 1920 US Census, Knox Township, Jefferson County, Ohio, FamilySearch ark:/61903/1:1:MDTJ-NS2, https://www.familysearch.org/ark:/61903/1:1:MDTJ-NS2
+[^81]: FamilySearch, Josephine Margaret Allwein (XZKN-JB9), born and died in Ohio in 1917
+[^82]: Pennsylvania marriage record, November 27, 1923, John William Allwein and Agnes C. Reilly / Fitzgibbon, FamilySearch ark:/61903/1:1:VFSH-LQX; Agnes LR6Q-JSJ
+[^83]: 1930 US Census, Lebanon, Pennsylvania, FamilySearch ark:/61903/1:1:XHQF-6FG
+[^84]: 1940 US Census, Lebanon, Pennsylvania, FamilySearch ark:/61903/1:1:KQDX-JFR
+[^85]: World War I draft registration card, John William Allwein, FamilySearch ark:/61903/1:1:7TPF-TV6Z, https://www.familysearch.org/ark:/61903/1:1:7TPF-TV6Z
+[^86]: FamilySearch, John (János) Falk (96JS-2F3), https://www.familysearch.org/tree/person/details/96JS-2F3
+[^87]: World War I draft registration card, John Falk, FamilySearch ark:/61903/1:1:4QW6-LK3Z, https://www.familysearch.org/ark:/61903/1:1:4QW6-LK3Z
+[^88]: Veterans Administration Master Index, John Falk, FamilySearch ark:/61903/1:1:QPHG-R6GS, https://www.familysearch.org/ark:/61903/1:1:QPHG-R6GS
+[^89]: FamilySearch, Henrik (Henry) Falk (GMB6-FYW), https://www.familysearch.org/tree/person/details/GMB6-FYW
+[^90]: FamilySearch, Anna Maria Czarth (LHZL-R21), https://www.familysearch.org/tree/person/details/LHZL-R21
+[^91]: Pennsylvania marriage record, June 18, 1917, Lebanon, János Falk and Anna Bahsteter, FamilySearch ark:/61903/1:1:VFMS-WNK, https://www.familysearch.org/ark:/61903/1:1:VFMS-WNK
+[^92]: 1920 US Census, Lebanon Ward 9, indexed as John Filk, FamilySearch ark:/61903/1:1:MFYZ-7DD, https://www.familysearch.org/ark:/61903/1:1:MFYZ-7DD
+[^93]: FamilySearch, John Joseph Falk Jr. (G7T7-6XZ), https://www.familysearch.org/tree/person/details/G7T7-6XZ
+[^94]: FamilySearch, Jacob John Fischer (GMB8-F1F); Anna remarried August 21, 1928, in Lebanon
+[^95]: 1940 US Census, National Home for Disabled Soldiers, Milwaukee, Wisconsin, FamilySearch ark:/61903/1:1:K72W-C7L, https://www.familysearch.org/ark:/61903/1:1:K72W-C7L
+[^96]: Obituary index, John Falk, Milwaukee, 1948, FamilySearch ark:/61903/1:1:Q5S8-FLZJ, https://www.familysearch.org/ark:/61903/1:1:Q5S8-FLZJ
+[^97]: Find a Grave memorial 143091058; FamilySearch ark:/61903/1:1:QK1R-443F, Arlington Park Cemetery, Greenfield, Wisconsin
+[^98]: FamilySearch person GMPC-MNY records Anna Bachstadter's Ellis Island arrival on November 24, 1912
+[^99]: 1850 US Federal Census, Schedule I, Bethel Township, Lebanon County, Pennsylvania, p. 207B, enumerated October 16, 1850 by Phillip Stine, NARA Roll M432_791, Internet Archive leaf 417, dwelling 146, family 146

@@ -15,7 +15,7 @@ export function ArtifactsView({ dataset, onOpen }: ArtifactsViewProps) {
   const [zoom, setZoom] = useState(1);
   const artifacts = useMemo(() => {
     return dataset.artifacts.filter((artifact) => {
-      if (filter === "scans") return artifact.imageKind === "archival-scan" || artifact.type === "death-index" || artifact.type === "land-deed" || artifact.type === "ship-list" || artifact.type === "land-index";
+      if (filter === "scans") return artifact.imageKind === "archival-scan" || artifact.type === "death-index" || artifact.type === "land-deed" || artifact.type === "ship-list" || artifact.type === "land-index" || artifact.type === "census";
       if (filter === "reconstruction") return isArtisticReconstruction(artifact);
       if (filter === "other") return !artifact.localImagePath || (artifact.imageKind !== "archival-scan" && !isArtisticReconstruction(artifact));
       return true;
