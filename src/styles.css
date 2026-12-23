@@ -87,16 +87,86 @@ a { color: #3d4c5c; }
 .fan-baseline { fill: none; stroke: rgba(31, 30, 28, 0.08); }
 .fan-wedge { cursor: default; }
 .fan-wedge.is-filled { cursor: pointer; }
+.fan-shared-pulse { pointer-events: none; }
+.fan-shared-pulse-dark { fill: #141210; }
+.fan-shared-pulse-bright { fill: #ffffff; }
+.fan-shared-pulse-ring {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2.6;
+  stroke-linejoin: round;
+}
+.fan-shared-pulse,
+.fan-shared-pulse-dark,
+.fan-shared-pulse-bright,
+.fan-shared-pulse-ring {
+  animation-duration: 2s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.fan-shared-pulse { animation-name: fan-shared-glow; }
+.fan-shared-pulse-dark { animation-name: fan-shared-darken; }
+.fan-shared-pulse-bright { animation-name: fan-shared-brighten; }
+.fan-shared-pulse-ring { animation-name: fan-shared-ring; }
+@keyframes fan-shared-brighten {
+  0%, 100% { opacity: 0.04; }
+  50% { opacity: 0.82; }
+}
+@keyframes fan-shared-darken {
+  0%, 100% { opacity: 0.52; }
+  50% { opacity: 0; }
+}
+@keyframes fan-shared-ring {
+  0%, 100% { opacity: 0.7; stroke-width: 2.2; }
+  50% { opacity: 1; stroke-width: 3.4; }
+}
+@keyframes fan-shared-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 1px rgba(20, 18, 16, 0.35));
+  }
+  50% {
+    filter:
+      drop-shadow(0 0 3px #fff)
+      drop-shadow(0 0 10px rgba(255, 255, 255, 0.98))
+      drop-shadow(0 0 20px rgba(255, 255, 255, 0.82));
+  }
+}
 .fan-label, .fan-years, .fan-shared { pointer-events: none; font-family: var(--sans); fill: #2c2a27; }
 .fan-label { font-weight: 500; }
 .fan-years, .fan-shared { font-size: 8px; fill: #6f6a62; }
 .fan-label.is-must-read { fill: #f6f0e4; font-weight: 600; }
 .fan-years.is-must-read, .fan-shared.is-must-read { fill: #e4d9c8; }
 .fan-label.is-must-read, .fan-years.is-must-read, .fan-shared.is-must-read,
-.fan-label.is-hot, .fan-years.is-hot, .fan-shared.is-hot {
+.fan-label.is-hot, .fan-years.is-hot, .fan-shared.is-hot,
+.fan-label.is-shared-pulse, .fan-years.is-shared-pulse, .fan-shared.is-shared-pulse {
   paint-order: stroke fill;
 }
 .fan-label.is-hot, .fan-years.is-hot, .fan-shared.is-hot { fill: #fff; }
+.fan-label.is-shared-pulse, .fan-years.is-shared-pulse, .fan-shared.is-shared-pulse {
+  fill: #1f1e1c;
+  stroke: rgba(255, 255, 255, 0.94);
+  stroke-width: 2.6px;
+  stroke-linejoin: round;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fan-shared-pulse,
+  .fan-shared-pulse-dark,
+  .fan-shared-pulse-bright,
+  .fan-shared-pulse-ring {
+    animation: none;
+  }
+  .fan-shared-pulse-dark { opacity: 0; }
+  .fan-shared-pulse-bright { opacity: 0.64; }
+  .fan-shared-pulse-ring { opacity: 1; stroke-width: 3.2; }
+  .fan-shared-pulse {
+    filter:
+      drop-shadow(0 0 3px #fff)
+      drop-shadow(0 0 12px rgba(255, 255, 255, 0.95))
+      drop-shadow(0 0 20px rgba(255, 255, 255, 0.75));
+  }
+}
 .fan-tooltip {
   position: fixed; z-index: 30; pointer-events: none;
   background: #1f1e1c; color: white; border-radius: 12px;
