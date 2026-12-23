@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { ConfidenceBadge } from "../components/ConfidenceBadge";
 import type { Artifact, Dataset, Person, ResearchGap } from "../types";
-import { artifactImageSrc, lifespan, relationshipsFor, safeHttpUrl } from "../lib/family";
+import { artifactImageSrc, bioParagraphs, isArtisticReconstruction, lifespan, relationshipsFor, safeHttpUrl } from "../lib/family";
 import { artifactIdsForLabel, parseSummary, type Footnote } from "../lib/summary";
 
 interface SummaryViewProps {
@@ -83,6 +83,9 @@ export function SummaryView({ dataset, markdown, onOpenArtifact, onSelectPerson 
                   return (
                     <button key={artifact.id} type="button" onClick={() => onOpenArtifact(artifact.id)}>
                       {src ? <img src={src} alt={artifact.title} /> : <span className="paper-preview compact">{artifact.originalText || artifact.summary}</span>}
+                      {isArtisticReconstruction(artifact) ? (
+                        <span className="recon-chip on-card">Artistic reconstruction — not an archival scan or photograph</span>
+                      ) : null}
                       <figcaption>
                         {artifact.title}
                         {artifact.archiveCitation ? ` — ${artifact.archiveCitation}` : ""}
@@ -107,9 +110,50 @@ export function SummaryView({ dataset, markdown, onOpenArtifact, onSelectPerson 
             </section>
           );
         })}
+        <section className="ancestor-stories">
+          <h2>Ancestor Stories</h2>
+          <p>Every non-living ancestor has a headline, a narrative story, sourced facts, and an honest note of what is still unknown. Open a name to read the same story in the profile.</p>
+          {[...dataset.people]
+            .filter((person) => person.story || person.headline)
+            .sort((a, b) => (a.ahnenNumber ?? 9999) - (b.ahnenNumber ?? 9999) || a.name.localeCompare(b.name))
+            .map((person) => (
+              <article key={person.id} className="ancestor-story" id={`story-${person.id}`}>
+                <div className="ancestor-heading">
+                  <button type="button" onClick={() => onSelectPerson(person)}>
+                    {person.name}
+                  </button>
+                  <ConfidenceBadge person={person} />
+                </div>
+                <span className="ancestor-meta">
+                  {relationshipsFor(person).join(" · ")} · {lifespan(person)}
+                </span>
+                {person.headline ? <h3>{person.headline}</h3> : null}
+                {bioParagraphs(person.story || person.bio).map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+                {person.newFacts && person.newFacts.length > 0 ? (
+                  <ul className="fact-list chronicle-facts">
+                    {person.newFacts.map((item) => (
+                      <li key={item.fact}>
+                        <span className={`certainty-chip certainty-${item.certainty}`}>{item.certainty}</span>
+                        <p>{item.fact}</p>
+                        <em>{item.source}</em>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+                {person.remainingMystery && !/^none\b/i.test(person.remainingMystery.trim()) ? (
+                  <p className="mystery-line">
+                    <strong>Still open. </strong>
+                    {person.remainingMystery}
+                  </p>
+                ) : null}
+              </article>
+            ))}
+        </section>
         <section className="ancestors-list">
           <h2>Ancestors</h2>
-          <p>Each ancestor is listed with the confidence of the saved link. An amber mark means the link is not fully verified.</p>
+          <p>Each ancestor is listed with the confidence of the saved link. An amber mark means the link is not fully verified. Open a name to read that person's story.</p>
           <ol>
             {[...dataset.people]
               .sort((a, b) => (a.ahnenNumber ?? 9999) - (b.ahnenNumber ?? 9999) || a.name.localeCompare(b.name))
@@ -124,6 +168,7 @@ export function SummaryView({ dataset, markdown, onOpenArtifact, onSelectPerson 
                   <span className="ancestor-meta">
                     {relationshipsFor(person).join(" · ")} · {lifespan(person)}
                   </span>
+                  {person.headline ? <em className="ancestor-headline">{person.headline}</em> : null}
                 </li>
               ))}
           </ol>

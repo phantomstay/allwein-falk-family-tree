@@ -1,16 +1,18 @@
 # The Allwein and Falk Families
 
-## Ancestors of Luke Anthony Allwein
+## A Chronicle of the Ancestors of Luke Anthony Allwein
 
-*A family history drawn from public obituaries, cemetery memorials, church registers, ship lists and published genealogies. Every person, date and link below appears in the saved research record. Where the records disagree or stop, the text says so.*
+*A family history drawn from public obituaries, cemetery memorials, church registers, ship lists, land deeds, death indexes, and published genealogies. Every person, date, and link below appears in the saved research record. Where the records disagree or stop, the text says so. An artistic reconstruction is labeled as a painting, never as a photograph.*
 
 ---
 
 ### Prologue: Hershey, 1998
 
-Luke Anthony Allwein was born on March 28, 1998, in Hershey, Pennsylvania. He is the son of Anthony Cyril Allwein, born August 6, 1965, in Pennsylvania, and Stephanie Ann Falk, born May 20, 1965, in Pennsylvania.[^1] His story begins in the rolling farmland of central Pennsylvania, but the lines that meet in him reach back much further. They run through the Catholic families of Lebanon County, through Berks County in colonial times, and across the Atlantic to the German lands of the 18th century and to Hungary and Croatia at the end of the 19th.
+Luke Anthony Allwein was born on March 28, 1998, in Hershey, Pennsylvania. He is the son of Anthony Cyril Allwein, born August 6, 1965, in Pennsylvania, and Stephanie Ann Falk, born May 20, 1965, in Pennsylvania.[^1] His story begins in the rolling farmland of central Pennsylvania, but the lines that meet in him reach much further. They run through the Catholic families of Lebanon County, through Berks County in colonial times, and across the Atlantic to the German lands of the 18th century and to Hungary and Croatia at the end of the 19th.
 
 One surprise runs through this history. The Allwein name comes to Luke from both sides. His father's family is Allwein, and his mother's grandmother, Marjorie, was born an Allwein. Both lines lead back to the same man, Philip Allwein (1781–1855), a grandson of the immigrant Hans Jacob Allwein.
+
+This chronicle is written so that a reader can sit with the people, not only with their dates. The documents are here too — passenger lists, a 1804 deed, death-index pages — because a warm story still has to be an honest one.
 
 ---
 
@@ -24,51 +26,59 @@ His obituary names his children: Gregory, married to Shannon Ream; **Anthony, ma
 
 John was preceded in death by his parents, "John and Marie Allwein," and by his son Thomas and his sister Luanne Allwein Shaak. His sister Janice Allwein Raynes survived him.[^2] His funeral Mass was held at St. Cecilia's Church in Lebanon, and he was buried at Holy Cross Cemetery.[^2]
 
-Mary was born on August 17, 1939.[^1] She came from a large Catholic family in Lebanon County. Her brothers' obituaries name her among their surviving siblings: Cyril C. "Sonny" Arnold (1933–2020) lists "**Mary E. wife of John Allwein of Lebanon**,"[^46] and John "Jack" W. Arnold (1935–2024) lists "Sisters **Mary (John) Allwein**".[^47] Both name their parents as "the late C. Cyril and Mary (Kovach) Arnold." A tribute on John R. Allwein's 2025 memorial page was left by "Doug Arnold & family"; Doug is a son of Cyril.[^48]
-
-Her father, **Charles "C. Cyril" Arnold**, was born on February 26, 1912, in Lebanon County. He was a farmer on Lebanon RD 2 and a member of St. Gertrude's Catholic Church, the Knights of Columbus and the Prescott Fire Company. He was found dead on his farm on the morning of May 20, 1961, aged 49. His *Lebanon Daily News* obituary lists his widow, Mary Kovach Arnold, and their twelve children, among them the daughters "Mary E., Margaret A., Mildred M., Agnes D., & Cecelia A., all at home."[^45] He is buried in Holy Cross Cemetery, Lebanon.[^45] *[See artifact: Lebanon Daily News obituary of C. Cyril Arnold, May 22, 1961.]*
-
-Her mother, **Mary M. (Kovach) Arnold**, was born on December 1, 1912, and died on April 15, 2004, aged 91. She is buried beside her husband in Holy Cross Cemetery.[^49]
-
-C. Cyril's obituary names his parents as "the late William J. & Elizabeth Steckbeck Arnold".[^45] **William John Arnold** (October 16, 1863 – November 22, 1945) died in South Lebanon, and **Elizabeth M. "Lizzie" (Steckbeck) Arnold** (March 27, 1869 – November 7, 1947) died in Lebanon. Both are buried in Holy Cross Cemetery, Section 4.[^50][^51] WikiTree records their marriage on October 4, 1888, in Lebanon.[^52] Find a Grave lists William John's parents as **Moses Arnold** (March 25, 1827 – March 14, 1903), buried in Saint Mary's Cemetery, Lebanon, and **Sarah Ann Arnold** (1831–1898).[^50][^53] That link rests on cemetery memorial links alone, so it is marked probable. If it holds, the Arnold line reaches six generations back from Luke.
+Mary was born on August 17, 1939.[^1] She came from a large Catholic family in Lebanon County. Her brothers' obituaries name her among their surviving siblings: Cyril C. "Sonny" Arnold (1933–2020) lists "**Mary E. wife of John Allwein of Lebanon**,"[^46] and John "Jack" W. Arnold (1935–2024) lists "Sisters **Mary (John) Allwein**".[^47] Both name their parents as "the late C. Cyril and Mary (Kovach) Arnold."
 
 ### Jake Falk
 
 Luke's maternal grandfather, Jacob Karl "Jake" Falk, was born on March 8, 1942, to Marjorie Allwein Falk and Henry Falk. He died in his sleep on August 15, 2018, aged 76.[^3] He retired from the Bethlehem Steel Corporation in Lebanon. He also worked at A.S. Kettering in Palmyra, Kwik Quality Press in Lebanon, and Iron Valley Golf Course in Rexmont. He was "an avid golfer, hunter and outdoorsman."[^3]
 
-His obituary lists his five children, among them "**Stevie Falk, of Lebanon, wife of Tony Allwein**."[^3] This confirms that Stephanie "Stevie" Ann Falk was Jake's daughter. The obituary does not name the mother of his children. The family has since confirmed that Jake's wife, and Stephanie's mother, was **Mary Carolyn Hartman**.[^1] Her story is told in the next section. *[See artifact: Obituary of Jacob K. Falk (1942–2018).]*
+His obituary lists his five children, among them "**Stevie Falk, of Lebanon, wife of Tony Allwein**."[^3] The family has since confirmed that Jake's wife, and Stephanie's mother, was **Mary Carolyn Hartman**.[^1] *[See artifact: Obituary of Jacob K. Falk (1942–2018).]*
 
-### Mary Carolyn Hartman and the Hartman Family of Lebanon
+### Mary Carolyn Hartman
 
-Luke's maternal grandmother, Mary Carolyn Hartman, married Jacob Karl "Jake" Falk and is the mother of Stephanie Ann Falk.[^1] She was born into a large Catholic family in Lebanon. Her father, Guy A. Hartman, died in 1963. His obituary in the *Lebanon Daily News* lists his surviving children, among them "**Mary Caroline, wife of Jacob Fulk**, all of Lebanon".[^37] "Fulk" appears to be a newspaper misprint for Falk. Later obituaries of her brothers and sister name her "Mary Carolyn Hartman" among the surviving siblings.[^38][^39][^40][^41]
-
-Her father, **Guy Aloysius Hartman**, was born on September 3, 1895, in Lebanon. He was a World War I veteran, a former postal employee and a member of St. Mary's Catholic Church. He lived at 1314 Oak Street. He died on July 26, 1963, at the Veterans Administration Hospital, aged 67, and was buried in Holy Cross Cemetery.[^37] He married first Julia May Huber in 1922. She died in 1924, and their daughter Annabelle was born in 1923.[^37] In 1929 he married **Helen (Onofrey)**.[^37][^42] Helen C. (Onofrey) Hartman was born in 1899 and died in 1976. She is buried beside Guy in Holy Cross Cemetery, Section 2a.[^42][^43] Their children included Guy R. (1932–2020), John J. (1933–2026), Edward T. (1936–2022), Ethel (1938–2017) and Mary Carolyn.[^38][^39][^40][^41]
-
-Guy's 1963 obituary names his parents as "the late Samuel and Claire Freyerer Hartman".[^37] Find a Grave lists **Samuel A. Hartman** (June 28, 1851 – December 18, 1909), buried at Saint Mary's Cemetery, Lebanon, and **Clara Feyerer Hartman** (March 15, 1855 – November 29, 1929).[^37] A marriage index records "FEYERER, CLARA Married 1878 HARTMAN, SAMUEL".[^44] This takes the Hartman line back five generations from Luke. The parents of Helen (Onofrey) and of Samuel and Clara have not yet been found in public records. *[See artifact: Lebanon Daily News obituary of Guy A. Hartman, July 27, 1963.]*
+Luke's maternal grandmother, Mary Carolyn Hartman, married Jacob Karl "Jake" Falk and is the mother of Stephanie Ann Falk.[^1] Her father, Guy A. Hartman, died in 1963. His obituary lists "**Mary Caroline, wife of Jacob Fulk**, all of Lebanon".[^37] "Fulk" appears to be a newspaper misprint for Falk. Later obituaries of her brothers and sister name her "Mary Carolyn Hartman."[^38][^39][^40][^41]
 
 ---
 
-## Chapter Two: The Paternal Allwein Line, from Ohio to Lebanon
+## Chapter Two: From Pocahontas, West Virginia, to 72 Years on a Lebanon Dairy Farm
+
+Mary M. Kovach was born in **Pocahontas, West Virginia**, on December 1, 1912. For a long time that birthplace, and the names of her parents, sat in the research file as unconfirmed hints. Her 2004 obituary in *The Patriot-News* of Harrisburg settled both. She "was the daughter of the late Joseph and Mary Gomboz Kovach."[^54]
+
+Pocahontas in 1912 was a coal town on the Virginia–West Virginia line. The saved record does not say when Joseph and Mary Gomboz arrived there, or where in Europe they began. What it does say is that their daughter Mary was born there, and that she later made a Pennsylvania farm her life's work.
+
+She married Charles "C. Cyril" Arnold, a Lebanon County farmer born on February 26, 1912. He belonged to St. Gertrude's Catholic Church, the Knights of Columbus, and the Prescott Fire Company. He was found dead on his farm on the morning of May 20, 1961, aged 49. His *Lebanon Daily News* obituary lists his widow, Mary Kovach Arnold, and their twelve children, among them "Mary E."[^45] The Pennsylvania Death Certificate Index records the same death: Charles C. Arnold, age 49, North Lebanon Township, May 20, 1961, file #045700.[^55] *[See artifact: PA Death Certificate Index, 1961: Charles C. Arnold.]*
+
+Mary outlived him by forty-three years. *The Patriot-News* of April 16, 2004, says she lived at 2300 Weavertown Road, Lebanon, that she "lived on her farm for 72 years," and that eleven children survived her, among them "**Mary E., wife of John Allwein of Lebanon**."[^54] She died at her residence on April 15, 2004, aged 91, and is buried beside C. Cyril in Holy Cross Cemetery.[^49]
+
+C. Cyril's parents were **William John Arnold** (October 16, 1863 – November 22, 1945) and **Elizabeth M. "Lizzie" (Steckbeck) Arnold** (March 27, 1869 – November 7, 1947).[^45][^50][^51] William died in South Lebanon Township. The death index records certificate #95573.[^56] *[See artifact: PA Death Certificate Index, 1945: William John Arnold.]* The 1904 *Biographical Annals of Lebanon County* now confirm William as a son of **Moses Arnold** and **Sarah (Arnold) Arnold**.[^72] Moses's own biography in that volume calls him the oldest dairyman in the section, after thirty-five years of that calling, and records Sarah's death on September 13, 1898, aged 67.[^72] Both Moses and Sarah are marked verified. *[See artifact: Biographical Annals of Lebanon County, 1904: Moses, Sarah, and William J. Arnold.]*
+
+---
+
+## Chapter Three: The Paternal Allwein Line, from Ohio to Lebanon
 
 ### John Day Allwein and Marie Cecelia Snyder
 
 John R. Allwein's parents were John and Marie. His sister Louise (Luanne) Shaak's 2018 obituary names them more fully as "the late John P. and Marie C. (Snyder) Allwein."[^4] Find a Grave shows Marie Cecelia Snyder Allwein (November 7, 1917 – April 21, 1988), born in Lebanon, married in 1936 to **John Day Allwein** (July 1, 1908 – March 11, 1969).[^5][^6] Both are buried in Section 2a of Holy Cross Cemetery, Lebanon.
 
-John Day was born in **Toronto, Jefferson County, Ohio**, not in Pennsylvania.[^6] The family was already in Ohio by 1904, when his sister Alberta was born there.[^7] Louise's obituary says "John P.," while the gravestone memorial says "John Day." A different John P. Allwein (1910–1977) married a Katherine Conlin, so he is not this man. Luke and his family have confirmed that John Day Allwein and Marie Cecelia Snyder are his paternal great-grandparents, the parents of John Richard "Chub" Allwein.
+John Day was born in **Toronto, Jefferson County, Ohio**, not in Pennsylvania.[^6] The family was already in Ohio by 1904, when his sister Alberta was born there.[^7] Louise's obituary says "John P.," while the gravestone memorial says "John Day." A different John P. Allwein (1910–1977) married a Katherine Conlin, so he is not this man. Luke and his family have confirmed that John Day Allwein and Marie Cecelia Snyder are his paternal great-grandparents. That family confirmation is why both links are marked verified.
 
-Marie's parents were William John Snyder (June 2, 1880 – March 25, 1952), born in North Lebanon Township, and Anna Elizabeth Seyfert (November 11, 1881 – August 26, 1965), also born in North Lebanon Township. The couple married in 1900.[^5][^8][^9] William's funeral included a Requiem High Mass at St. Gertrude's Church.[^8] Anna's parents were Ambrose Vincent Seyfert (1858–1927) and Isabella A. Arnold (1857–1925).[^9][^10] WikiTree lists John Joseph Seyfert (1834–1916) among the grandparents of Anna's brother Charles, which suggests he was Ambrose's father. That link is inferred, not proven.[^10]
+### The Snyder and Seyfert Household
+
+Marie's parents were William John Snyder (June 2, 1880 – March 25, 1952), born in North Lebanon Township, and Anna Elizabeth Seyfert (November 11, 1881 – August 26, 1965), also born in North Lebanon Township. The couple married in 1900.[^5][^8][^9] William's funeral included a Requiem High Mass at St. Gertrude's Church.[^8] The death index records William's death in Lebanon on March 25, 1952, certificate #24597, and Anna's death in South Lebanon Township on August 26, 1965, file #079298, age 84.[^57][^58] *[See artifacts: PA Death Certificate Index, 1952: William John Snyder, and PA Death Certificate Index, 1965: Anna E. Snyder.]*
+
+Anna's parents were Ambrose Vincent Seyfert (1858–1927) and Isabella A. Arnold (1857–1925).[^9][^10] Ambrose died on Christmas Day, 1927. The death index records "Seyfert, Ambrose; 115983; Lebanon; Dec. 25."[^59] *[See artifact: PA Death Certificate Index, 1927: Ambrose Seyfert.]* WikiTree lists John Joseph Seyfert (1834–1916) among the grandparents of Anna's brother Charles, which suggests he was Ambrose's father. That link is inferred, not proven, and remains probable.[^10] The 1916 death index was checked under Seyfert and Seifert, and no John Joseph entry appeared. Certificate #115983 should name Ambrose's parents.
 
 ### From John William back to William and Polly
 
-John Day's parents were John William Allwein (March 12, 1874 – May 27, 1940) and Ethel (Dora Ethel) Day (1876–1920).[^6][^11] John William's parents were Henry Marion Allwein (1836–1894) and Annie McGinley (1837–1890).[^11] FamilySearch says Henry Marion was born on September 25, 1836, in North Lebanon Township, the son of **William Allwein and Mary A. Mars**.[^12]
+John Day's parents were John William Allwein (March 12, 1874 – May 27, 1940) and Ethel (Dora Ethel) Day (1876–1920).[^6][^11] The death index records John William's death in Lebanon on May 27, 1940, certificate #50627.[^60] *[See artifact: PA Death Certificate Index, 1940: John William Allwein.]* John William's parents were Henry Marion Allwein (1836–1894) and Annie McGinley (1837–1890).[^11] FamilySearch says Henry Marion was born on September 25, 1836, in North Lebanon Township, the son of **William Allwein and Mary A. Mars**.[^12]
 
-William was born on June 30, 1813, in Lebanon, and married Mary "Polly" Mars about 1835.[^13] Polly died on March 5, 1901, at her home near Mt. Zion. Her death notice calls her "wife of the late William Allwein" and a member of St. Mary's Church.[^14] *[See artifact: Lebanon Daily News death notice for Mrs. Mary Allwein, 1901.]*
+William was born on June 30, 1813, in Lebanon, and married Mary "Polly" Mars about 1835.[^13] The 1904 *Biographical Annals of Lebanon County* describe him as a plasterer and farmer, a Catholic and a Democrat, who died in 1888.[^61] Polly died on March 5, 1901, at her home near Mt. Zion. Her death notice calls her "wife of the late William Allwein" and a member of St. Mary's Church.[^14] *[See artifact: Lebanon Daily News death notice for Mrs. Mary Allwein, 1901.]*
 
 William was a son of **Philip Allwein** and Philip's first wife, **Barbara Frantz**, whom Philip married on March 25, 1804.[^13][^15]
 
 ---
 
-## Chapter Three: The Maternal Line, Falk and the Allweins of Marjorie
+## Chapter Four: The Maternal Line, Falk and the Allweins of Marjorie
 
 ### Henry and Marjorie Falk
 
@@ -80,44 +90,98 @@ Marjorie was born in Lebanon on September 22, 1920, "the daughter of the late Gr
 
 ### Clement and Grace
 
-Clement Henry "Clem" Allwein was born in Lebanon on March 15, 1895. He was "a son of the late Francis and Amanda Beamesderfer Allwein."[^19] He was a retired railway express clerk and a member of St. Gregory the Great Catholic Church, its Holy Name Society (of which he was a past president), the Knights of Columbus and the Railway Brotherhood. He died at the Alpine Nursing Home in Hershey on June 16, 1969.[^19] In November 1966 the Lebanon Daily News ran a 50th wedding anniversary article about Clem and Grace, with photos of the couple on their wedding day and in 1966.[^19]
+Clement Henry "Clem" Allwein was born in Lebanon on March 15, 1895. He was "a son of the late Francis and Amanda Beamesderfer Allwein."[^19] He was a retired railway express clerk and a member of St. Gregory the Great Catholic Church, its Holy Name Society, the Knights of Columbus, and the Railway Brotherhood. He died at the Alpine Nursing Home in Hershey on June 16, 1969.[^19] In November 1966 the *Lebanon Daily News* ran a 50th wedding anniversary article about Clem and Grace.[^19]
 
-Grace Odelia Bright was born in Myerstown on March 25, 1896, "to the late Morris and Jennie Bright."[^20] She was a member of St. Mary's Catholic Church in Lebanon. She died on December 3, 1981, at her daughter's home in Greenville, Pennsylvania.[^20]
+Grace Odelia Bright was born in Myerstown on March 25, 1896, "to the late Morris and Jennie Bright."[^20] She died on December 3, 1981, at her daughter's home in Greenville, Pennsylvania.[^20]
 
 ### Francis, Amanda, and the older generation
 
-Francis Aloysius "Frank" Allwein (May 6, 1867 – January 2, 1953) was the son of Henry A. "Harry" Allwein and Catherine A. "Kate" Lenich.[^21] His wife, Amanda Elizabeth Beamesderfer (April 23, 1873 – November 11, 1940), was the daughter of Adam Beamesderfer and Elizabeth Mishler.[^22] Find a Grave lists fourteen children of Francis and Amanda, among them Clement.[^22]
+Francis Aloysius "Frank" Allwein (May 6, 1867 – January 2, 1953) was the son of Henry A. "Harry" Allwein and Catherine A. "Kate" Lenich.[^21] The death index records his death in Lebanon on January 2, 1953, certificate #5145.[^62] His wife, Amanda Elizabeth Beamesderfer (April 23, 1873 – November 11, 1940), was the daughter of Adam Beamesderfer and Elizabeth Mishler.[^22] The death index records Amanda's death in Lebanon on November 11, 1940, certificate #102765.[^63] Find a Grave lists fourteen children of Francis and Amanda, among them Clement.[^22] *[See artifacts: PA Death Certificate Index, 1953: Francis Aloysius Allwein, and PA Death Certificate Index, 1940: Amanda Elizabeth Allwein.]*
 
-Henry A. Allwein, also recorded as John Henry Allwein, was born on August 9, 1837, in Bethel Township, Lebanon County. He was the son of **Philip Allwein** and Philip's second wife, **Elizabeth (Eck) Arentz**.[^23][^24] He married Catherine Lenich on November 20, 1860.[^24] Elizabeth was born on March 6, 1805, according to her baptism in the Goshenhoppen Registers. Find a Grave gives 1804.[^25] She married Philip in 1827, died on February 1, 1887, and is buried in St. Mary's Cemetery, Lebanon.[^15][^26]
-
----
-
-## Chapter Four: Where the Two Allwein Lines Meet
-
-Philip Allwein was born on January 30, 1781, in Berks County, and died on December 18, 1855, in Bethel, Lebanon County.[^15][^27] He married twice:
-
-- **Barbara Frantz** (married March 25, 1804). Their son **William** (born 1813) began the line that runs down through Henry Marion, John William, John Day and John R. to Anthony and Luke.
-- **Elizabeth (Eck) Arentz** (married 1827). Their son **Henry A.** (born 1837) began the line that runs down through Francis, Clement and Marjorie to Jake Falk, Stephanie and Luke.
-
-William and Henry A. were half-brothers. So on both sides, Luke descends from Philip, and through him from Philip's parents, **Conrad Allwein and Catharine (Weibel) Allwein**.[^15]
+Henry A. Allwein was born on August 9, 1837, in Bethel Township, the son of **Philip Allwein** and Philip's second wife, **Elizabeth (Eck) Arentz**.[^23][^24] He married Catherine Lenich on November 20, 1860.[^24]
 
 ---
 
-## Chapter Five: Conrad and Catharine, and the Goshenhoppen Register
+## Chapter Five: From Croatia-Slavonia and Hungary to Pennsylvania
+
+The Falk surname reaches Luke through his mother, Stephanie. Her great-grandparents were **John (János) Falk** and **Anna Bachstadter**. They married in Lebanon on June 18, 1917.[^35] Nothing in the research record gives John's birthplace or dates. Henry's 1982 obituary says only that John was already dead. The surname Falk, like Bachstädter, Bauer, and Hanich, belongs to the Danube Swabian — ethnic German — and Austro-Hungarian naming world of Veszprém County and of the German and Croatian settlements of Slavonia. That historical setting is context for the names. It is not, by itself, proof of John's own birthplace.
+
+Anna's road is longer, and it can now be followed as a family journey. She was born on August 23, 1899, in **Đulovac**, in the Bjelovar-Bilogora country of Croatia. At the time this was part of Croatia-Slavonia within the Kingdom of Hungary.[^35] Her parents were **Joseph Bachstädter** and **Terezija Hanich**, who married in Đulovac on February 17, 1896.[^36] Joseph was born on July 14, 1872, in **Nagyesztergár, Veszprém County, Hungary**. FamilySearch names his parents as Joannes Bachstädter and Maria Bauer; that link is still probable, because the Nagyesztergár baptism register was not read in this pass.[^36] *[See artifacts: Map of Veszprém County, 1914, and Ethnographic map of Croatia-Slavonia, 1910.]*
+
+Anna did not come to Pennsylvania alone, and she did not come by chance. FamilySearch indexes a **1912 arrival at Ellis Island, New York**, for Anna, then twelve or thirteen, traveling **with her parents Joseph and Terezija and with her siblings**.[^71] That year is **indexed on FamilySearch** (person pages `GMPC-MNY`, `GMB8-FR8`, and `G9FX-5B6`). The original ship-manifest image has not yet been pulled and remains a Wave 2 target. Until that image is in the archive, the 1912 Ellis Island year should be read as a FamilySearch index finding, not as a transcribed manifest.
+
+The household then settled in Lebanon. Their youngest son, **Peter Joseph Bahsteter**, was born in **Lebanon on August 18, 1913**, which places the family in the city within a year of the indexed arrival.[^71] Joseph lived in Lebanon until his death on **February 26, 1940**, and was buried in Lebanon.[^36][^71]
+
+The timing fits a larger movement. Between 1890 and 1914, iron and steel mills in central Pennsylvania — including Bethlehem Steel in Lebanon and the mills at Steelton — recruited heavily from Austria-Hungary and Slavonia. Those arrivals built tight-knit Catholic immigrant communities, among them **St. Gertrude's Parish** in Lebanon. Anna's own son Henry Frank Falk later spent his working life at Bethlehem Steel and belonged to St. Gertrude's.[^17] The girl who came through Ellis Island in 1912 grew up in the same mill-and-parish world that her son would later inhabit as a workman.
+
+Henry F. Falk's obituary called his mother "Anna Bahsteter Fisher" and named a brother, Joseph Fisher. That printed hint is now confirmed. The Pennsylvania Death Certificate Index for 1955 records **FISHER ANNA**, Jackson Township, March 10, 1955, certificate #24205.[^64] Anna died as **Anna Fisher** in Jackson Township, Lebanon County. *[See artifact: PA Death Certificate Index, 1955: Anna Fisher.]* Certificate #24205, when pulled, should name her parents and birthplace.
+
+---
+
+## Chapter Six: The Hartman and Onofrey Household of Lebanon
+
+Guy Aloysius Hartman was born on September 3, 1895, in Lebanon, the son of Samuel and Clara (Feyerer) Hartman. He was a World War I veteran, a former postal employee, and a member of St. Mary's Catholic Church. He married first Julia May Huber in 1922. She died in 1924, and their daughter Annabelle was born in 1923.[^37] In 1929 he married **Helen (Onofrey)**.[^37][^42]
+
+Helen C. (Onofrey) Hartman was born in 1899 and died in 1976. She is buried beside Guy in Holy Cross Cemetery, Section 2a.[^42][^43] Their children included Guy R. (1932–2020), John J. (1933–2026), Edward T. (1936–2022), Ethel (1938–2017), and Mary Carolyn.[^38][^39][^40][^41] Guy lived at 1314 Oak Street. He died on July 26, 1963, at the Veterans Administration Hospital, aged 67.[^37] The death index records Guy A. Hartman, age 67, South Lebanon Township, July 26, 1963, file #070863.[^65] *[See artifacts: Lebanon Daily News obituary of Guy A. Hartman, July 27, 1963, and PA Death Certificate Index, 1963: Guy A. Hartman.]*
+
+Guy's 1963 obituary names his parents as "the late Samuel and Claire Freyerer Hartman".[^37] Find a Grave lists **Samuel A. Hartman** (June 28, 1851 – December 18, 1909), buried at Saint Mary's Cemetery, and **Clara Feyerer Hartman** (March 15, 1855 – November 29, 1929).[^37] A marriage index records "FEYERER, CLARA Married 1878 HARTMAN, SAMUEL".[^44] The death index records Samuel A. Hartman, Lebanon, December 18, 1909, certificate #113004.[^66] *[See artifact: PA Death Certificate Index, 1909: Samuel A. Hartman.]* The parents of Helen (Onofrey) and of Samuel and Clara have not yet been found. Certificate #113004 should name Samuel's parents.
+
+The surname is spelled Feyerer on Find a Grave and in the marriage index, and Freyerer in the 1963 obituary transcription. The chronicle leaves that difference visible.
+
+---
+
+## Chapter Seven: Philip Allwein's 15 Children and the Half-Fifth-Cousin Crossover
+
+Philip Allwein was born on January 30, 1781, in Berks County, and died on December 18, 1855, in Bethel, Lebanon County.[^15][^27] The 1904 *Biographical Annals of Lebanon County*, page 480, call him an early Lebanon County farmer and blacksmith and say he had 15 children, among them William and Henry.[^61] *[See artifact: Biographical Annals of Lebanon County, 1904, p. 480.]*
+
+He married twice:
+
+- **Barbara Frantz** (married March 25, 1804). Their son **William** (born 1813) began the line that runs down through Henry Marion, John William, John Day, and John R. to Anthony and Luke.
+- **Elizabeth (Eck) Arentz** (married 1827). Their son **Henry A.** (born 1837) began the line that runs down through Francis, Clement, and Marjorie to Jake Falk, Stephanie, and Luke.
+
+William and Henry A. were half-brothers. So on both sides, Luke descends from Philip, and through him from Philip's parents, **Conrad Allwein and Catharine (Weibel) Allwein**.[^15] In the language of cousinship, Luke's father and mother meet in Philip as descendants of half-siblings — a half-fifth-cousin crossover hidden inside one surname.
+
+---
+
+## Chapter Eight: The Goshenhoppen Mission and Christian Henrich's Farmhouse
 
 Conrad Allwein was born on May 23, 1753, in Hereford Township, Berks County, the son of Hans Jacob and Catharina.[^28][^29] On **May 16, 1773**, he married Anna Catharine Weibel. The marriage took place "at Christian Henrich's house, at Asperum Collem," on a small hill near Lenhartsville in northern Berks County. Catholic missionary priests used the house as a chapel.[^28][^30] Catharine, the daughter of Valentine Weibel and Anna Maria Eck, was married on the same day and at the same place as her sister Elizabeth.[^30]
 
-The marriage was recorded in the registers of the Goshenhoppen mission, kept by Rev. Theodore Schneider and his successors. In 1902, Conrad's descendant Jerome Allwein called this entry "the first authentic record of the Allwein family."[^31] *[See artifacts: Goshenhoppen marriage register index entry, 1773, and the 1866 view of the Goshenhoppen mission school. The original Latin text of the register was not captured in the research record.]*
+The marriage was recorded in the registers of the Goshenhoppen mission. In 1902, Conrad's descendant Jerome Allwein called this entry "the first authentic record of the Allwein family."[^31] *[See artifacts: Goshenhoppen marriage register index entry, 1773, and the 1866 view of the Goshenhoppen mission school. The original Latin text of the register was not captured.]*
 
-About 1785, Conrad moved to Lebanon.[^28] He and Catharine "held strictly to the Catholic faith and reared a large family instructing (their) children in the same belief." They had at least eleven children, including Philip.[^15] Catharine died in 1805. Conrad died in Lebanon on May 12, 1816, aged 62.[^28] *[See artifact: View of Annville, Pennsylvania, 1888, for the Lebanon Valley.]*
+This was a farmhouse wedding in a countryside where Catholic priests traveled to the people. The house, the hill, and the register are what the records give. They are enough to see a young couple standing inside a neighbor's rooms while a missionary wrote their names into a book that the family would still be reading more than a century later.
 
 ---
 
-## Chapter Six: The Immigrant, Hans Jacob Allwein
+## Chapter Nine: Conrad Allwein's Revolutionary Service and the 1804 Lebanon Deed
 
-The Allwein story in America begins with **Hans Jacob (Johannes Jacob) Allwein**. He crossed on the ship **St. Andrew**, whose passenger list was qualified at Philadelphia on **October 2, 1741**.[^29][^32] WikiTree says a "Hans Jacob Alwine (22)" appears on the captain's passenger list, and that he settled in Bern Township, Berks County.[^29] *[See artifact: Passenger list of the St. Andrew, 1741 (header excerpt). Only the header was captured; the full list could not be retrieved.]*
+Conrad came of age in Berks County during the Revolution. The Sons of the American Revolution Patriot Research System, #P-102828, records him as a private in Captain Shradle's Company of the Berks County Militia. He also took the Oath of Allegiance in Berks County.[^67] Those citations run through *Pennsylvania Archives*, Third Series, and the Pennsylvania State Archives militia rolls.
 
-With his wife Catharina (Katrina) he had children including Maria Elisabeth (1742–1814), Conrad (1753–1816) and Catharine (1755–1829).[^29] He died in 1781 in Berks County.[^29][^33]
+About 1785, Conrad moved toward Lebanon.[^28] He and Catharine "held strictly to the Catholic faith and reared a large family instructing (their) children in the same belief." They had at least eleven children, including Philip.[^15]
+
+The first primary land record in this archive is not a family legend. It is a deed. On June 8, 1804, Frederick Stoever, Esq., and his wife Margaret, of the Borough of Lebanon, sold to **"Conrad Alwein of Lebanon township in the said County yeoman"** a lot near the borough fronting **Hill Street**, for **£100**. The neighbors named in the deed are Christian Gish, John Licht, and Frederick Nicodemus. The deed was acknowledged on June 9, 1804, and recorded on March 25, 1806, in Dauphin County Deed Book 1O, pages 325–329.[^68] *[See artifacts: Dauphin County Deed Book 1O, pp. 325–329, and the 1785–1917 grantee and grantor indexes.]*
+
+The deed proves that Conrad lived in Lebanon Township by June 1804. It does not mention an **1802 stone house on Short Road**. That house appears in Duane F. Alwin's 2002 PA-Roots family history. It is an **unverified secondary family-history claim**, not a primary-source fact.
+
+Catharine died in 1805. Conrad died in Lebanon on May 12, 1816, aged 62.[^28] *[See artifact: View of Annville, Pennsylvania, 1888, for the Lebanon Valley.]*
+
+---
+
+## Chapter Ten: The 1741 St. Andrew Crossing
+
+The Allwein story in America begins with **Hans Jacob (Johannes Jacob) Allwein**. He crossed on the ship **St. Andrew**, Captain **Charles Stedman**. The men's list was qualified at Philadelphia on **October 2, 1741**.[^29][^32][^69]
+
+The printed pages in Strassburger and Hinke's *Pennsylvania German Pioneers* can now be read in this archive:
+
+- The header: "[List 85 A] List of Mens Names, pr. The Andrew, Charles Stedman, Comr. [Qualified October 2, 1741.]"
+- The entry: "**Hans Jacob Alwine | 22**"
+- The endorsement: "St. Andrew. List of Palatines. Qual. 2d Octr 1741. 103 [men] 72 [women] 87.6 [children] 262.6 [Total]."
+
+*[See artifacts: St. Andrew passenger list, pp. 303–305.]*
+
+Age 22 in October 1741 supports a birth about 1719. Hans Jacob settled in Bern Township, Berks County. With his wife Catharina he had children including Maria Elisabeth (1742–1814), Conrad (1753–1816), and Catharine (1755–1829).[^29] In 1779 he paid the Supply Tax in Bern Township, a patriotic tax recorded by the Sons of the American Revolution as #P-327174. He died before October 22, 1781, the date of Berks County Letters of Administration.[^70]
+
+An artistic reconstruction of the ship is included in the archive. It is a period-style painting, **not an archival scan and not a photograph**. No contemporary likeness of the 1741 *St. Andrew* is in the research record. *[See artifact: Artistic reconstruction of the ship St. Andrew, 1741.]*
 
 His own origins are uncertain, and the records disagree:
 
@@ -126,28 +190,17 @@ His own origins are uncertain, and the records disagree:
 - The Fürfeld church books record the baptism on August 8, 1717, of "Jos Jacob Aloenz and Jos Nicolaus Aloenz, sons of ... Johannes and Maria Elizabetha Aloenz."[^33]
 - WikiTree's own family panel lists his parents as unknown.
 
-For these reasons the dataset does not include any European parents for Hans Jacob. They are listed as a question to confirm. The passenger-list age of 22 in 1741 fits a birth about 1719.
-
-WikiTree's ancestor panels on Philip Allwein's profile also mention a Jacobus Eck of **Basel, Switzerland** (about 1698–1748). The panels were cut off in the research record, so a link between Basel and the Eck family that married into the Allweins is not confirmed.
-
----
-
-## Chapter Seven: The Falk Line and the Road from Hungary through Croatia
-
-The Falk surname reaches Luke through his mother, Stephanie. Her great-grandparents were **John (János) Falk** and **Anna Bachstadter**. They married in Lebanon on June 18, 1917.[^35] Nothing in the research record gives John's birthplace or dates.
-
-Anna was born on August 23, 1899, in **Đulovac**, in the Bjelovar-Bilogora area of Croatia. At the time this was part of Croatia-Slavonia within the Kingdom of Hungary.[^35] Her parents were **Joseph Bachstädter** and **Terezija Hanich**, who married in Đulovac on February 17, 1896.[^36] Joseph was born on July 14, 1872, in **Nagyesztergár, Veszprém County, Hungary**, the son of Joannes Bachstädter and Maria Bauer.[^36] *[See artifacts: Map of Veszprém County, 1914, and Ethnographic map of Croatia-Slavonia, 1910.]*
-
-Henry F. Falk's obituary calls his mother "Anna Bahsteter Fisher" and names a brother, Joseph Fisher. This suggests Anna married a Fisher after John Falk.[^17] The date Anna came to Pennsylvania is not recorded in the research material.
+For these reasons the dataset does not include any European parents for Hans Jacob. The passenger-list age of 22 in 1741 fits a birth about 1719.
 
 ---
 
 ## Epilogue: Migration Arcs
 
-- **Allwein (both sides):** northern Palatinate / disputed European origin → Philadelphia (1741) → Berks County (Bern, Hereford, Greenwich) → Lebanon County (about 1785 onward). One branch spent time in Toronto, Ohio, around 1904–1908 before returning to Lebanon. → Hershey (1998).
-- **Arnold / Steckbeck / Kovach (paternal):** Lebanon County, Pennsylvania (Moses Arnold, 1827–1903; William John and Elizabeth (Steckbeck) Arnold; C. Cyril and Mary (Kovach) Arnold) → Lebanon, where Mary (Arnold) married John Richard "Chub" Allwein.
-- **Hartman / Feyerer (maternal):** Lebanon County, Pennsylvania (Samuel A. Hartman, 1851–1909; Clara Feyerer, 1855–1929; Guy A. Hartman, 1895–1963) → Lebanon, where Mary Carolyn Hartman married Jacob "Jake" Falk.
-- **Falk / Bachstädter:** Veszprém County, Hungary (1872) → Đulovac, Croatia-Slavonia (1896–1899) → Lebanon, Pennsylvania (by 1917) → Myerstown and Lebanon.
+- **Allwein (both sides):** disputed European origin → Philadelphia (1741, *St. Andrew*) → Bern Township, Berks County → Hereford and the Goshenhoppen mission country → Lebanon Township (deed of 1804) → one branch in Toronto, Ohio, around 1904–1908 → Lebanon → Hershey (1998).
+- **Arnold / Steckbeck / Kovach (paternal):** Lebanon County Arnolds and Steckbecks; Mary Kovach born in Pocahontas, West Virginia (1912); 72 years on a Weavertown Road farm; Mary (Arnold) married John Richard "Chub" Allwein.
+- **Snyder / Seyfert (paternal):** North and South Lebanon Township households; Marie Cecelia Snyder married John Day Allwein in 1936.
+- **Hartman / Feyerer / Onofrey (maternal):** Lebanon County; Guy A. Hartman and Helen (Onofrey); Mary Carolyn Hartman married Jake Falk.
+- **Falk / Bachstädter:** Nagyesztergár, Veszprém County, Hungary (1872) → Đulovac, Croatia-Slavonia (1896–1899) → Ellis Island, New York (1912, indexed on FamilySearch pending the manifest image) → Lebanon (Peter Joseph Bahsteter born 1913; Anna married János Falk in 1917; Joseph died 1940) → Anna died as Anna Fisher in Jackson Township (1955) → Myerstown and Lebanon.
 
 ---
 
@@ -177,8 +230,6 @@ Henry F. Falk's obituary calls his mother "Anna Bahsteter Fisher" and names a br
 [^22]: Find a Grave, memorial 10535066, Amanda Elizabeth Beamesderfer Allwein, https://www.findagrave.com/memorial/10535066/amanda-elizabeth-allwein
 [^23]: FamilySearch, "Henry A Allwein (1837–1919)," https://ancestors.familysearch.org/en/LZKD-983/henry-a-allwein-1837-1919
 [^24]: WikiTree, John Henry Allwein (1837–1919), https://www.wikitree.com/wiki/Allwein-53
-[^25]: WikiTree, Elizabeth Eck (Arentz) Allwein, citing the Goshenhoppen Registers, https://www.wikitree.com/wiki/Arentz-98
-[^26]: Find a Grave, memorial 60590750, Elizabeth Eck Arentz Allwein, https://www.findagrave.com/memorial/60590750/elizabeth_eck-allwein
 [^27]: WikiTree, Philip Allwein (1781–1855), https://www.wikitree.com/wiki/Allwein-9
 [^28]: WikiTree, Conrad Allwein (1753–1816), https://www.wikitree.com/wiki/Allwein-10 ; Geni, https://www.geni.com/people/Conrad-Allwein/6000000006598505722
 [^29]: WikiTree, Hans Jacob Allwein (1717–abt.1781), https://www.wikitree.com/wiki/Allwein-12
@@ -197,13 +248,29 @@ Henry F. Falk's obituary calls his mother "Anna Bahsteter Fisher" and names a br
 [^42]: Find a Grave, memorial 191539348, Helen C. Hartman (1899–1976), https://www.findagrave.com/memorial/191539348/helen-c-hartman
 [^43]: Find a Grave, memorial 243696282, Guy R. Hartman (1932–2020), https://findagrave.com/memorial/243696282/guy_r-hartman
 [^44]: MyTrees marriage index, "FEYERER, CLARA Married 1878 HARTMAN, SAMUEL," https://www.mytrees.com/family-ancestry/46-45/305908-305937/Clara_Feyerer_to_Joseph_Feyerstaler.html
-
 [^45]: Find a Grave, memorial 10535153, Charles Cyril Arnold (1912–1961), with Lebanon Daily News, May 22, 1961, https://www.findagrave.com/memorial/10535153/charles-cyril-arnold
 [^46]: Find a Grave, memorial 212475304, Cyril Charles "Sonny/Cy" Arnold (1933–2020), with obituary, https://www.findagrave.com/memorial/212475304/cyril_charles-arnold
 [^47]: Find a Grave, memorial 277702566, John W. Arnold (1935–2024), with obituary, https://www.findagrave.com/memorial/277702566/john_w-arnold
-[^48]: "John R. Allwein Obituary (1939–2025)," Echovita, tributes, https://www.echovita.com/us/obituaries/pa/lebanon/john-r-allwein-20100653
 [^49]: Find a Grave, memorial 10535285, Mary M Kovach Arnold (1912–2004), https://www.findagrave.com/memorial/10535285/mary-m-arnold
 [^50]: Find a Grave, memorial 10535344, William John Arnold (1863–1945), https://www.findagrave.com/memorial/10535344/william-john-arnold
 [^51]: Find a Grave, memorial 10535188, Elizabeth M Steckbeck Arnold (1869–1947), https://www.findagrave.com/memorial/10535188/elizabeth_m-arnold
-[^52]: WikiTree, "Elizabeth (Steckbeck) Arnold (1869–1947)," https://www.wikitree.com/wiki/Steckbeck-21
 [^53]: Find a Grave, memorial 14658552, Moses Arnold (1827–1903), https://www.findagrave.com/memorial/14658552/moses-arnold
+[^54]: *The Patriot-News* (Harrisburg, PA), April 16, 2004, Mary M. Kovach Arnold, https://obits.pennlive.com/us/obituaries/pennlive/name/mary-arnold-obituary?id=15649494
+[^55]: PHMC Pennsylvania State Archives, 1961 Death Index, ARNOLD CHARLES C, file #045700.
+[^56]: PHMC Pennsylvania State Archives, 1945 Death Index, WILLIAM J ARNOLD, certificate #95573.
+[^57]: PHMC Pennsylvania State Archives, 1952 Death Index, SNYDER WILLIAM J, certificate #24597.
+[^58]: PHMC Pennsylvania State Archives, 1965 Death Index, SNYDER ANNA E, file #079298.
+[^59]: PHMC Pennsylvania State Archives, 1927 Death Index, Seyfert, Ambrose, certificate #115983.
+[^60]: PHMC Pennsylvania State Archives, 1940 Death Index, JOHN ALLWEIN, certificate #50627.
+[^61]: *Biographical Annals of Lebanon County, Pennsylvania* (J.H. Beers & Co., 1904), p. 480, https://archive.org/details/biographicalanna00jhbe
+[^62]: PHMC Pennsylvania State Archives, 1953 Death Index, ALLWEIN FRANCIS A, certificate #5145.
+[^63]: PHMC Pennsylvania State Archives, 1940 Death Index, AMANDA ALLWEIN, certificate #102765.
+[^64]: PHMC Pennsylvania State Archives, 1955 Death Index, FISHER ANNA, certificate #24205.
+[^65]: PHMC Pennsylvania State Archives, 1963 Death Index, HARTMAN GUY A, file #070863.
+[^66]: PHMC Pennsylvania State Archives, 1909 Death Index, Hartman, Samuel A., certificate #113004.
+[^67]: SAR Patriot Research System #P-102828, Conrad Allwein, https://sarpatriots.sar.org/patriot/display/102828
+[^68]: Dauphin County Recorder of Deeds, Deed Book 1O, pp. 325–329, June 8, 1804.
+[^69]: Ralph Beaver Strassburger and William John Hinke, *Pennsylvania German Pioneers* (1934), Vol. 1, List 85 A, pp. 303–305, https://archive.org/details/pennsylvaniagerm42stra
+[^70]: SAR Patriot Research System #P-327174, Hans Jacob Allwein, https://sarpatriots.sar.org/patriot/display/327174
+[^71]: FamilySearch person pages GMPC-MNY (Anna Bachstadter), GMB8-FR8 (Joseph Bachstädter), and G9FX-5B6. The 1912 Ellis Island arrival is indexed on FamilySearch pending the original ship-manifest image. FamilySearch also records Peter Joseph Bahsteter's birth in Lebanon on August 18, 1913, and Joseph Bachstädter's death in Lebanon on February 26, 1940.
+[^72]: *Biographical Annals of Lebanon County, Pennsylvania* (J.H. Beers & Co., 1904), William J. Arnold, pp. 718–719; Lorenzo H. Arnold, p. 719; Moses Arnold, pp. 764–765, https://archive.org/details/biographicalanna00jhbe

@@ -35,11 +35,22 @@ export interface Person {
   confidence: string;
   living: boolean;
   bio: string;
+  headline?: string | null;
+  story?: string | null;
+  newFacts?: StoryFact[];
+  remainingMystery?: string | null;
   lifeEvents: LifeEvent[];
   sourceIds: string[];
   artifactIds: string[];
   notes: string | null;
   familyAdded?: boolean;
+}
+
+export interface StoryFact {
+  fact: string;
+  source: string;
+  url?: string | null;
+  certainty: "primary" | "secondary" | "historical-context" | string;
 }
 
 export interface Source {
@@ -69,6 +80,7 @@ export interface Artifact {
   sourceIds: string[];
   familyAdded?: boolean;
   imageDataUrl?: string | null;
+  imageKind?: "archival-scan" | "artistic-reconstruction" | "historical-image" | "map" | string | null;
 }
 
 export interface TimelineEntry {

@@ -144,8 +144,21 @@ export function publicUrl(path: string): string {
 export function artifactImageSrc(artifact: Artifact): string | null {
   if (artifact.imageDataUrl) return artifact.imageDataUrl;
   if (!artifact.localImagePath) return null;
-  const file = artifact.localImagePath.split("/").pop();
+  const path = artifact.localImagePath.replace(/^\/+/, "");
+  if (path.startsWith("artifacts/")) return publicUrl(path);
+  const file = path.split("/").pop();
   return file ? publicUrl(`artifacts/${file}`) : null;
+}
+
+export function isArtisticReconstruction(artifact: Artifact): boolean {
+  return artifact.imageKind === "artistic-reconstruction" || artifact.type === "artistic-reconstruction";
+}
+
+export function bioParagraphs(bio: string): string[] {
+  return bio
+    .split(/\n\s*\n/)
+    .map((part) => part.trim())
+    .filter(Boolean);
 }
 
 export function safeHttpUrl(url: string | null | undefined): string | null {
@@ -178,13 +191,19 @@ export interface SearchHit {
   detail: string;
 }
 
+function matchesQuery(hay: string, query: string): boolean {
+  if (hay.includes(query)) return true;
+  const tokens = query.split(/\s+/).filter(Boolean);
+  return tokens.length > 1 && tokens.every((token) => hay.includes(token));
+}
+
 export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
   const q = query.trim().toLowerCase();
   if (!q) return [];
   const hits: SearchHit[] = [];
   for (const person of dataset.people) {
-    const hay = `${person.name} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`.toLowerCase();
-    if (hay.includes(q)) {
+    const hay = `${person.name} ${person.headline ?? ""} ${person.story ?? ""} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`.toLowerCase();
+    if (matchesQuery(hay, q)) {
       hits.push({
         kind: "person",
         id: person.id,
@@ -195,7 +214,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
   }
   for (const place of dataset.places) {
     const hay = `${place.name} ${place.region} ${place.country} ${place.description}`.toLowerCase();
-    if (hay.includes(q)) {
+    if (matchesQuery(hay, q)) {
       hits.push({
         kind: "place",
         id: place.id,
@@ -206,7 +225,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
   }
   for (const artifact of dataset.artifacts) {
     const hay = `${artifact.title} ${artifact.summary ?? ""} ${artifact.originalText ?? ""} ${artifact.location ?? ""}`.toLowerCase();
-    if (hay.includes(q)) {
+    if (matchesQuery(hay, q)) {
       hits.push({
         kind: "artifact",
         id: artifact.id,
@@ -217,7 +236,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
   }
   for (const entry of dataset.timeline) {
     const hay = `${entry.title} ${entry.narrative} ${entry.summary} ${entry.dateDisplay}`.toLowerCase();
-    if (hay.includes(q)) {
+    if (matchesQuery(hay, q)) {
       hits.push({
         kind: "timeline",
         id: entry.id,
