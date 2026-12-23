@@ -92,6 +92,10 @@ a { color: #3d4c5c; }
 .fan-years, .fan-shared { font-size: 8px; fill: #6f6a62; }
 .fan-label.is-must-read { fill: #f6f0e4; font-weight: 600; }
 .fan-years.is-must-read, .fan-shared.is-must-read { fill: #e4d9c8; }
+.fan-label.is-must-read, .fan-years.is-must-read, .fan-shared.is-must-read,
+.fan-label.is-hot, .fan-years.is-hot, .fan-shared.is-hot {
+  paint-order: stroke fill;
+}
 .fan-label.is-hot, .fan-years.is-hot, .fan-shared.is-hot { fill: #fff; }
 .fan-tooltip {
   position: fixed; z-index: 30; pointer-events: none;
