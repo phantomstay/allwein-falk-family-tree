@@ -45,6 +45,8 @@ export interface Person {
   notes: string | null;
   confidenceNote?: string | null;
   familyAdded?: boolean;
+  mustRead?: boolean;
+  mustReadReason?: string | null;
 }
 
 export interface StoryFact {

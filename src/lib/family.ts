@@ -18,6 +18,19 @@ export const BRANCH_INK: Record<Quarter, string> = {
   empty: "#8A847A",
 };
 
+/** Darker Pantone-style shades of each branch hue for must-read story wedges. */
+export const BRANCH_MUST_READ_COLORS: Record<Quarter, string> = {
+  root: "#5C564C",
+  paternal: "#456344",
+  arnold: "#7A5A34",
+  falk: "#355066",
+  hartman: "#6E4549",
+  empty: "#F3F0E8",
+};
+
+export const MUST_READ_INK = "#F6F0E4";
+export const MUST_READ_INK_MUTED = "#E4D9C8";
+
 export function quarterForAhnen(ahnen: number): Quarter {
   if (ahnen === 1) return "root";
   if (ahnen === 2) return "paternal";
@@ -111,6 +124,10 @@ export function sharedAncestorLabel(person: Person): string {
 
 export function isUncertain(person: Person): boolean {
   return person.confidence !== "verified";
+}
+
+export function isMustRead(person: Person): boolean {
+  return person.mustRead === true;
 }
 
 export function confidenceLabel(person: Person): string {

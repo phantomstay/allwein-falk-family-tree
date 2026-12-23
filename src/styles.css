@@ -90,6 +90,12 @@ a { color: #3d4c5c; }
 .fan-label, .fan-years, .fan-shared { pointer-events: none; font-family: var(--sans); fill: #2c2a27; }
 .fan-label { font-weight: 500; }
 .fan-years, .fan-shared { font-size: 8px; fill: #6f6a62; }
+.fan-label.is-must-read { fill: #f6f0e4; font-weight: 600; }
+.fan-years.is-must-read, .fan-shared.is-must-read { fill: #e4d9c8; }
+.fan-label.is-must-read, .fan-years.is-must-read, .fan-shared.is-must-read,
+.fan-label.is-hot, .fan-years.is-hot, .fan-shared.is-hot {
+  paint-order: stroke fill;
+}
 .fan-label.is-hot, .fan-years.is-hot, .fan-shared.is-hot { fill: #fff; }
 .fan-tooltip {
   position: fixed; z-index: 30; pointer-events: none;
@@ -99,13 +105,24 @@ a { color: #3d4c5c; }
 }
 .fan-tooltip span, .fan-tooltip em { font-size: 12px; color: #e7e1d6; font-style: normal; }
 .fan-tooltip .tooltip-warn { color: #f0d48a; }
+.fan-tooltip .tooltip-must-read { color: #f6f0e4; }
 .fan-warn { cursor: pointer; }
 .fan-warn circle { fill: #e2b84a; stroke: #fffaf0; stroke-width: 1.4; }
+.fan-warn.is-on-dark circle { stroke: #1f1e1c; stroke-width: 1.8; }
 .fan-warn text { fill: #3d2e08; font-size: 9px; font-weight: 700; pointer-events: none; font-family: var(--sans); }
 .tree-legend {
   position: absolute; left: 50%; bottom: 78px; transform: translateX(-50%);
   margin: 0; font-size: 12px; color: #6f6a62; pointer-events: none;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 16px;
+  max-width: calc(100vw - 48px);
 }
+.legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.legend-swatches { display: inline-flex; gap: 3px; }
+.legend-swatch {
+  width: 12px; height: 12px; border-radius: 3px; display: inline-block;
+  border: 1px solid rgba(31, 30, 28, 0.18);
+}
+.legend-swatch.amber { background: #e2b84a; border-color: #fffaf0; }
 .confidence-wrap { position: relative; display: inline-flex; vertical-align: middle; max-width: 100%; }
 button.confidence-warn {
   display: inline-flex; align-items: center; gap: 4px;
@@ -193,6 +210,8 @@ button.confidence-warn {
 }
 .badge.probable { background: #f3e6cf; }
 .badge.shared { background: #e7efe3; }
+.badge.must-read { background: #456344; color: #f6f0e4; border-color: #3a5439; }
+.must-read-reason { margin: 0 0 8px; font-size: 13px; line-height: 1.45; color: #3f3c37; }
 .fact-grid { display: grid; gap: 8px; margin: 8px 0 12px; }
 .fact-grid dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
 .fact-grid dd { margin: 2px 0 0; }

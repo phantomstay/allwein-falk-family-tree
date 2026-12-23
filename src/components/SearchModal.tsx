@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ConfidenceBadge } from "./ConfidenceBadge";
 import type { Dataset } from "../types";
-import { personById, searchDataset, type SearchHit } from "../lib/family";
+import { isMustRead, personById, searchDataset, type SearchHit } from "../lib/family";
 
 interface SearchModalProps {
   dataset: Dataset;
@@ -45,6 +45,7 @@ export function SearchModal({ dataset, onClose, onChoose }: SearchModalProps) {
                     <strong>{hit.title}</strong>
                   </button>
                   {person ? <ConfidenceBadge person={person} /> : null}
+                  {person && isMustRead(person) ? <span className="badge must-read">Must-read</span> : null}
                 </div>
                 <button type="button" className="search-hit-main" onClick={() => onChoose(hit)}>
                   <em>{hit.detail}</em>

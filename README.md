@@ -23,7 +23,7 @@ A push to `main` builds the app and deploys `dist/` with `.github/workflows/depl
 
 ## Data
 
-- `public/data/dataset.json` — people, sources, artifacts, timeline, places, and open research questions. Shared ancestors keep one ID and list every Ahnentafel number in `ahnenNumbers`. Probable or uncertain links carry `confidenceNote` for the yellow warning labels.
+- `public/data/dataset.json` — people, sources, artifacts, timeline, places, and open research questions. Shared ancestors keep one ID and list every Ahnentafel number in `ahnenNumbers`. Probable or uncertain links carry `confidenceNote` for the yellow warning labels. Standout biographies can set `mustRead: true` and a short `mustReadReason`; the Tree view paints those ancestors in a darker shade of their family-branch color.
 - `public/data/summary.md` — the family chronicle
 - `public/data/ancestor-stories.json` — headlines, narrative stories, sourced facts, and remaining mysteries for every non-living ancestor
 - `public/artifacts/` — historical images, maps, and the labeled artistic reconstruction of the 1741 ship *St. Andrew*

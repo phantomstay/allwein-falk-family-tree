@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { ConfidenceBadge } from "../components/ConfidenceBadge";
 import type { Artifact, Dataset, Person, ResearchGap } from "../types";
-import { artifactImageSrc, bioParagraphs, isArtisticReconstruction, lifespan, relationshipsFor, safeHttpUrl } from "../lib/family";
+import { artifactImageSrc, bioParagraphs, isArtisticReconstruction, isMustRead, lifespan, relationshipsFor, safeHttpUrl } from "../lib/family";
 import { artifactIdsForLabel, parseSummary, type Footnote } from "../lib/summary";
 
 interface SummaryViewProps {
@@ -123,6 +123,7 @@ export function SummaryView({ dataset, markdown, onOpenArtifact, onSelectPerson 
                     {person.name}
                   </button>
                   <ConfidenceBadge person={person} />
+                  {isMustRead(person) ? <span className="badge must-read">Must-read story</span> : null}
                 </div>
                 <span className="ancestor-meta">
                   {relationshipsFor(person).join(" · ")} · {lifespan(person)}
@@ -164,6 +165,7 @@ export function SummaryView({ dataset, markdown, onOpenArtifact, onSelectPerson 
                       {person.name}
                     </button>
                     <ConfidenceBadge person={person} />
+                    {isMustRead(person) ? <span className="badge must-read">Must-read story</span> : null}
                   </div>
                   <span className="ancestor-meta">
                     {relationshipsFor(person).join(" · ")} · {lifespan(person)}

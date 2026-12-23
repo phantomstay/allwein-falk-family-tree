@@ -2,8 +2,12 @@ import { useMemo } from "react";
 import type { Dataset, Person } from "../types";
 import {
   BRANCH_COLORS,
+  BRANCH_MUST_READ_COLORS,
+  MUST_READ_INK,
+  MUST_READ_INK_MUTED,
   chartName,
   confidenceReason,
+  isMustRead,
   isSharedAncestor,
   isUncertain,
   lifespan,
@@ -115,15 +119,20 @@ export function FanChart({
         const filled = Boolean(wedge.person);
         const selected = wedge.person?.id === selectedId;
         const hovered = hoverAhnen === wedge.ahnen;
-        const fill = filled ? BRANCH_COLORS[wedge.quarter] : BRANCH_COLORS.empty;
+        const mustRead = Boolean(wedge.person && isMustRead(wedge.person));
+        const fill = filled
+          ? mustRead
+            ? BRANCH_MUST_READ_COLORS[wedge.quarter]
+            : BRANCH_COLORS[wedge.quarter]
+          : BRANCH_COLORS.empty;
         return (
           <path
             key={wedge.ahnen}
             d={wedge.path}
             fill={hovered && filled ? "#1F1E1C" : fill}
-            stroke={selected ? "#1F1E1C" : "rgba(31,30,28,0.10)"}
-            strokeWidth={selected ? 1.6 : 0.6}
-            className={filled ? "fan-wedge is-filled" : "fan-wedge"}
+            stroke={selected ? (mustRead ? MUST_READ_INK : "#1F1E1C") : "rgba(31,30,28,0.10)"}
+            strokeWidth={selected ? 1.8 : 0.6}
+            className={filled ? `fan-wedge is-filled${mustRead ? " is-must-read" : ""}` : "fan-wedge"}
             onPointerEnter={(event) => {
               if (!wedge.person) return;
               onHover({
@@ -153,10 +162,11 @@ export function FanChart({
       {wedges.map((wedge) => {
         if (!wedge.person) return null;
         const hovered = hoverAhnen === wedge.ahnen;
+        const mustRead = isMustRead(wedge.person);
         const screenChord = wedge.chord * scale;
-        const label = fanLabel(wedge.person.name, wedge.generation);
         const fontSize = wedge.generation <= 2 ? 15 : wedge.generation <= 5 ? 11 : wedge.generation <= 8 ? 9 : 8;
-        const needed = Math.max(72, label.length * fontSize * 0.68);
+        const label = fittedFanLabel(wedge.person.name, wedge.generation, screenChord, fontSize, mustRead);
+        const needed = labelWidth(label, fontSize, mustRead);
         const showName = wedge.generation === 1 || (wedge.generation === 2 ? screenChord > 240 : screenChord > needed);
         const showYears = screenChord > needed + 18;
         const showShared = isSharedAncestor(wedge.person) && screenChord > needed + 28;
@@ -168,8 +178,12 @@ export function FanChart({
                 x={wedge.labelX}
                 y={wedge.labelY - (showYears ? 5 : 0)}
                 textAnchor="middle"
-                className={hovered ? "fan-label is-hot" : "fan-label"}
-                style={{ fontSize }}
+                className={hovered ? "fan-label is-hot" : mustRead ? "fan-label is-must-read" : "fan-label"}
+                style={{
+                  fontSize,
+                  fill: !hovered && mustRead ? MUST_READ_INK : undefined,
+                  ...(mustRead ? MUST_READ_LABEL_STROKE : {}),
+                }}
               >
                 {wedge.generation === 1 ? "Luke Allwein" : label}
               </text>
@@ -179,19 +193,34 @@ export function FanChart({
                 x={wedge.labelX}
                 y={wedge.labelY + 9}
                 textAnchor="middle"
-                className={hovered ? "fan-years is-hot" : "fan-years"}
+                className={hovered ? "fan-years is-hot" : mustRead ? "fan-years is-must-read" : "fan-years"}
+                style={
+                  mustRead
+                    ? { fill: hovered ? undefined : MUST_READ_INK_MUTED, ...MUST_READ_LABEL_STROKE }
+                    : undefined
+                }
               >
                 {lifespan(wedge.person)}
               </text>
             ) : null}
             {showShared ? (
-              <text x={wedge.labelX} y={wedge.labelY + 20} textAnchor="middle" className={hovered ? "fan-shared is-hot" : "fan-shared"}>
+              <text
+                x={wedge.labelX}
+                y={wedge.labelY + 20}
+                textAnchor="middle"
+                className={hovered ? "fan-shared is-hot" : mustRead ? "fan-shared is-must-read" : "fan-shared"}
+                style={
+                  mustRead
+                    ? { fill: hovered ? undefined : MUST_READ_INK_MUTED, ...MUST_READ_LABEL_STROKE }
+                    : undefined
+                }
+              >
                 {wedge.person.branch === "both" ? "both lines" : "shared"}
               </text>
             ) : null}
             {isUncertain(wedge.person) ? (
               <g
-                className="fan-warn"
+                className={mustRead ? "fan-warn is-on-dark" : "fan-warn"}
                 onPointerEnter={(event) => {
                   event.stopPropagation();
                   onHover({
@@ -220,9 +249,34 @@ export function FanChart({
   );
 }
 
+const MUST_READ_LABEL_STROKE = {
+  paintOrder: "stroke fill",
+  stroke: "rgba(31, 30, 28, 0.78)",
+  strokeWidth: 2.6,
+  strokeLinejoin: "round" as const,
+};
+
 function fanLabel(name: string, generation: number): string {
   const label = chartName(name);
   if (generation < 6) return label;
+  const parts = label.split(" ").filter(Boolean);
+  return parts[parts.length - 1] || label;
+}
+
+function labelWidth(label: string, fontSize: number, mustRead: boolean): number {
+  return Math.max(72, label.length * fontSize * (mustRead ? 0.78 : 0.68));
+}
+
+function fittedFanLabel(
+  name: string,
+  generation: number,
+  screenChord: number,
+  fontSize: number,
+  mustRead: boolean,
+): string {
+  const label = fanLabel(name, generation);
+  if (!mustRead || generation === 1) return label;
+  if (screenChord > labelWidth(label, fontSize, true)) return label;
   const parts = label.split(" ").filter(Boolean);
   return parts[parts.length - 1] || label;
 }
