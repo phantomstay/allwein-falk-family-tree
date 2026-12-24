@@ -7,10 +7,11 @@ interface TreeViewProps {
   dataset: Dataset;
   selectedId: string | null;
   focusToken: number;
+  visibleIds?: Set<string> | null;
   onSelect: (person: Person) => void;
 }
 
-export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeViewProps) {
+export function TreeView({ dataset, selectedId, focusToken, visibleIds = null, onSelect }: TreeViewProps) {
   const stageRef = useRef<HTMLDivElement>(null);
   const maxAvailableGeneration = useMemo(() => {
     const deepest = dataset.people.reduce((max, person) => {
@@ -41,11 +42,12 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
     const rect = stage.getBoundingClientRect();
     const next = Math.min((rect.width - 48) / FAN_SIZE.width, (rect.height - 36) / FAN_SIZE.height);
     const fitted = Math.max(0.18, next);
+    const bottomPad = rect.width <= 800 ? 176 : 78;
     setFitScale(fitted);
     setScale(fitted);
     setOffset({
       x: (rect.width - FAN_SIZE.width * fitted) / 2,
-      y: rect.height - FAN_SIZE.height * fitted - 78,
+      y: rect.height - FAN_SIZE.height * fitted - bottomPad,
     });
   };
 
@@ -182,6 +184,7 @@ export function TreeView({ dataset, selectedId, focusToken, onSelect }: TreeView
             scale={scale}
             selectedId={selectedId}
             hoverAhnen={hover?.ahnen ?? null}
+            visibleIds={visibleIds}
             onHover={setHover}
             onSelect={(person) => onSelect(person)}
           />

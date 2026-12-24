@@ -221,7 +221,7 @@ export function displayName(person: Person): string {
 }
 
 export interface SearchHit {
-  kind: "person" | "place" | "artifact" | "timeline";
+  kind: "person" | "place" | "artifact" | "timeline" | "source";
   id: string;
   title: string;
   detail: string;
@@ -245,13 +245,24 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
   if (!q) return [];
   const hits: SearchHit[] = [];
   for (const person of dataset.people) {
-    const hay = foldSearch(`${person.name} ${person.headline ?? ""} ${person.story ?? ""} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`);
+    const hay = foldSearch(`${person.name} ${person.maidenName ?? ""} ${person.headline ?? ""} ${person.story ?? ""} ${person.birthPlace ?? ""} ${person.deathPlace ?? ""} ${person.bio}`);
     if (matchesQuery(hay, q)) {
       hits.push({
         kind: "person",
         id: person.id,
         title: person.name,
         detail: `${relationshipsFor(person)[0]} · ${lifespan(person)}`,
+      });
+    }
+  }
+  for (const source of dataset.sources) {
+    const hay = foldSearch(`${source.title} ${source.citation} ${source.type}`);
+    if (matchesQuery(hay, q)) {
+      hits.push({
+        kind: "source",
+        id: source.id,
+        title: source.title,
+        detail: source.type,
       });
     }
   }
@@ -288,6 +299,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
       });
     }
   }
+  const kindRank = (hit: SearchHit) => (hit.kind === "person" ? 0 : hit.kind === "source" ? 1 : 2);
   const rank = (hit: SearchHit) => {
     const title = foldSearch(hit.title);
     if (title === q) return 0;
@@ -295,7 +307,7 @@ export function searchDataset(dataset: Dataset, query: string): SearchHit[] {
     if (title.includes(q)) return 2;
     return 3;
   };
-  return hits.sort((a, b) => rank(a) - rank(b) || a.title.localeCompare(b.title)).slice(0, 40);
+  return hits.sort((a, b) => kindRank(a) - kindRank(b) || rank(a) - rank(b) || a.title.localeCompare(b.title)).slice(0, 40);
 }
 
 export function mergeOverlay(base: Dataset, overlay: FamilyOverlay): Dataset {
