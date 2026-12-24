@@ -1,7 +1,7 @@
 {
   "rootPersonId": "p-luke",
   "title": "The Allwein and Falk Families: A Chronicle of the Ancestors of Luke Anthony Allwein",
-  "generatedFrom": "Saved research transcript of public-archive genealogy research (December 23, 2026), Wave 1 primary-source scans and citations (December 23, 2026), Wave 2 verified census, vital-record, and FamilySearch discoveries (December 23, 2026), Wave 3 FamilySearch ancestor expansion across generations 5–12 (December 23, 2026), Wave 4 genealogy sweep with ship manifests, Pennsylvania death certificates, St. Mary's founding story, and further pedigree collapses (December 23, 2026), and public-domain historical images, Christine Arnold parentage verification and Jacob Egg Swiss-origin enrichment (December 24, 2026). Generations 6–10 FamilySearch primary-source verification pass (December 24, 2026): 54 ancestors upgraded from probable to verified, Ann Logsdon restored from the Sarah Logsdon mislisting, and 49 remaining probable links given sharper confidence notes.",
+  "generatedFrom": "Saved research transcript of public-archive genealogy research (December 23, 2026), Wave 1 primary-source scans and citations (December 23, 2026), Wave 2 verified census, vital-record, and FamilySearch discoveries (December 23, 2026), Wave 3 FamilySearch ancestor expansion across generations 5–12 (December 23, 2026), Wave 4 genealogy sweep with ship manifests, Pennsylvania death certificates, St. Mary's founding story, and further pedigree collapses (December 23, 2026), and public-domain historical images, Christine Arnold parentage verification and Jacob Egg Swiss-origin enrichment (December 24, 2026). Generations 6–10 FamilySearch primary-source verification pass (December 24, 2026): 54 ancestors upgraded from probable to verified, Ann Logsdon restored from the Sarah Logsdon mislisting, and 49 remaining probable links given sharper confidence notes. Generations 10–11 FamilySearch primary-source verification pass (December 24, 2026): 6 ancestors upgraded from probable to verified, and 13 remaining probable or uncertain links given sharper confidence notes.",
   "ahnentafelNote": "ahnenNumber is the primary Ahnentafel number. Shared ancestors occupy every position listed in ahnenNumbers. Philip Allwein, Conrad Allwein, Catharine Weibel, Hans Jacob Allwein, and Catharina remain on both Allwein lines. Wave 3 adds further collapses: Jacob Arnold and Catharine Wolf; Hermanus Arnold and Catharine Allwein; Catharine Allwein as Conrad's daughter; and Jacob Egg as father of both Anna Maria Eck and Johannes Eck. Wave 4 adds: Samuel Greth and Christine Arnold as parents of both Elizabeth Greth and Mary Greth; Peter Arnold and Margaret Rebecca Arentz as parents of Polly Arnold; Peter as son of Hermanus and Catharine Allwein; George Adam Arentz as father of both Elizabeth Arentz Allwein and Catharine Aurentz; Job Throckmorton Sr. as father of both Job Jr. and Daniel; and Hans Jacob Allwein as father of Catharine Allwein (Seyfert) and Maria Elizabeth Allwein (Schmidt). Linking Christine Arnold to John Arnold and Maria Eva Schmitt adds further collapses: John, Maria Eva, Johannas Arnold, Anna Elizabeth German, and their ancestors now occupy both the paternal Arnold path and the maternal Hartman-Greth path. Philip Andreas Schmidt and Ursula Zip likewise stand on both the Schmidt-Allwein path and Christine's maternal path.",
   "people": [
     {
@@ -11263,15 +11263,21 @@
       "branch": "paternal",
       "confidence": "probable",
       "living": false,
-      "bio": "Maria Susanna Girardin was born on December 24, 1727, at Diedendorf, and died in January 1782 at Chestnut Hill in Northampton County. She is placed as Heinrich Frantz's wife. The person is well dated, but Wave 3 marks the link probable.",
+      "bio": "Maria Susanna Girardin was born on December 24, 1727, at Diedendorf, and died in January 1782 at Chestnut Hill in Northampton County. She is placed as Heinrich Frantz's wife. The person is well dated, but Wave 3 marks the link probable. FamilySearch attaches only sibling baptisms, of John Jacob in 1757 and Johann Philipp Michael in 1768; no primary record names Heinrich (Henry) Frantz Jr.",
       "headline": "Diedendorf-born wife of Heinrich Frantz, marked probable",
-      "story": "Maria Susanna Girardin was born on December 24, 1727, at Diedendorf, and died in January 1782 at Chestnut Hill in Northampton County. She is placed as Heinrich Frantz's wife. The person is well dated, but Wave 3 marks the link probable.",
+      "story": "Maria Susanna Girardin was born on December 24, 1727, at Diedendorf, and died in January 1782 at Chestnut Hill in Northampton County. She is placed as Heinrich Frantz's wife. The person is well dated, but Wave 3 marks the link probable. FamilySearch attaches only sibling baptisms, of John Jacob in 1757 and Johann Philipp Michael in 1768; no primary record names Heinrich (Henry) Frantz Jr.",
       "newFacts": [
         {
           "fact": "FamilySearch profile G3TZ-YX5 is the Wave 3 index for Maria Susanna Girardin.",
           "source": "FamilySearch G3TZ-YX5",
           "url": "https://www.familysearch.org/tree/person/details/G3TZ-YX5",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: Only sibling baptisms (1757 John Jacob, 1768 Johann Philipp Michael) attached; no primary record names Heinrich (Henry) Frantz Jr.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:V2VK-WSZ",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -11298,11 +11304,13 @@
         }
       ],
       "sourceIds": [
-        "src-fs-g3tz-yx5"
+        "src-fs-g3tz-yx5",
+        "src-fs-ark-v2vk-wsz",
+        "src-fs-ark-qpkf-zrx2"
       ],
       "artifactIds": [],
-      "notes": "Probable: attached as Heinrich Frantz Jr.'s grandmother / Heinrich Frantz's wife.",
-      "confidenceNote": "Probable: attached as Heinrich Frantz Jr.'s grandmother / Heinrich Frantz's wife."
+      "notes": "Probable: Only sibling baptisms (1757 John Jacob, 1768 Johann Philipp Michael) attached; no primary record names Heinrich (Henry) Frantz Jr.",
+      "confidenceNote": "Probable: Only sibling baptisms (1757 John Jacob, 1768 Johann Philipp Michael) attached; no primary record names Heinrich (Henry) Frantz Jr."
     },
     {
       "id": "p-peter-hahn",
@@ -11518,15 +11526,21 @@
       "branch": "paternal",
       "confidence": "probable",
       "living": false,
-      "bio": "Anna Engel Hausmann was born on May 3, 1716, in Germany, and died on August 15, 1799, in Plainfield Township. She is placed as Peter Philip Hahn's wife. The link is probable.",
+      "bio": "Anna Engel Hausmann was born on May 3, 1716, in Germany, and died on August 15, 1799, in Plainfield Township. She is placed as Peter Philip Hahn's wife. The link is probable. A Find a Grave gravestone confirms Anengel Hahnin geb. Hausmann (1716–1799) in Plainfield Township, but no primary record links daughter Maria Catharina Hahn.",
       "headline": "Probable wife of Peter Philip Hahn",
-      "story": "Anna Engel Hausmann was born on May 3, 1716, in Germany, and died on August 15, 1799, in Plainfield Township. She is placed as Peter Philip Hahn's wife. The link is probable.",
+      "story": "Anna Engel Hausmann was born on May 3, 1716, in Germany, and died on August 15, 1799, in Plainfield Township. She is placed as Peter Philip Hahn's wife. The link is probable. A Find a Grave gravestone confirms Anengel Hahnin geb. Hausmann (1716–1799) in Plainfield Township, but no primary record links daughter Maria Catharina Hahn.",
       "newFacts": [
         {
           "fact": "FamilySearch profile L8H5-RJ1 is the Wave 3 index for Anna Engel Hausmann.",
           "source": "FamilySearch L8H5-RJ1",
           "url": "https://www.familysearch.org/tree/person/details/L8H5-RJ1",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: Find a Grave gravestone confirms Anengel Hahnin geb. Hausmann (1716-1799, Plainfield Twp), but no primary record links daughter Maria Catharina Hahn.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QV29-YLFR",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -11553,11 +11567,12 @@
         }
       ],
       "sourceIds": [
-        "src-fs-l8h5-rj1"
+        "src-fs-l8h5-rj1",
+        "src-fs-ark-qv29-ylfr"
       ],
       "artifactIds": [],
-      "notes": "Probable: attached as Peter Philip Hahn's wife and Maria Catharina Hahn's mother.",
-      "confidenceNote": "Probable: attached as Peter Philip Hahn's wife and Maria Catharina Hahn's mother."
+      "notes": "Probable: Find a Grave gravestone confirms Anengel Hahnin geb. Hausmann (1716-1799, Plainfield Twp), but no primary record links daughter Maria Catharina Hahn.",
+      "confidenceNote": "Probable: Find a Grave gravestone confirms Anengel Hahnin geb. Hausmann (1716-1799, Plainfield Twp), but no primary record links daughter Maria Catharina Hahn."
     },
     {
       "id": "p-george-adam-arentz",
@@ -12223,18 +12238,24 @@
       "branch": "both",
       "confidence": "uncertain",
       "living": false,
-      "bio": "Johann Jacob Wiebel lived from 1685 to February 1748 in Württemberg. He is placed as Valentine Weibel's father. The link is uncertain: FamilySearch attaches two conflicting parent sets, and those parents are not imported.",
-      "headline": "Uncertain Weibel grandfather, with two conflicting parent sets",
-      "story": "Johann Jacob Wiebel lived from 1685 to February 1748 in Württemberg. He is placed as Valentine Weibel's father. The link is uncertain: FamilySearch attaches two conflicting parent sets, and those parents are not imported.",
+      "bio": "Johann Jacob Wiebel lived from 1685 to February 1748 in Württemberg. He is placed as Valentine Weibel's father. The link is uncertain: FamilySearch attaches two conflicting parent sets, and those parents are not imported. The attached 1761 marriage is misattached from a younger generation, since he died in 1748, and no primary record links him to Valentine Weibel.",
+      "headline": "Uncertain Weibel grandfather, with conflicting parent sets and a misattached 1761 marriage",
+      "story": "Johann Jacob Wiebel lived from 1685 to February 1748 in Württemberg. He is placed as Valentine Weibel's father. The link is uncertain: FamilySearch attaches two conflicting parent sets, and those parents are not imported. The attached 1761 marriage is misattached from a younger generation, since he died in 1748, and no primary record links him to Valentine Weibel.",
       "newFacts": [
         {
           "fact": "FamilySearch profile GCG8-4XN is the Wave 3 index for Johann Jacob Wiebel.",
           "source": "FamilySearch GCG8-4XN",
           "url": "https://www.familysearch.org/tree/person/details/GCG8-4XN",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Uncertain: Attached 1761 marriage is misattached from a younger generation (d. 1748); competing parent sets and no primary record links Valentine Weibel.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": null,
+          "certainty": "secondary"
         }
       ],
-      "remainingMystery": "Which parent set, if either, belongs to Johann Jacob Wiebel remains unresolved.",
+      "remainingMystery": "Which parent set, if either, belongs to Johann Jacob Wiebel remains unresolved. The attached 1761 marriage is misattached from a younger generation, and no primary record links him to Valentine Weibel.",
       "lifeEvents": [
         {
           "date": "1685",
@@ -12261,8 +12282,8 @@
         "src-fs-gcg8-4xn"
       ],
       "artifactIds": [],
-      "notes": "Uncertain: two conflicting parent sets are attached on FamilySearch; European parents are not imported. Occupies Ahnentafel 1028, 1292, 1668, 2460, 2508, 2732 because of pedigree collapse.",
-      "confidenceNote": "Uncertain: two conflicting parent sets are attached on FamilySearch; European parents are not imported."
+      "notes": "Uncertain: Attached 1761 marriage is misattached from a younger generation (d. 1748); competing parent sets and no primary record links Valentine Weibel. Occupies Ahnentafel 1028, 1292, 1668, 2460, 2508, 2732 because of pedigree collapse.",
+      "confidenceNote": "Uncertain: Attached 1761 marriage is misattached from a younger generation (d. 1748); competing parent sets and no primary record links Valentine Weibel."
     },
     {
       "id": "p-anna-kheen",
@@ -12289,18 +12310,24 @@
       "branch": "both",
       "confidence": "probable",
       "living": false,
-      "bio": "Anna Catharina Kheen was born in 1695 in Switzerland. She is placed as Johann Jacob Wiebel's wife and Valentine Weibel's mother. The link is probable.",
-      "headline": "Probable Swiss mother of Valentine Weibel",
-      "story": "Anna Catharina Kheen was born in 1695 in Switzerland. She is placed as Johann Jacob Wiebel's wife and Valentine Weibel's mother. The link is probable.",
+      "bio": "Anna Catharina Kheen was born in 1695 in Switzerland. She is placed as Johann Jacob Wiebel's wife and Valentine Weibel's mother. The attached 1761 German marriage is misattached from a younger generation and is impossible for a woman born in 1695 whose supposed son was born in 1720. No primary record links her to Valentine Weibel. The link remains probable.",
+      "headline": "Probable Swiss mother of Valentine Weibel, with a misattached 1761 marriage",
+      "story": "Anna Catharina Kheen was born in 1695 in Switzerland. She is placed as Johann Jacob Wiebel's wife and Valentine Weibel's mother. The attached 1761 German marriage is misattached from a younger generation and is impossible for a woman born in 1695 whose supposed son was born in 1720. No primary record links her to Valentine Weibel. The link remains probable.",
       "newFacts": [
         {
           "fact": "FamilySearch profile LHFC-TLZ is the Wave 3 index for Anna Catharina Kheen.",
           "source": "FamilySearch LHFC-TLZ",
           "url": "https://www.familysearch.org/tree/person/details/LHFC-TLZ",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: Attached 1761 German marriage is misattached from a younger generation (impossible for b. 1695 / son b. 1720); no primary record links Valentine Weibel.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": null,
+          "certainty": "secondary"
         }
       ],
-      "remainingMystery": null,
+      "remainingMystery": "The 1761 German marriage attached to Anna Catharina Kheen belongs to a younger generation, and no primary record links her to Valentine Weibel.",
       "lifeEvents": [
         {
           "date": "1695",
@@ -12317,8 +12344,8 @@
         "src-fs-lhfc-tlz"
       ],
       "artifactIds": [],
-      "notes": "Probable: attached as Valentine Weibel's mother. Occupies Ahnentafel 1029, 1293, 1669, 2461, 2509, 2733 because of pedigree collapse.",
-      "confidenceNote": "Probable: attached as Valentine Weibel's mother."
+      "notes": "Probable: Attached 1761 German marriage is misattached from a younger generation (impossible for b. 1695 / son b. 1720); no primary record links Valentine Weibel. Occupies Ahnentafel 1029, 1293, 1669, 2461, 2509, 2733 because of pedigree collapse.",
+      "confidenceNote": "Probable: Attached 1761 German marriage is misattached from a younger generation (impossible for b. 1695 / son b. 1720); no primary record links Valentine Weibel."
     },
     {
       "id": "p-jacob-egg",
@@ -12491,18 +12518,24 @@
       "branch": "both",
       "confidence": "probable",
       "living": false,
-      "bio": "Anna Maria Margaret Kilcher lived about 1700 to about 1740. She is placed as Jacob Egg's wife and the mother of the children baptized in Solothurn between 1718 and 1736. Her death about 1740 in Switzerland is inferred: Bean (1884) called Jacob \"perhaps a widower,\" and no wife is named in his 1748 Pennsylvania will. The link remains probable.",
-      "headline": "Probable wife of gunmaker Jacob Egg, likely dead in Switzerland before 1746",
-      "story": "Anna Maria Margaret Kilcher lived about 1700 to about 1740. She is placed as Jacob Egg's wife and the mother of the children baptized in Solothurn between 1718 and 1736. Her death about 1740 in Switzerland is inferred: Bean (1884) called Jacob \"perhaps a widower,\" and no wife is named in his 1748 Pennsylvania will. The link remains probable.",
+      "bio": "Anna Maria Margaret Kilcher lived about 1700 to about 1740. Oberbuchsiten Swiss baptisms prove her marriage to Jacobus Egg. She is placed as Jacob Egg's wife and the mother of the children baptized in Solothurn between 1718 and 1736. Her death about 1740 in Switzerland is inferred: Bean (1884) called Jacob \"perhaps a widower,\" and no wife is named in his 1748 Pennsylvania will. The link remains probable: Anna Maria Eck's 4 February 1727 baptism names the mother as Anna Studer, not Kilcher, and Johannes Eck's link is unproven.",
+      "headline": "Probable wife of gunmaker Jacob Egg; 1727 baptism names Anna Studer",
+      "story": "Anna Maria Margaret Kilcher lived about 1700 to about 1740. Oberbuchsiten Swiss baptisms prove her marriage to Jacobus Egg. She is placed as Jacob Egg's wife and the mother of the children baptized in Solothurn between 1718 and 1736. Her death about 1740 in Switzerland is inferred: Bean (1884) called Jacob \"perhaps a widower,\" and no wife is named in his 1748 Pennsylvania will. The link remains probable: Anna Maria Eck's 4 February 1727 baptism names the mother as Anna Studer, not Kilcher, and Johannes Eck's link is unproven.",
       "newFacts": [
         {
           "fact": "FamilySearch profile LH2Q-2HJ is the Wave 3 index for Anna Maria Margaret Kilcher.",
           "source": "FamilySearch LH2Q-2HJ",
           "url": "https://www.familysearch.org/tree/person/details/LH2Q-2HJ",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: Oberbuchsiten Swiss baptisms prove marriage to Jacobus Egg, but Anna Maria Eck's 4 Feb 1727 baptism (1:1:6F8S-CNPX) names mother Anna Studer, not Kilcher, and Johannes Eck's link is unproven.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6F8S-CTP3",
+          "certainty": "primary"
         }
       ],
-      "remainingMystery": "No Swiss burial record for Anna Maria Margaret Kilcher has been pulled. Her death about 1740 is inferred from Bean (1884) and from Jacob Egg's 1748 will, which names children but no wife.",
+      "remainingMystery": "Anna Maria Eck's 4 February 1727 Oberbuchsiten baptism names mother Anna Studer, not Kilcher, and Johannes Eck's link to Kilcher is unproven. No Swiss burial record for Anna Maria Margaret Kilcher has been pulled. Her death about 1740 is inferred from Bean (1884) and from Jacob Egg's 1748 will, which names children but no wife.",
       "lifeEvents": [
         {
           "date": "about 1700",
@@ -12528,11 +12561,12 @@
       "sourceIds": [
         "src-fs-lh2q-2hj",
         "src-bean-1884-eck",
-        "src-wikitree-eck-161"
+        "src-wikitree-eck-161",
+        "src-fs-ark-6f8s-ctp3"
       ],
       "artifactIds": [],
-      "notes": "Probable: attached as Jacob Egg's wife. Death about 1740 inferred from Bean (1884) and the 1748 will. Occupies Ahnentafel 1031, 1295, 1671, 2463, 2511, 2735, 3353 because of pedigree collapse.",
-      "confidenceNote": "Probable: attached as Jacob Egg's wife. Death about 1740 in Switzerland is inferred from Bean (1884) calling Jacob perhaps a widower and from the absence of a wife in the 1748 will."
+      "notes": "Probable: Oberbuchsiten Swiss baptisms prove marriage to Jacobus Egg, but Anna Maria Eck's 4 Feb 1727 baptism (1:1:6F8S-CNPX) names mother Anna Studer, not Kilcher, and Johannes Eck's link is unproven. Occupies Ahnentafel 1031, 1295, 1671, 2463, 2511, 2735, 3353 because of pedigree collapse.",
+      "confidenceNote": "Probable: Oberbuchsiten Swiss baptisms prove marriage to Jacobus Egg, but Anna Maria Eck's 4 Feb 1727 baptism (1:1:6F8S-CNPX) names mother Anna Studer, not Kilcher, and Johannes Eck's link is unproven."
     },
     {
       "id": "p-michael-hartman-iii",
@@ -14323,14 +14357,20 @@
       "branch": "both",
       "confidence": "probable",
       "living": false,
-      "bio": "Johann Adam Arnold lived from 1680 to September 3, 1762, at Langenleiten in Bavaria. He is placed as the father of Johannas Arnold, with Eva Walter as the mother. FamilySearch attaches no sources and shows three competing Generation 10 couples, so this chronicle stops here.",
+      "bio": "Johann Adam Arnold lived from 1680 to September 3, 1762, at Langenleiten in Bavaria. He is placed as the father of Johannas Arnold, with Eva Walter as the mother. FamilySearch attaches no sources and shows three competing Generation 10 couples, so this chronicle stops here. FamilySearch still attaches no sources, and competing parent sets plus low data quality keep the link probable.",
       "headline": "Probable Bavarian Arnold, stopped here because three Gen 10 couples compete",
-      "story": "Johann Adam Arnold lived from 1680 to September 3, 1762, at Langenleiten in Bavaria. He is placed as the father of Johannas Arnold, with Eva Walter as the mother. FamilySearch attaches no sources and shows three competing Generation 10 couples, so this chronicle stops here.",
+      "story": "Johann Adam Arnold lived from 1680 to September 3, 1762, at Langenleiten in Bavaria. He is placed as the father of Johannas Arnold, with Eva Walter as the mother. FamilySearch attaches no sources and shows three competing Generation 10 couples, so this chronicle stops here. FamilySearch still attaches no sources, and competing parent sets plus low data quality keep the link probable.",
       "newFacts": [
         {
           "fact": "FamilySearch profile 2DXR-LV5 is the Wave 4 index for Johann Adam Arnold.",
           "source": "FamilySearch 2DXR-LV5",
           "url": "https://www.familysearch.org/tree/person/details/2DXR-LV5",
+          "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: 0 sources attached on FamilySearch; competing parent sets and low data quality.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": null,
           "certainty": "secondary"
         }
       ],
@@ -14361,8 +14401,8 @@
         "src-fs-2dxr-lv5"
       ],
       "artifactIds": [],
-      "notes": "Probable: 0 sources and 3 competing Generation 10 couples; the line stops at this generation. Occupies Ahnentafel 640, 656, 920, 1224, 1232, 1248, 1272, 1360 because of pedigree collapse.",
-      "confidenceNote": "Probable: 0 sources and 3 competing Generation 10 couples; the line stops at this generation."
+      "notes": "Probable: 0 sources attached on FamilySearch; competing parent sets and low data quality. Occupies Ahnentafel 640, 656, 920, 1224, 1232, 1248, 1272, 1360 because of pedigree collapse.",
+      "confidenceNote": "Probable: 0 sources attached on FamilySearch; competing parent sets and low data quality."
     },
     {
       "id": "p-eva-walter",
@@ -14391,14 +14431,20 @@
       "branch": "both",
       "confidence": "probable",
       "living": false,
-      "bio": "Eva Walter was born in 1685 and is placed as Johann Adam Arnold's wife. The same zero-source, competing-couple warning applies.",
+      "bio": "Eva Walter was born in 1685 and is placed as Johann Adam Arnold's wife. The same zero-source, competing-couple warning applies. FamilySearch still attaches no sources, and a contributor note questions whether the profile should be deleted.",
       "headline": "Probable Walter wife of Johann Adam Arnold",
-      "story": "Eva Walter was born in 1685 and is placed as Johann Adam Arnold's wife. The same zero-source, competing-couple warning applies.",
+      "story": "Eva Walter was born in 1685 and is placed as Johann Adam Arnold's wife. The same zero-source, competing-couple warning applies. FamilySearch still attaches no sources, and a contributor note questions whether the profile should be deleted.",
       "newFacts": [
         {
           "fact": "FamilySearch profile L4B7-RTR is the Wave 4 index for Eva Walter.",
           "source": "FamilySearch L4B7-RTR",
           "url": "https://www.familysearch.org/tree/person/details/L4B7-RTR",
+          "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: 0 sources attached on FamilySearch; contributor note questions whether profile should be deleted.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": null,
           "certainty": "secondary"
         }
       ],
@@ -14419,8 +14465,8 @@
         "src-fs-l4b7-rtr"
       ],
       "artifactIds": [],
-      "notes": "Probable: 0 sources; competing Arnold parent sets on FamilySearch. Occupies Ahnentafel 641, 657, 921, 1225, 1233, 1249, 1273, 1361 because of pedigree collapse.",
-      "confidenceNote": "Probable: 0 sources; competing Arnold parent sets on FamilySearch."
+      "notes": "Probable: 0 sources attached on FamilySearch; contributor note questions whether profile should be deleted. Occupies Ahnentafel 641, 657, 921, 1225, 1233, 1249, 1273, 1361 because of pedigree collapse.",
+      "confidenceNote": "Probable: 0 sources attached on FamilySearch; contributor note questions whether profile should be deleted."
     },
     {
       "id": "p-philip-seifert",
@@ -15628,17 +15674,23 @@
         "p-eunice-west"
       ],
       "branch": "paternal",
-      "confidence": "probable",
+      "confidence": "verified",
       "living": false,
-      "bio": "Joseph Robinson lived from 1743 to 1770. He and Eunice West are placed as Mary Robinson's parents. The link is probable.",
-      "headline": "Probable Robinson father of Mary Robinson",
-      "story": "Joseph Robinson lived from 1743 to 1770. He and Eunice West are placed as Mary Robinson's parents. The link is probable.",
+      "bio": "Joseph Robinson lived from 1743 to 1770. He was baptized on 25 March 1744. He married Eunice West on 3 September 1766 in Monmouth County, New Jersey. The 18 October 1767 Tennent/Freehold baptism of daughter Mary and his 1770 will naming wife Eunice and daughter Mary verify him as Mary Robinson's father.",
+      "headline": "Verified Robinson father of Mary Robinson",
+      "story": "Joseph Robinson lived from 1743 to 1770. He was baptized on 25 March 1744. He married Eunice West on 3 September 1766 in Monmouth County, New Jersey. The 18 October 1767 Tennent/Freehold baptism of daughter Mary and his 1770 will naming wife Eunice and daughter Mary verify him as Mary Robinson's father.",
       "newFacts": [
         {
           "fact": "FamilySearch profile LZND-QGG is the Wave 4 index for Joseph Robinson.",
           "source": "FamilySearch LZND-QGG",
           "url": "https://www.familysearch.org/tree/person/details/LZND-QGG",
           "certainty": "secondary"
+        },
+        {
+          "fact": "18 Oct 1767 Tennent/Freehold baptism of daughter Mary, 1770 will naming wife Eunice and daughter Mary, and 25 Mar 1744 own baptism.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:V5FT-G6P",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -15662,14 +15714,46 @@
           "sourceIds": [
             "src-fs-lznd-qgg"
           ]
+        },
+        {
+          "date": "25 March 1744",
+          "year": 1744,
+          "place": null,
+          "title": "Baptism",
+          "description": "Baptized 25 March 1744.",
+          "sourceIds": [
+            "src-fs-ark-v5ft-59l"
+          ]
+        },
+        {
+          "date": "18 October 1767",
+          "year": 1767,
+          "place": "Tennent / Freehold, New Jersey",
+          "title": "Baptism of daughter Mary",
+          "description": "Tennent/Freehold baptism of daughter Mary.",
+          "sourceIds": [
+            "src-fs-ark-v5ft-g6p"
+          ]
+        },
+        {
+          "date": "1770",
+          "year": 1770,
+          "place": "New Jersey",
+          "title": "Will",
+          "description": "Will names wife Eunice and daughter Mary.",
+          "sourceIds": [
+            "src-fs-ark-v5ft-g6p"
+          ]
         }
       ],
       "sourceIds": [
-        "src-fs-lznd-qgg"
+        "src-fs-lznd-qgg",
+        "src-fs-ark-v5ft-g6p",
+        "src-fs-ark-v5ft-59l"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Robinson link above Mary Robinson.",
-      "confidenceNote": "Probable: Generation 10 Robinson link above Mary Robinson."
+      "notes": null,
+      "confidenceNote": null
     },
     {
       "id": "p-eunice-west",
@@ -15689,27 +15773,56 @@
         "p-joseph-robinson"
       ],
       "branch": "paternal",
-      "confidence": "probable",
+      "confidence": "verified",
       "living": false,
-      "bio": "Eunice West is placed as Joseph Robinson's wife and Mary Robinson's mother. The link is probable.",
-      "headline": "Probable West mother of Mary Robinson",
-      "story": "Eunice West is placed as Joseph Robinson's wife and Mary Robinson's mother. The link is probable.",
+      "bio": "Eunice West married Joseph Robinson on 3 September 1766 in Monmouth County, New Jersey. The 18 October 1767 Tennent/Freehold baptism of their daughter Mary, and Joseph's 1770 will naming wife Eunice and daughter Mary, verify her as Joseph Robinson's wife and Mary Robinson's mother.",
+      "headline": "Verified West wife of Joseph Robinson and mother of Mary",
+      "story": "Eunice West married Joseph Robinson on 3 September 1766 in Monmouth County, New Jersey. The 18 October 1767 Tennent/Freehold baptism of their daughter Mary, and Joseph's 1770 will naming wife Eunice and daughter Mary, verify her as Joseph Robinson's wife and Mary Robinson's mother.",
       "newFacts": [
         {
           "fact": "FamilySearch profile L4JV-1G9 is the Wave 4 index for Eunice West.",
           "source": "FamilySearch L4JV-1G9",
           "url": "https://www.familysearch.org/tree/person/details/L4JV-1G9",
           "certainty": "secondary"
+        },
+        {
+          "fact": "3 Sep 1766 Monmouth NJ marriage to Joseph Robinson, 18 Oct 1767 Tennent/Freehold baptism of Mary, and Joseph's 1770 will naming wife Eunice and daughter Mary.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VKMZ-ZBZ",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
-      "lifeEvents": [],
+      "lifeEvents": [
+        {
+          "date": "3 September 1766",
+          "year": 1766,
+          "place": "Monmouth County, New Jersey",
+          "title": "Marriage",
+          "description": "Married Joseph Robinson in Monmouth County, New Jersey.",
+          "sourceIds": [
+            "src-fs-ark-vkmz-zbz"
+          ]
+        },
+        {
+          "date": "18 October 1767",
+          "year": 1767,
+          "place": "Tennent / Freehold, New Jersey",
+          "title": "Baptism of daughter Mary",
+          "description": "Tennent/Freehold baptism of daughter Mary.",
+          "sourceIds": [
+            "src-fs-ark-v5ft-q68"
+          ]
+        }
+      ],
       "sourceIds": [
-        "src-fs-l4jv-1g9"
+        "src-fs-l4jv-1g9",
+        "src-fs-ark-vkmz-zbz",
+        "src-fs-ark-v5ft-q68"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 West link.",
-      "confidenceNote": "Probable: Generation 10 West link."
+      "notes": null,
+      "confidenceNote": null
     },
     {
       "id": "p-daniel-throckmorton-1773",
@@ -16337,15 +16450,21 @@
       "branch": "paternal",
       "confidence": "probable",
       "living": false,
-      "bio": "Thomas Durbin lived from 1651 to 1699 in Maryland. He is placed as Samuel Durbin's father. The seventeenth-century link is probable.",
+      "bio": "Thomas Durbin lived from 1651 to 1699 in Maryland. He is placed as Samuel Durbin's father. The seventeenth-century link is probable. There is no proof that the 1651 Westminster baptism matches the Maryland Thomas Durbin who died in 1699, and no primary record links son Samuel Durbin, born 1698.",
       "headline": "Probable seventeenth-century Maryland Durbin",
-      "story": "Thomas Durbin lived from 1651 to 1699 in Maryland. He is placed as Samuel Durbin's father. The seventeenth-century link is probable.",
+      "story": "Thomas Durbin lived from 1651 to 1699 in Maryland. He is placed as Samuel Durbin's father. The seventeenth-century link is probable. There is no proof that the 1651 Westminster baptism matches the Maryland Thomas Durbin who died in 1699, and no primary record links son Samuel Durbin, born 1698.",
       "newFacts": [
         {
           "fact": "FamilySearch profile LRCW-P92 is the Wave 4 index for Thomas Durbin.",
           "source": "FamilySearch LRCW-P92",
           "url": "https://www.familysearch.org/tree/person/details/LRCW-P92",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: No proof the 1651 Westminster baptism matches the Maryland Thomas Durbin (d. 1699), and no primary record links son Samuel Durbin (b. 1698).",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:J791-84D",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -16372,11 +16491,12 @@
         }
       ],
       "sourceIds": [
-        "src-fs-lrcw-p92"
+        "src-fs-lrcw-p92",
+        "src-fs-ark-j791-84d"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 11 Maryland Durbin link.",
-      "confidenceNote": "Probable: Generation 11 Maryland Durbin link."
+      "notes": "Probable: No proof the 1651 Westminster baptism matches the Maryland Thomas Durbin (d. 1699), and no primary record links son Samuel Durbin (b. 1698).",
+      "confidenceNote": "Probable: No proof the 1651 Westminster baptism matches the Maryland Thomas Durbin (d. 1699), and no primary record links son Samuel Durbin (b. 1698)."
     },
     {
       "id": "p-daniel-day",
@@ -16774,18 +16894,24 @@
       "branch": "paternal",
       "confidence": "probable",
       "living": false,
-      "bio": "Jonas Sutton Sr. lived from 1721 to 1797. He married Elizabeth Runyon in 1764 at Piscataway, New Jersey, and is placed as Joshua Sutton's father. The link is probable.",
-      "headline": "Probable Sutton grandfather, married at Piscataway",
-      "story": "Jonas Sutton Sr. lived from 1721 to 1797. He married Elizabeth Runyon in 1764 at Piscataway, New Jersey, and is placed as Joshua Sutton's father. The link is probable.",
+      "bio": "Jonas Sutton Sr. lived from 1721 to 1797. He married Elizabeth Runyon on 22 September 1764 at Piscataway, New Jersey. His 1797 will names sons Amos, Jonathan, Jonas, and Nathan, and a grandson Joshua, the son of son Jonas. The tree still places him as Joshua Sutton's father, but Joshua is listed as born in 1760, before the 1764 marriage, and the will names Joshua only as a grandson. The parent-child link remains probable.",
+      "headline": "Probable Sutton grandfather; 1797 will names Joshua only as a grandson",
+      "story": "Jonas Sutton Sr. lived from 1721 to 1797. He married Elizabeth Runyon on 22 September 1764 at Piscataway, New Jersey. His 1797 will names sons Amos, Jonathan, Jonas, and Nathan, and a grandson Joshua, the son of son Jonas. The tree still places him as Joshua Sutton's father, but Joshua is listed as born in 1760, before the 1764 marriage, and the will names Joshua only as a grandson. The parent-child link remains probable.",
       "newFacts": [
         {
           "fact": "FamilySearch profile LHFN-F5P is the Wave 4 index for Jonas Sutton Sr..",
           "source": "FamilySearch LHFN-F5P",
           "url": "https://www.familysearch.org/tree/person/details/LHFN-F5P",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: 1797 NJ will names sons Amos, Jonathan, Jonas, Nathan and grandson Joshua (son of son Jonas), not a son Joshua (who is listed as born 1760 before 1764 marriage).",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VKMZ-2J8",
+          "certainty": "primary"
         }
       ],
-      "remainingMystery": null,
+      "remainingMystery": "Jonas Sutton Sr.'s 1797 will names Joshua as a grandson, son of son Jonas, while this tree still places Joshua as Jonas Sr.'s son.",
       "lifeEvents": [
         {
           "date": "1721",
@@ -16809,11 +16935,12 @@
         }
       ],
       "sourceIds": [
-        "src-fs-lhfn-f5p"
+        "src-fs-lhfn-f5p",
+        "src-fs-ark-vkmz-2j8"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Sutton link.",
-      "confidenceNote": "Probable: Generation 10 Sutton link."
+      "notes": "Probable: 1797 NJ will names sons Amos, Jonathan, Jonas, Nathan and grandson Joshua (son of son Jonas), not a son Joshua (who is listed as born 1760 before 1764 marriage).",
+      "confidenceNote": "Probable: 1797 NJ will names sons Amos, Jonathan, Jonas, Nathan and grandson Joshua (son of son Jonas), not a son Joshua (who is listed as born 1760 before 1764 marriage)."
     },
     {
       "id": "p-elizabeth-runyon",
@@ -16835,15 +16962,21 @@
       "branch": "paternal",
       "confidence": "probable",
       "living": false,
-      "bio": "Elizabeth Runyon lived from 1723 to 1797. She married Jonas Sutton Sr. in 1764 at Piscataway. The link is probable.",
-      "headline": "Probable Runyon wife of Jonas Sutton Sr.",
-      "story": "Elizabeth Runyon lived from 1723 to 1797. She married Jonas Sutton Sr. in 1764 at Piscataway. The link is probable.",
+      "bio": "Elizabeth Runyon lived from 1723 to 1797. She married Jonas Sutton Sr. on 22 September 1764 in New Jersey. The marriage is proven, but Jonas's 1797 will names Joshua only as a grandson, the son of son Jonas, not as their son. The parent-child link to Joshua Sutton remains probable.",
+      "headline": "Probable Runyon wife of Jonas Sutton Sr., with Joshua named only as a grandson",
+      "story": "Elizabeth Runyon lived from 1723 to 1797. She married Jonas Sutton Sr. on 22 September 1764 in New Jersey. The marriage is proven, but Jonas's 1797 will names Joshua only as a grandson, the son of son Jonas, not as their son. The parent-child link to Joshua Sutton remains probable.",
       "newFacts": [
         {
           "fact": "FamilySearch profile 9JBG-S5S is the Wave 4 index for Elizabeth Runyon.",
           "source": "FamilySearch 9JBG-S5S",
           "url": "https://www.familysearch.org/tree/person/details/9JBG-S5S",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: 22 Sep 1764 NJ marriage to Jonas Sutton proven, but Jonas 1797 will names Joshua only as grandson (son of son Jonas), not son.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VKMZ-2J8",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -16870,11 +17003,12 @@
         }
       ],
       "sourceIds": [
-        "src-fs-9jbg-s5s"
+        "src-fs-9jbg-s5s",
+        "src-fs-ark-vkmz-2j8"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Sutton mother.",
-      "confidenceNote": "Probable: Generation 10 Sutton mother."
+      "notes": "Probable: 22 Sep 1764 NJ marriage to Jonas Sutton proven, but Jonas 1797 will names Joshua only as grandson (son of son Jonas), not son.",
+      "confidenceNote": "Probable: 22 Sep 1764 NJ marriage to Jonas Sutton proven, but Jonas 1797 will names Joshua only as grandson (son of son Jonas), not son."
     },
     {
       "id": "p-johann-wilhelm-falk",
@@ -17003,17 +17137,23 @@
         "p-anna-katharina-ruck"
       ],
       "branch": "maternal",
-      "confidence": "probable",
+      "confidence": "verified",
       "living": false,
-      "bio": "Johann Adam Falk lived from 1728 to 1769. He married Anna Katharina Rück in 1750 at Izmény, Tolna, and is placed as Johann Wilhelm Falk's father. The link is probable.",
-      "headline": "Probable 1728 Falk of the Tolna villages",
-      "story": "Johann Adam Falk lived from 1728 to 1769. He married Anna Katharina Rück in 1750 at Izmény, Tolna, and is placed as Johann Wilhelm Falk's father. The link is probable.",
+      "bio": "Johann Adam Falk lived from 1728 to 1769. He married Anna Katharina Rück in 1750 at Izmény, Tolna. The 1752 Bikal, Baranya Catholic baptism of their son Joannes Vilhelmus names the father as Joannes Adamus Falk.",
+      "headline": "Verified 1728 Falk of the Tolna villages",
+      "story": "Johann Adam Falk lived from 1728 to 1769. He married Anna Katharina Rück in 1750 at Izmény, Tolna. The 1752 Bikal, Baranya Catholic baptism of their son Joannes Vilhelmus names the father as Joannes Adamus Falk.",
       "newFacts": [
         {
           "fact": "FamilySearch profile MD3L-5RB is the Wave 4 index for Johann Adam Falk.",
           "source": "FamilySearch MD3L-5RB",
           "url": "https://www.familysearch.org/tree/person/details/MD3L-5RB",
           "certainty": "secondary"
+        },
+        {
+          "fact": "1752 Bikal, Baranya Catholic baptism of son Joannes Vilhelmus names father Joannes Adamus Falk.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:XCKP-V58",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -17037,14 +17177,25 @@
           "sourceIds": [
             "src-fs-md3l-5rb"
           ]
+        },
+        {
+          "date": "1752",
+          "year": 1752,
+          "place": "Bikal, Baranya, Hungary",
+          "title": "Baptism of son Joannes Vilhelmus",
+          "description": "Catholic baptism of Joannes Vilhelmus Falk names father Joannes Adamus Falk.",
+          "sourceIds": [
+            "src-fs-ark-xckp-v58"
+          ]
         }
       ],
       "sourceIds": [
-        "src-fs-md3l-5rb"
+        "src-fs-md3l-5rb",
+        "src-fs-ark-xckp-v58"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Falk link.",
-      "confidenceNote": "Probable: Generation 10 Falk link."
+      "notes": null,
+      "confidenceNote": null
     },
     {
       "id": "p-anna-katharina-ruck",
@@ -17064,17 +17215,23 @@
         "p-johann-adam-falk"
       ],
       "branch": "maternal",
-      "confidence": "probable",
+      "confidence": "verified",
       "living": false,
-      "bio": "Anna Katharina Rück lived from 1734 to 1770. She married Johann Adam Falk in 1750 at Izmény. The link is probable.",
-      "headline": "Probable Rück wife of Johann Adam Falk",
-      "story": "Anna Katharina Rück lived from 1734 to 1770. She married Johann Adam Falk in 1750 at Izmény. The link is probable.",
+      "bio": "Anna Katharina Rück lived from 1734 to 1770. She married Johann Adam Falk in 1750 at Izmény. The 1752 Bikal, Baranya Catholic baptism of Joannes Vilhelmus Falk names the father as Falk Joannes Adamus and the mother as Anna Catharina. The maiden surname Rück comes from the tree and family records.",
+      "headline": "Verified Rück wife of Johann Adam Falk",
+      "story": "Anna Katharina Rück lived from 1734 to 1770. She married Johann Adam Falk in 1750 at Izmény. The 1752 Bikal, Baranya Catholic baptism of Joannes Vilhelmus Falk names the father as Falk Joannes Adamus and the mother as Anna Catharina. The maiden surname Rück comes from the tree and family records.",
       "newFacts": [
         {
           "fact": "FamilySearch profile MD3L-5BS is the Wave 4 index for Anna Katharina Rück.",
           "source": "FamilySearch MD3L-5BS",
           "url": "https://www.familysearch.org/tree/person/details/MD3L-5BS",
           "certainty": "secondary"
+        },
+        {
+          "fact": "1752 Bikal, Baranya Catholic baptism of Joannes Vilhelmus Falk names father Falk Joannes Adamus and mother Anna Catharina; maiden surname Rück from tree and family records.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:XCKP-V5D",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -17098,14 +17255,25 @@
           "sourceIds": [
             "src-fs-md3l-5bs"
           ]
+        },
+        {
+          "date": "1752",
+          "year": 1752,
+          "place": "Bikal, Baranya, Hungary",
+          "title": "Baptism of son Joannes Vilhelmus",
+          "description": "Catholic baptism of Joannes Vilhelmus Falk names mother Anna Catharina.",
+          "sourceIds": [
+            "src-fs-ark-xckp-v5d"
+          ]
         }
       ],
       "sourceIds": [
-        "src-fs-md3l-5bs"
+        "src-fs-md3l-5bs",
+        "src-fs-ark-xckp-v5d"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Falk mother.",
-      "confidenceNote": "Probable: Generation 10 Falk mother."
+      "notes": null,
+      "confidenceNote": null
     },
     {
       "id": "p-georgius-bachstatter",
@@ -17252,17 +17420,23 @@
         "p-hellena-rehberger"
       ],
       "branch": "maternal",
-      "confidence": "probable",
+      "confidence": "verified",
       "living": false,
-      "bio": "Jacobus Bachstätter lived from 1722 to 1784. He married Hellena Rehberger in 1759 at Olaszfalu and is placed as Georgius Bachstätter's father. The link is probable.",
-      "headline": "Probable 1722 Bachstätter of Olaszfalu",
-      "story": "Jacobus Bachstätter lived from 1722 to 1784. He married Hellena Rehberger in 1759 at Olaszfalu and is placed as Georgius Bachstätter's father. The link is probable.",
+      "bio": "Jacobus Bachstätter lived from 1722 to 1784. He married Hellena Rehberger on 8 January 1759 at Olaszfalu. The 1762 Olaszfalu Catholic baptism of their son Georgius names him as Jacobus Pachstetter and verifies both his identity and the parent-child link.",
+      "headline": "Verified 1722 Bachstätter of Olaszfalu",
+      "story": "Jacobus Bachstätter lived from 1722 to 1784. He married Hellena Rehberger on 8 January 1759 at Olaszfalu. The 1762 Olaszfalu Catholic baptism of their son Georgius names him as Jacobus Pachstetter and verifies both his identity and the parent-child link.",
       "newFacts": [
         {
           "fact": "FamilySearch profile GC6Y-3X9 is the Wave 4 index for Jacobus Bachstätter.",
           "source": "FamilySearch GC6Y-3X9",
           "url": "https://www.familysearch.org/tree/person/details/GC6Y-3X9",
           "certainty": "secondary"
+        },
+        {
+          "fact": "1762 Olaszfalu Catholic baptism of son Georgius and 1759 marriage verify identity and parent-child link.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:XC1G-7P3",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -17286,14 +17460,36 @@
           "sourceIds": [
             "src-fs-gc6y-3x9"
           ]
+        },
+        {
+          "date": "8 January 1759",
+          "year": 1759,
+          "place": "Olaszfalu, Veszprém, Hungary",
+          "title": "Marriage",
+          "description": "Married Hellena Rehberger at Olaszfalu.",
+          "sourceIds": [
+            "src-fs-ark-6n3c-jv8b"
+          ]
+        },
+        {
+          "date": "1762",
+          "year": 1762,
+          "place": "Olaszfalu, Veszprém, Hungary",
+          "title": "Baptism of son Georgius",
+          "description": "Catholic baptism of son Georgius names father Jacobus Pachstetter.",
+          "sourceIds": [
+            "src-fs-ark-xc1g-7p3"
+          ]
         }
       ],
       "sourceIds": [
-        "src-fs-gc6y-3x9"
+        "src-fs-gc6y-3x9",
+        "src-fs-ark-xc1g-7p3",
+        "src-fs-ark-6n3c-jv8b"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Bachstätter link.",
-      "confidenceNote": "Probable: Generation 10 Bachstätter link."
+      "notes": null,
+      "confidenceNote": null
     },
     {
       "id": "p-hellena-rehberger",
@@ -17313,17 +17509,23 @@
         "p-jacobus-bachstatter"
       ],
       "branch": "maternal",
-      "confidence": "probable",
+      "confidence": "verified",
       "living": false,
-      "bio": "Hellena Rehberger was born in 1741. She married Jacobus Bachstätter in 1759 at Olaszfalu. The link is probable.",
-      "headline": "Probable Rehberger wife of Jacobus Bachstätter",
-      "story": "Hellena Rehberger was born in 1741. She married Jacobus Bachstätter in 1759 at Olaszfalu. The link is probable.",
+      "bio": "Hellena Rehberger was born in 1741. She married Jacobus Bachstätter on 8 January 1759 at Olaszfalu. The 1762 Olaszfalu, Veszprém Catholic baptism of their son Georgius names the parents as Jacobus Pachstetter and Hellena, and the 1759 marriage backs the surname Rehberger.",
+      "headline": "Verified Rehberger wife of Jacobus Bachstätter",
+      "story": "Hellena Rehberger was born in 1741. She married Jacobus Bachstätter on 8 January 1759 at Olaszfalu. The 1762 Olaszfalu, Veszprém Catholic baptism of their son Georgius names the parents as Jacobus Pachstetter and Hellena, and the 1759 marriage backs the surname Rehberger.",
       "newFacts": [
         {
           "fact": "FamilySearch profile GC6Y-H6B is the Wave 4 index for Hellena Rehberger.",
           "source": "FamilySearch GC6Y-H6B",
           "url": "https://www.familysearch.org/tree/person/details/GC6Y-H6B",
           "certainty": "secondary"
+        },
+        {
+          "fact": "1762 Olaszfalu, Veszprém Catholic baptism of son Georgius names parents Jacobus Pachstetter and Hellena; 8 Jan 1759 marriage backs surname Rehberger.",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:XC1G-7PQ",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -17337,14 +17539,36 @@
           "sourceIds": [
             "src-fs-gc6y-h6b"
           ]
+        },
+        {
+          "date": "8 January 1759",
+          "year": 1759,
+          "place": "Olaszfalu, Veszprém, Hungary",
+          "title": "Marriage",
+          "description": "Married Jacobus Bachstätter at Olaszfalu.",
+          "sourceIds": [
+            "src-fs-ark-6n3c-jv8b"
+          ]
+        },
+        {
+          "date": "1762",
+          "year": 1762,
+          "place": "Olaszfalu, Veszprém, Hungary",
+          "title": "Baptism of son Georgius",
+          "description": "Catholic baptism of son Georgius names parents Jacobus Pachstetter and Hellena.",
+          "sourceIds": [
+            "src-fs-ark-xc1g-7pq"
+          ]
         }
       ],
       "sourceIds": [
-        "src-fs-gc6y-h6b"
+        "src-fs-gc6y-h6b",
+        "src-fs-ark-xc1g-7pq",
+        "src-fs-ark-6n3c-jv8b"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Bachstätter mother.",
-      "confidenceNote": "Probable: Generation 10 Bachstätter mother."
+      "notes": null,
+      "confidenceNote": null
     },
     {
       "id": "p-jacob-schwab-1767",
@@ -17503,15 +17727,21 @@
       "branch": "paternal",
       "confidence": "probable",
       "living": false,
-      "bio": "Jacob Schwab lived from 1710 to 1788. He and Elisabeth Schlosser are placed as parents of the younger Jacob Schwab. The link is probable.",
+      "bio": "Jacob Schwab lived from 1710 to 1788. He and Elisabeth Schlosser are placed as parents of the younger Jacob Schwab. The link is probable. His identity is proven from the 1710 Bennwil baptism, the 1734 marriage, and sibling baptisms, but no primary record names son Jacob Schwab, born 1767.",
       "headline": "Probable elder Jacob Schwab",
-      "story": "Jacob Schwab lived from 1710 to 1788. He and Elisabeth Schlosser are placed as parents of the younger Jacob Schwab. The link is probable.",
+      "story": "Jacob Schwab lived from 1710 to 1788. He and Elisabeth Schlosser are placed as parents of the younger Jacob Schwab. The link is probable. His identity is proven from the 1710 Bennwil baptism, the 1734 marriage, and sibling baptisms, but no primary record names son Jacob Schwab, born 1767.",
       "newFacts": [
         {
           "fact": "FamilySearch profile GFTP-SK7 is the Wave 4 index for Jacob Schwab.",
           "source": "FamilySearch GFTP-SK7",
           "url": "https://www.familysearch.org/tree/person/details/GFTP-SK7",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: Identity proven from 1710 Bennwil baptism, 1734 marriage and sibling baptisms, but no primary record names son Jacob Schwab (b. 1767).",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:HHNT-SSPZ",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -17538,11 +17768,13 @@
         }
       ],
       "sourceIds": [
-        "src-fs-gftp-sk7"
+        "src-fs-gftp-sk7",
+        "src-fs-ark-hhnt-sspz",
+        "src-fs-ark-hh5p-4fn2"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Schwab link.",
-      "confidenceNote": "Probable: Generation 10 Schwab link."
+      "notes": "Probable: Identity proven from 1710 Bennwil baptism, 1734 marriage and sibling baptisms, but no primary record names son Jacob Schwab (b. 1767).",
+      "confidenceNote": "Probable: Identity proven from 1710 Bennwil baptism, 1734 marriage and sibling baptisms, but no primary record names son Jacob Schwab (b. 1767)."
     },
     {
       "id": "p-elisabeth-schlosser",
@@ -17564,15 +17796,21 @@
       "branch": "paternal",
       "confidence": "probable",
       "living": false,
-      "bio": "Elisabeth Schlosser was born in 1726. She is placed as the elder Jacob Schwab's wife. The link is probable.",
+      "bio": "Elisabeth Schlosser was born in 1726. She is placed as the elder Jacob Schwab's wife. The link is probable. FamilySearch attaches only daughter baptisms of Elizabeth and Catharine; no primary record names son Jacob Schwab, born 1767.",
       "headline": "Probable Schlosser wife of the elder Jacob Schwab",
-      "story": "Elisabeth Schlosser was born in 1726. She is placed as the elder Jacob Schwab's wife. The link is probable.",
+      "story": "Elisabeth Schlosser was born in 1726. She is placed as the elder Jacob Schwab's wife. The link is probable. FamilySearch attaches only daughter baptisms of Elizabeth and Catharine; no primary record names son Jacob Schwab, born 1767.",
       "newFacts": [
         {
           "fact": "FamilySearch profile G8YJ-H6K is the Wave 4 index for Elisabeth Schlosser.",
           "source": "FamilySearch G8YJ-H6K",
           "url": "https://www.familysearch.org/tree/person/details/G8YJ-H6K",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: Only daughter baptisms (Elizabeth, Catharine) attached; no primary record names son Jacob Schwab (b. 1767).",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:HHN5-CVT2",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -17589,11 +17827,13 @@
         }
       ],
       "sourceIds": [
-        "src-fs-g8yj-h6k"
+        "src-fs-g8yj-h6k",
+        "src-fs-ark-hhn5-cvt2",
+        "src-fs-ark-hhnt-sst2"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Schwab mother.",
-      "confidenceNote": "Probable: Generation 10 Schwab mother."
+      "notes": "Probable: Only daughter baptisms (Elizabeth, Catharine) attached; no primary record names son Jacob Schwab (b. 1767).",
+      "confidenceNote": "Probable: Only daughter baptisms (Elizabeth, Catharine) attached; no primary record names son Jacob Schwab (b. 1767)."
     },
     {
       "id": "p-johan-peter-wolf",
@@ -17965,15 +18205,21 @@
       "branch": "paternal-arnold",
       "confidence": "probable",
       "living": false,
-      "bio": "Eva Mary Kuhn lived from 1725 to 1798. She married Philip Andreas Schmidt in 1743 at Macungie. The link is probable.",
+      "bio": "Eva Mary Kuhn lived from 1725 to 1798. She married Philip Andreas Schmidt in 1743 at Macungie. The link is probable. The 1743 Goshenhoppen marriage to Philip Schmidt and sibling baptisms of 1744–1745 are proven, but no primary record names son Philip Joseph, born 1747.",
       "headline": "Probable Kuhn wife of Philip Andreas Schmidt",
-      "story": "Eva Mary Kuhn lived from 1725 to 1798. She married Philip Andreas Schmidt in 1743 at Macungie. The link is probable.",
+      "story": "Eva Mary Kuhn lived from 1725 to 1798. She married Philip Andreas Schmidt in 1743 at Macungie. The link is probable. The 1743 Goshenhoppen marriage to Philip Schmidt and sibling baptisms of 1744–1745 are proven, but no primary record names son Philip Joseph, born 1747.",
       "newFacts": [
         {
           "fact": "FamilySearch profile L6PN-ZBQ is the Wave 4 index for Eva Mary Kuhn.",
           "source": "FamilySearch L6PN-ZBQ",
           "url": "https://www.familysearch.org/tree/person/details/L6PN-ZBQ",
           "certainty": "secondary"
+        },
+        {
+          "fact": "Probable: 1743 Goshenhoppen marriage to Philip Schmidt and sibling baptisms (1744-1745) proven, but no primary record names son Philip Joseph (b. 1747).",
+          "source": "FamilySearch primary-source verification pass, Generations 10–11",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-CM7G",
+          "certainty": "primary"
         }
       ],
       "remainingMystery": null,
@@ -18000,11 +18246,13 @@
         }
       ],
       "sourceIds": [
-        "src-fs-l6pn-zbq"
+        "src-fs-l6pn-zbq",
+        "src-fs-ark-6cyx-cm7g",
+        "src-fs-ark-v2fw-35r"
       ],
       "artifactIds": [],
-      "notes": "Probable: Generation 10 Schmidt mother.",
-      "confidenceNote": "Probable: Generation 10 Schmidt mother."
+      "notes": "Probable: 1743 Goshenhoppen marriage to Philip Schmidt and sibling baptisms (1744-1745) proven, but no primary record names son Philip Joseph (b. 1747).",
+      "confidenceNote": "Probable: 1743 Goshenhoppen marriage to Philip Schmidt and sibling baptisms (1744-1745) proven, but no primary record names son Philip Joseph (b. 1747)."
     },
     {
       "id": "p-ursula-zip",
@@ -21913,6 +22161,153 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:XHGX-143",
       "type": "census",
       "citation": "FamilySearch ark:/61903/1:1:XHGX-143. 1741 Baltimore birth & 1820 census confirm identity, but no attached primary record proves father-son link to Stephen Durbin (b. 1780)."
+    },
+    {
+      "id": "src-fs-ark-xc1g-7pq",
+      "title": "FamilySearch ARK XC1G-7PQ: Hellena Rehberger",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XC1G-7PQ",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:XC1G-7PQ. 1762 Olaszfalu, Veszprém Catholic baptism of son Georgius names parents Jacobus Pachstetter and Hellena."
+    },
+    {
+      "id": "src-fs-ark-6n3c-jv8b",
+      "title": "FamilySearch ARK 6N3C-JV8B: Jacobus Bachstätter and Hellena Rehberger",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6N3C-JV8B",
+      "type": "marriage-record",
+      "citation": "FamilySearch ark:/61903/1:1:6N3C-JV8B. 8 Jan 1759 Olaszfalu marriage of Jacobus Bachstätter and Hellena Rehberger."
+    },
+    {
+      "id": "src-fs-ark-xc1g-7p3",
+      "title": "FamilySearch ARK XC1G-7P3: Jacobus Bachstätter",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XC1G-7P3",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:XC1G-7P3. 1762 Olaszfalu, Veszprém Catholic baptism of son Georgius names father Jacobus Pachstetter."
+    },
+    {
+      "id": "src-fs-ark-xckp-v5d",
+      "title": "FamilySearch ARK XCKP-V5D: Anna Katharina Rück",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XCKP-V5D",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:XCKP-V5D. 1752 Bikal, Baranya Catholic baptism of Joannes Vilhelmus Falk names mother Anna Catharina; maiden surname Rück from tree and family records."
+    },
+    {
+      "id": "src-fs-ark-xckp-v58",
+      "title": "FamilySearch ARK XCKP-V58: Johann Adam Falk",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XCKP-V58",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:XCKP-V58. 1752 Bikal, Baranya Catholic baptism of son Joannes Vilhelmus names father Joannes Adamus Falk."
+    },
+    {
+      "id": "src-fs-ark-vkmz-zbz",
+      "title": "FamilySearch ARK VKMZ-ZBZ: Eunice West",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VKMZ-ZBZ",
+      "type": "marriage-record",
+      "citation": "FamilySearch ark:/61903/1:1:VKMZ-ZBZ. 3 Sep 1766 Monmouth, New Jersey marriage of Eunice West to Joseph Robinson."
+    },
+    {
+      "id": "src-fs-ark-v5ft-q68",
+      "title": "FamilySearch ARK V5FT-Q68: Eunice West",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V5FT-Q68",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:V5FT-Q68. 18 Oct 1767 Tennent/Freehold baptism of daughter Mary; Joseph Robinson's 1770 will names wife Eunice and daughter Mary."
+    },
+    {
+      "id": "src-fs-ark-v5ft-g6p",
+      "title": "FamilySearch ARK V5FT-G6P: Joseph Robinson",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V5FT-G6P",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:V5FT-G6P. 18 Oct 1767 Tennent/Freehold baptism of daughter Mary; 1770 will names wife Eunice and daughter Mary."
+    },
+    {
+      "id": "src-fs-ark-v5ft-59l",
+      "title": "FamilySearch ARK V5FT-59L: Joseph Robinson",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V5FT-59L",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:V5FT-59L. 25 Mar 1744 baptism of Joseph Robinson."
+    },
+    {
+      "id": "src-fs-ark-v2vk-wsz",
+      "title": "FamilySearch ARK V2VK-WSZ: Maria Susanna Girardin",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V2VK-WSZ",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:V2VK-WSZ. Sibling baptism attached to Maria Susanna Girardin; no primary record names Heinrich (Henry) Frantz Jr."
+    },
+    {
+      "id": "src-fs-ark-qpkf-zrx2",
+      "title": "FamilySearch ARK QPKF-ZRX2: Maria Susanna Girardin",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QPKF-ZRX2",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:QPKF-ZRX2. Sibling baptism attached to Maria Susanna Girardin; no primary record names Heinrich (Henry) Frantz Jr."
+    },
+    {
+      "id": "src-fs-ark-hhn5-cvt2",
+      "title": "FamilySearch ARK HHN5-CVT2: Elisabeth Schlosser",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HHN5-CVT2",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:HHN5-CVT2. Daughter baptism attached to Elisabeth Schlosser; no primary record names son Jacob Schwab (b. 1767)."
+    },
+    {
+      "id": "src-fs-ark-hhnt-sst2",
+      "title": "FamilySearch ARK HHNT-SST2: Elisabeth Schlosser",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HHNT-SST2",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:HHNT-SST2. Daughter baptism attached to Elisabeth Schlosser; no primary record names son Jacob Schwab (b. 1767)."
+    },
+    {
+      "id": "src-fs-ark-hhnt-sspz",
+      "title": "FamilySearch ARK HHNT-SSPZ: Jacob Schwab",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HHNT-SSPZ",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:HHNT-SSPZ. 1710 Bennwil baptism and sibling baptisms prove Jacob Schwab's identity; no primary record names son Jacob Schwab (b. 1767)."
+    },
+    {
+      "id": "src-fs-ark-hh5p-4fn2",
+      "title": "FamilySearch ARK HH5P-4FN2: Jacob Schwab",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HH5P-4FN2",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:HH5P-4FN2. 1734 marriage and sibling baptisms prove Jacob Schwab's identity; no primary record names son Jacob Schwab (b. 1767)."
+    },
+    {
+      "id": "src-fs-ark-vkmz-2j8",
+      "title": "FamilySearch ARK VKMZ-2J8: Jonas Sutton Sr. and Elizabeth Runyon",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VKMZ-2J8",
+      "type": "marriage-record",
+      "citation": "FamilySearch ark:/61903/1:1:VKMZ-2J8. 22 Sep 1764 New Jersey marriage of Jonas Sutton and Elizabeth Runyon. Jonas's 1797 will names Joshua only as grandson, son of son Jonas."
+    },
+    {
+      "id": "src-fs-ark-qv29-ylfr",
+      "title": "FamilySearch ARK QV29-YLFR: Anna Engel Hausmann",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QV29-YLFR",
+      "type": "grave-memorial",
+      "citation": "FamilySearch ark:/61903/1:1:QV29-YLFR. Find a Grave gravestone confirms Anengel Hahnin geb. Hausmann (1716-1799, Plainfield Twp); no primary record links daughter Maria Catharina Hahn."
+    },
+    {
+      "id": "src-fs-ark-6cyx-cm7g",
+      "title": "FamilySearch ARK 6CYX-CM7G: Eva Mary Kuhn",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-CM7G",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:6CYX-CM7G. 1743 Goshenhoppen marriage to Philip Schmidt and sibling baptisms (1744-1745); no primary record names son Philip Joseph (b. 1747)."
+    },
+    {
+      "id": "src-fs-ark-v2fw-35r",
+      "title": "FamilySearch ARK V2FW-35R: Eva Mary Kuhn",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V2FW-35R",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:V2FW-35R. Sibling baptism attached after the 1743 Goshenhoppen marriage; no primary record names son Philip Joseph (b. 1747)."
+    },
+    {
+      "id": "src-fs-ark-6f8s-ctp3",
+      "title": "FamilySearch ARK 6F8S-CTP3: Anna Maria Margaret Kilcher",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6F8S-CTP3",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:6F8S-CTP3. Oberbuchsiten Swiss baptisms prove marriage to Jacobus Egg. Anna Maria Eck's 4 Feb 1727 baptism (1:1:6F8S-CNPX) names mother Anna Studer, not Kilcher."
+    },
+    {
+      "id": "src-fs-ark-j791-84d",
+      "title": "FamilySearch ARK J791-84D: Thomas Durbin",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J791-84D",
+      "type": "church-record",
+      "citation": "FamilySearch ark:/61903/1:1:J791-84D. 1651 Westminster baptism; no proof it matches the Maryland Thomas Durbin (d. 1699), and no primary record links son Samuel Durbin (b. 1698)."
     }
   ],
   "artifacts": [
@@ -25770,6 +26165,21 @@
       "branch": "Paternal / both (Schmidt)",
       "question": "Is Philip Andreas Schmidt, husband of Eva Mary Kuhn, the same Macungie Philip who married Ursula Zip?",
       "context": "Goshenhoppen registers securely name Philip and Ursula as Maria Eva Schmitt's parents. Wave 4 already flags a conflation warning on Philip Andreas Schmidt. The two marriages are kept visible."
+    },
+    {
+      "branch": "Paternal (Sutton)",
+      "question": "Was Joshua Sutton a son or a grandson of Jonas Sutton Sr.?",
+      "context": "The 22 Sep 1764 New Jersey marriage of Jonas Sutton and Elizabeth Runyon is proven. Jonas's 1797 will names sons Amos, Jonathan, Jonas, and Nathan, and a grandson Joshua, son of son Jonas. Joshua is listed as born 13 January 1760, before that marriage, and the tree still places him as Jonas Sr.'s son."
+    },
+    {
+      "branch": "Maternal (Eck)",
+      "question": "Was Anna Maria Eck the daughter of Anna Maria Margaret Kilcher or of Anna Studer?",
+      "context": "Oberbuchsiten baptisms prove Anna Maria Margaret Kilcher's marriage to Jacobus Egg. Anna Maria Eck's 4 February 1727 baptism (FamilySearch 1:1:6F8S-CNPX) names the mother as Anna Studer, not Kilcher, and Johannes Eck's link to Kilcher is unproven."
+    },
+    {
+      "branch": "Both (Weibel)",
+      "question": "Can a primary record link Valentine Weibel to Johann Jacob Wiebel and Anna Catharina Kheen?",
+      "context": "The 1761 German marriage attached to Wiebel and Kheen is misattached from a younger generation: Johann Jacob Wiebel died in February 1748, and Anna Catharina Kheen was born in 1695 with Valentine born in 1720. FamilySearch also attaches two conflicting parent sets for Wiebel."
     }
   ]
 }
