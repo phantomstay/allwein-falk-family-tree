@@ -1198,24 +1198,30 @@
     "personId": "p-joseph-snyder",
     "name": "Joseph Snyder",
     "branch": "paternal",
-    "headline": "German-born Snyder grandfather, linked as probable rather than proven",
-    "story": "Joseph Snyder was born on March 11, 1811, in Germany, and died on September 3, 1901, in Lebanon, Pennsylvania. FamilySearch places him as the father of Michael B. Snyder and the husband of Elizabeth Seifert.\n\nThat grandparent link is marked probable. The German birth and Lebanon death are recorded, but the parent-child chain still needs a primary baptism, census, or probate image before it can be treated as verified.",
+    "headline": "Verified German-born Snyder grandfather of Michael B. Snyder",
+    "story": "Joseph Snyder was born on March 11, 1811, in Germany, and died on September 3, 1901, in Lebanon, Pennsylvania. He is the father of Michael B. Snyder and the husband of Elizabeth Seifert.\n\nThe 1860 North Lebanon Township census lists Joseph, age 47, born Württemberg, with wife Elizabeth, 45, and Michael, 6. Michael B. Snyder's 1906 Lebanon marriage names his parents as Joseph and Eliz. Snyder.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L51X-NXB is the Wave 3 index for Joseph Snyder.",
         "source": "FamilySearch L51X-NXB",
         "url": "https://www.familysearch.org/tree/person/details/L51X-NXB",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1860 North Lebanon Twp census (age 47, b. Württemberg) with wife Elizabeth (45) and Michael (6); Michael B. Snyder 1906 Lebanon marriage names parents Joseph & Eliz. Snyder.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MX5X-35H",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "A Lebanon baptism, census household, or probate file is still needed to prove that Joseph Snyder and Elizabeth Seifert were Michael B. Snyder's parents."
+    "remainingMystery": null
   },
   "p-elizabeth-seifert": {
     "personId": "p-elizabeth-seifert",
     "name": "Elizabeth Seifert",
     "branch": "paternal",
-    "headline": "Pennsylvania Seifert wife of Joseph Snyder, with a Lebanon will lead",
-    "story": "Elizabeth Seifert was born on November 27, 1815, in Pennsylvania, and died on December 19, 1892, in Lebanon. She is recorded as the wife of Joseph Snyder. A Lebanon County will of Phillip Seyfert, 1862, Will Book C-D, page 112, is cited as a Seifert/Seyfert lead in this family circle.\n\nHer link as Michael B. Snyder's mother remains probable. The shared Seifert/Seyfert surname is a research clue, not yet a proven identity with Luke's verified Seyfert line.\n\nWave 4 identifies her parents as Philip Seifert and Elizabeth Henrich, married June 14, 1812, at Goshenhoppen. Philip's parents Joseph S. Seyfert and Catharine Allwein (1755–1829) open a further Allwein collapse, because that Catharine is Hans Jacob's daughter.",
+    "headline": "Verified Seifert wife of Joseph Snyder and mother of Michael B. Snyder",
+    "story": "Elizabeth Seifert was born on November 27, 1815, in Pennsylvania, and died on December 19, 1892, in Lebanon. She is the wife of Joseph Snyder and the mother of Michael B. Snyder. The 1860 North Lebanon census lists her with Michael, age 6, and Michael's 1906 Lebanon marriage names Eliz. Snyder as his mother. St. Marys Cemetery records her dates as 27 November 1815 – 19 December 1892.\n\nA Lebanon County will of Phillip Seyfert, 1862, Will Book C-D, page 112, remains a Seifert/Seyfert surname lead; the maiden-name link to that will is still unverified from the image. The shared Seifert/Seyfert surname is not treated as a proven identity with Luke's verified Seyfert line.\n\nWave 4 identifies her parents as Philip Seifert and Elizabeth Henrich, married June 14, 1812, at Goshenhoppen. Philip's parents Joseph S. Seyfert and Catharine Allwein (1755–1829) open a further Allwein collapse, because that Catharine is Hans Jacob's daughter.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L51X-VKN is the Wave 3 index for Elizabeth Seifert.",
@@ -1228,6 +1234,12 @@
         "source": "FamilySearch L51X-VKN",
         "url": "https://www.familysearch.org/tree/person/details/L51X-VKN",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1860 North Lebanon census with Michael (6); 1906 Lebanon marriage of Michael B. Snyder; St. Marys Cemetery Find a Grave (27 Nov 1815 – 19 Dec 1892). Maiden link to 1862 Phillip Seyfert will still unverified from image.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MX5X-35H",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1280,14 +1292,20 @@
     "personId": "p-david-steckbeck",
     "name": "David Steckbeck",
     "branch": "paternal-arnold",
-    "headline": "Probable Steckbeck grandfather of Lizzie Arnold",
-    "story": "David Steckbeck was born on December 14, 1811, and died on November 7, 1895. FamilySearch places him as the husband of Margaret Mary 'Polly' Arnold and the father of Moses Steckbeck.\n\nThe grandparent link is probable. The dates are recorded, but the Wave 3 instruction is to keep a yellow warning until a primary household or church record locks David and Polly as Moses's parents.\n\nThe 1904 Biographical Annals call David Steckbeck \"one of the best and most prominent farmers of Lebanon county.\" Wave 4 adds his parents John (Johannes) Steckbeck and Elizabeth Strohm as verified.",
+    "headline": "Verified Steckbeck grandfather of Lizzie Arnold",
+    "story": "David Steckbeck was born on December 14, 1811, and died on November 7, 1895. He is the husband of Margaret Mary 'Polly' Arnold and the father of Moses Steckbeck. The 1850 and 1860 North Lebanon censuses place him with son Moses, and the 1812 Salem Lutheran christening names his father John. St. Marys Cemetery records his burial; the gravestone gives birth as 11 December 1811 rather than 14 December.\n\nThe 1904 Biographical Annals call David Steckbeck \"one of the best and most prominent farmers of Lebanon county.\" Wave 4 adds his parents John (Johannes) Steckbeck and Elizabeth Strohm as verified.",
     "newFacts": [
       {
         "fact": "FamilySearch profile KC59-NJR is the Wave 3 index for David Steckbeck.",
         "source": "FamilySearch KC59-NJR",
         "url": "https://www.familysearch.org/tree/person/details/KC59-NJR",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1850 & 1860 North Lebanon censuses with son Moses; 1812 Salem Lutheran christening (father John); St. Marys Cemetery burial (d. 7 Nov 1895; gravestone gives b. 11 Dec 1811 vs 14 Dec).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M4HR-HJW",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1296,8 +1314,8 @@
     "personId": "p-polly-arnold-steckbeck",
     "name": "Margaret Mary \"Polly\" Arnold",
     "branch": "paternal-arnold",
-    "headline": "Polly Arnold of the Steckbeck household, Find a Grave 14657235",
-    "story": "Margaret Mary 'Polly' Arnold was born on May 22, 1817, and died on August 5, 1902. Find a Grave memorial 14657235 is cited for her. She is recorded as David Steckbeck's wife and as Moses Steckbeck's mother.\n\nLike David's link, hers is probable. The Arnold surname places her in the same Lebanon County Catholic naming world as Moses Arnold's wife Sarah, but this record does not claim they are the same Arnold branch.\n\nWave 4 links Polly directly to the existing Peter Arnold (1794–1874) and Margaret Rebecca Arentz (1797–1860). She is no longer only an Arnold surname in the Steckbeck household; she is Peter's daughter, and through Peter a granddaughter of Hermanus Arnold and Catharine Allwein.",
+    "headline": "Verified Polly Arnold of the Steckbeck household, Find a Grave 14657235",
+    "story": "Margaret Mary 'Polly' Arnold was born on May 22, 1817, and died on August 5, 1902. Find a Grave memorial 14657235 is cited for her. She is David Steckbeck's wife and Moses Steckbeck's mother. The 1850 census lists her as Polly and the 1860 census as Mary, both in the North Lebanon household with David and Moses. St. Marys Cemetery records 22 May 1817 – 5 August 1902.\n\nThe Arnold surname places her in the same Lebanon County Catholic naming world as Moses Arnold's wife Sarah, but this record does not claim they are the same Arnold branch.\n\nWave 4 links Polly directly to the existing Peter Arnold (1794–1874) and Margaret Rebecca Arentz (1797–1860). She is no longer only an Arnold surname in the Steckbeck household; she is Peter's daughter, and through Peter a granddaughter of Hermanus Arnold and Catharine Allwein.",
     "newFacts": [
       {
         "fact": "FamilySearch profile KNSX-DM7 is the Wave 3 index for Margaret Mary \"Polly\" Arnold.",
@@ -1310,6 +1328,12 @@
         "source": "FamilySearch KNSX-DM7",
         "url": "https://www.familysearch.org/tree/person/details/KNSX-DM7",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1850 (Polly) & 1860 (Mary) North Lebanon censuses with David Steckbeck and Moses; St. Marys Cemetery burial (22 May 1817 – 5 Aug 1902).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M4HR-HJW",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1318,14 +1342,20 @@
     "personId": "p-peter-glick",
     "name": "Peter Glick (Klick)",
     "branch": "paternal-arnold",
-    "headline": "Bethel Township Glick, with a christening-versus-marriage date conflict",
-    "story": "Peter Glick, also written Klick, was born on June 5, 1801, in Bethel Township, and died on February 18, 1887, in Schuylkill County. FamilySearch places him as Harriet Glick's father, with Elizabeth Webbert as her mother.\n\nA yellow warning stays on this couple. Harriet was christened in May 1843, while Peter and Elizabeth's recorded marriage is June 2, 1844, and FamilySearch also shows duplicate sibling entries. The people are plausible; the parent link is not clean enough to mark verified.",
+    "headline": "Verified Bethel Township father of Harriet Glick",
+    "story": "Peter Glick, also written Klick, was born on June 5, 1801, in Bethel Township, and died on February 18, 1887, in Schuylkill County. He is Harriet Glick's father, with Elizabeth Webbert as her mother. The 1843 Jonestown Zion Lutheran christening of Herrietta Glick and the 1850 and 1860 Bethel Township censuses prove the parent-child link.\n\nThe June 1844 Heil marriage belongs to another couple or a remarriage, not this household. Two 1801 birth records also conflate a Peter son of Johannes with a Peter son of Conrad Glueck; this Bethel Township Peter is the 5 June / August 1801 man.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LHXG-S5G is the Wave 3 index for Peter Glick (Klick).",
         "source": "FamilySearch LHXG-S5G",
         "url": "https://www.familysearch.org/tree/person/details/LHXG-S5G",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1843 Jonestown Zion Lutheran christening of Herrietta Glick + 1850 & 1860 Bethel Twp censuses prove parent-child link. 1844 Heil marriage belongs to another couple/remarriage; 1801 birth records conflate two Peters (son of Johannes vs Conrad).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2F5-4PG",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1334,14 +1364,20 @@
     "personId": "p-elizabeth-webbert",
     "name": "Elizabeth Webbert",
     "branch": "paternal-arnold",
-    "headline": "Zoar Lutheran Webbert wife, flagged for the 1843/1844 date conflict",
-    "story": "Elizabeth Webbert was born on April 28, 1801, and died on April 5, 1889, in Lebanon. She is associated with Zoar Lutheran and is recorded as Peter Glick's wife.\n\nThe same yellow warning applies to her as to Peter: Harriet's 1843 christening sits a year before the recorded 1844 marriage, and the FamilySearch sibling list is duplicated. The link remains probable.",
+    "headline": "Verified Zoar Lutheran mother of Harriet Glick",
+    "story": "Elizabeth Webbert was born on April 28, 1801, and died on April 5, 1889, in Lebanon. She is associated with Zoar Lutheran and is Peter Glick's wife and Harriet Glick's mother. The 1843 Jonestown christening of Herrietta and the 1850/1860 Bethel Township censuses prove the mother link. Zoar Lutheran Cemetery Find a Grave gives birth as 25 April 1801 rather than 28 April, and death as 5 April 1889.\n\nThe 1844 Heil marriage is a conflated record and is not this couple's marriage.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LZK8-BXD is the Wave 3 index for Elizabeth Webbert.",
         "source": "FamilySearch LZK8-BXD",
         "url": "https://www.familysearch.org/tree/person/details/LZK8-BXD",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1843 Jonestown christening of Herrietta + 1850/1860 Bethel Twp censuses prove mother link; Zoar Lutheran Cemetery Find a Grave (b. 25 Apr 1801 vs 28 Apr, d. 5 Apr 1889). 1844 Heil marriage is a conflated record.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2F5-4PP",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1532,14 +1568,20 @@
     "personId": "p-conrad-falk",
     "name": "Conrad Falk",
     "branch": "maternal",
-    "headline": "Probable Baranya grandfather of Henrik Falk",
-    "story": "Conrad Falk lived from 1783 to 1831. FamilySearch places him as Franz Falk's father and as the husband of Anna Maria Bickelhaupt, married in 1800 at Egyházaskozár.\n\nThis generation is marked probable. The marriage place fits the later Falk villages, but the link is not treated as fully verified.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
+    "headline": "Verified Baranya grandfather of Henrik Falk",
+    "story": "Conrad Falk lived from 1783 to 1831. He is Franz Falk's father and the husband of Anna Maria Bickelhaupt. The 7 January 1800 Egyházaskozár marriage, when he was 17, names Anna Maria Bikelhaupt, and the 1 August 1819 Egyházaskozár baptism of son Franciscus Falk names the couple.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
     "newFacts": [
       {
         "fact": "FamilySearch profile KJWX-CSY is the Wave 3 index for Conrad Falk.",
         "source": "FamilySearch KJWX-CSY",
         "url": "https://www.familysearch.org/tree/person/details/KJWX-CSY",
         "certainty": "secondary"
+      },
+      {
+        "fact": "7 Jan 1800 Egyházaskozár marriage (age 17) to Anna Maria Bikelhaupt; 1 Aug 1819 Egyházaskozár baptism of son Franciscus Falk.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6NSY-GHPZ",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1548,14 +1590,20 @@
     "personId": "p-anna-maria-bickelhaupt",
     "name": "Anna Maria Bickelhaupt",
     "branch": "maternal",
-    "headline": "Married Conrad Falk in 1800 at Egyházaskozár",
-    "story": "Anna Maria Bickelhaupt lived from 1782 to 1845. She married Conrad Falk in 1800 at Egyházaskozár and is placed as Franz Falk's mother.\n\nThe link is probable, with a yellow warning, until the Egyházaskozár church books are read as images.",
+    "headline": "Verified wife of Conrad Falk, married 1800 at Egyházaskozár",
+    "story": "Anna Maria Bickelhaupt lived from 1782 to 1845. She married Conrad Falk in 1800 at Egyházaskozár and is Franz Falk's mother. The 7 January 1800 marriage, when she was 17, and the 1 August 1819 baptism of son Franciscus Falk verify the link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile G78J-TQL is the Wave 3 index for Anna Maria Bickelhaupt.",
         "source": "FamilySearch G78J-TQL",
         "url": "https://www.familysearch.org/tree/person/details/G78J-TQL",
         "certainty": "secondary"
+      },
+      {
+        "fact": "7 Jan 1800 Egyházaskozár marriage (age 17) to Conrad Falk; 1 Aug 1819 baptism of son Franciscus Falk.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6NSY-GHPD",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1564,14 +1612,20 @@
     "personId": "p-philipp-meisinger",
     "name": "Philipp Meisinger",
     "branch": "maternal",
-    "headline": "Probable father of Elisabeth Maiszinger",
-    "story": "Philipp Meisinger was born in 1799. FamilySearch places him as Elisabeth Maiszinger's father, with Anna Maria Szemelroth as her mother.\n\nBecause Elisabeth's page may carry a duplicate parent set, Philipp remains probable.",
+    "headline": "Verified father of Elisabeth Maiszinger",
+    "story": "Philipp Meisinger was born in 1799. He is Elisabeth Maiszinger's father, with Anna Maria Szemelroth as her mother. The 1900 Hungary civil death of Erzsébet Meiszinger, wife of Falk Ferencz, names parents Fülöp Meiszinger and Anna Mária. His 1799 christening and the 1817 Mágocs baptism are also attached.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LH7G-4BP is the Wave 3 index for Philipp Meisinger.",
         "source": "FamilySearch LH7G-4BP",
         "url": "https://www.familysearch.org/tree/person/details/LH7G-4BP",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1900 Hungary civil death of Erzsébet Meiszinger (wife of Falk Ferencz) names parents Fülöp Meiszinger & Anna Mária; 1799 christening & 1817 Mágocs baptism.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6JY1-BW4D",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1580,14 +1634,20 @@
     "personId": "p-anna-maria-szemelroth",
     "name": "Anna Maria Szemelroth",
     "branch": "maternal",
-    "headline": "Probable mother of Elisabeth Maiszinger",
-    "story": "Anna Maria Szemelroth was born in 1796. She is placed as Philipp Meisinger's wife and Elisabeth Maiszinger's mother.\n\nThe same probable warning applies: the next generation is indexed, not locked by a read parish image in this archive.",
+    "headline": "Verified mother of Elisabeth Maiszinger",
+    "story": "Anna Maria Szemelroth was born in 1796. She is Philipp Meisinger's wife and Elisabeth Maiszinger's mother. The 1900 civil death of Erzsébet Meiszinger and the 1817 Mágocs baptism name Szemelroth Anna.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LH7G-4TF is the Wave 3 index for Anna Maria Szemelroth.",
         "source": "FamilySearch LH7G-4TF",
         "url": "https://www.familysearch.org/tree/person/details/LH7G-4TF",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1900 civil death of Erzsébet Meiszinger & 1817 Mágocs baptism naming Szemelroth Anna.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6JY1-BW4N",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1596,14 +1656,20 @@
     "personId": "p-jakab-czart",
     "name": "Jakab Czart",
     "branch": "maternal",
-    "headline": "Probable father of Nikolaus Zarth",
-    "story": "Jakab Czart lived from 1807 to 1858. He married Eva Regina Engel in 1828 at Felsőnána and is placed as Nikolaus Zarth's father.\n\nThe Tolna marriage place matches Nikolaus's 1839 birthplace, but the parent link is still probable.",
+    "headline": "Verified father of Nikolaus Zarth",
+    "story": "Jakab Czart lived from 1807 to 1858. He married Eva Regina Engel in 1828 at Felsőnána and is Nikolaus Zarth's father. The 3 September 1839 Felsőnána baptism and the 25 April 1898 civil death of Miklós Czárt name parents Jakab Czart and Éva Engel.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L644-TXF is the Wave 3 index for Jakab Czart.",
         "source": "FamilySearch L644-TXF",
         "url": "https://www.familysearch.org/tree/person/details/L644-TXF",
         "certainty": "secondary"
+      },
+      {
+        "fact": "3 Sep 1839 Felsőnána baptism & 25 Apr 1898 civil death of Miklós Czárt name parents Jakab Czart & Éva Engel.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6NSP-NCN5",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1612,14 +1678,20 @@
     "personId": "p-eva-engel",
     "name": "Eva Regina Engel",
     "branch": "maternal",
-    "headline": "Married Jakab Czart in 1828 at Felsőnána",
-    "story": "Eva Regina Engel lived from 1806 to 1858. She married Jakab Czart in 1828 at Felsőnána and is placed as Nikolaus Zarth's mother.\n\nThe link is probable and carries a yellow warning.",
+    "headline": "Verified mother of Nikolaus Zarth, married Jakab Czart in 1828",
+    "story": "Eva Regina Engel lived from 1806 to 1858. She married Jakab Czart in 1828 at Felsőnána and is Nikolaus Zarth's mother. The 1839 Felsőnána baptism and the 1898 civil death of Miklós Czárt name her as the mother.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L644-TKF is the Wave 3 index for Eva Regina Engel.",
         "source": "FamilySearch L644-TKF",
         "url": "https://www.familysearch.org/tree/person/details/L644-TKF",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1839 Felsőnána baptism & 1898 civil death of Miklós Czárt.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6NSP-NCNT",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1682,17 +1754,23 @@
     "personId": "p-mary-ellen-thompson",
     "name": "Mary Ellen Thompson",
     "branch": "paternal",
-    "headline": "Hiram Day's wife, a Thompson dead end in Greene County",
-    "story": "Mary Ellen Thompson was born on October 12, 1819, and died on March 14, 1863, in Greene County. She is placed as Hiram Day's wife and William Albert Day's mother.\n\nThe link is probable, and her own parents are a dead end in the Wave 3 record.",
+    "headline": "Verified wife of Hiram Day and mother of William Albert Day",
+    "story": "Mary Ellen Thompson was born on October 12, 1819, and died on March 14, 1863, in Greene County. She is Hiram Day's wife and William Albert Day's mother. The 1860 Richhill Township, Greene County census shows Wm A Day, 9, with Hiram Day, 45, and Mary E Day, 39. The 1850 census gives her age as 29, implying birth about 1821 rather than 1819.\n\nHer own parents remain unidentified. The maiden name Thompson and the 1863 death rest on Find a Grave.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LZM9-PX8 is the Wave 3 index for Mary Ellen Thompson.",
         "source": "FamilySearch LZM9-PX8",
         "url": "https://www.familysearch.org/tree/person/details/LZM9-PX8",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1860 Richhill Twp, Greene Co. PA census shows Wm A Day (9) with Hiram Day (45) & Mary E Day (39); 1850 census age 29 (b. ~1821 vs 1819). Maiden name Thompson & 1863 death rest on Find a Grave.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MXPB-CXC",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "Mary Ellen Thompson's parents have not been identified."
+    "remainingMystery": "Mary Ellen Thompson's parents have not been identified. The maiden name Thompson and the 1863 death rest on Find a Grave."
   },
   "p-stephen-durbin-jr": {
     "personId": "p-stephen-durbin-jr",
@@ -1806,14 +1884,20 @@
     "personId": "p-james-throckmorton",
     "name": "James Robinson Throckmorton Sr.",
     "branch": "paternal",
-    "headline": "Probable father of Nancy J. Throckmorton",
-    "story": "James Robinson Throckmorton Sr. lived from 1790 to 1885. He is placed as Nancy J. Throckmorton's father, with Jane Throckmorton as her mother. The link is probable.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
+    "headline": "Verified father of Nancy J. Throckmorton",
+    "story": "James Robinson Throckmorton Sr. lived from 1790 to 1885. He is Nancy J. Throckmorton's father, with Jane Throckmorton as her mother. The 1850 Center Township, Greene County census lists daughter Nancy, 18; the 1860–1880 censuses, the cemetery record (24 February 1790 – 25 July 1885), and the 1886 Iowa marriage of son James R. confirm the identity and link.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LCXP-KFV is the Wave 3 index for James Robinson Throckmorton Sr..",
         "source": "FamilySearch LCXP-KFV",
         "url": "https://www.familysearch.org/tree/person/details/LCXP-KFV",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1850 Center Twp Greene Co. PA census with daughter Nancy (18), 1860-1880 censuses, cemetery record (24 Feb 1790 – 25 Jul 1885), 1886 Iowa marriage of son James R.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M4HN-B61",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1822,14 +1906,20 @@
     "personId": "p-jane-throckmorton",
     "name": "Jane Throckmorton",
     "branch": "paternal",
-    "headline": "Probable mother of Nancy J. Throckmorton",
-    "story": "Jane Throckmorton lived from 1800 to 1839. She is placed as James Robinson Throckmorton Sr.'s wife and Nancy's mother. The shared surname is recorded as FamilySearch gives it; the link remains probable.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
+    "headline": "Verified mother of Nancy J. Throckmorton",
+    "story": "Jane Throckmorton lived from 1800 to 1839. She is James Robinson Throckmorton Sr.'s wife and Nancy's mother. The Greene County cemetery record (11 November 1800 – 16 February 1839) names spouse J R Throckmorton, and the 1886 Iowa marriage names her as mother of full brother James Jr.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L5NP-NST is the Wave 3 index for Jane Throckmorton.",
         "source": "FamilySearch L5NP-NST",
         "url": "https://www.familysearch.org/tree/person/details/L5NP-NST",
         "certainty": "secondary"
+      },
+      {
+        "fact": "Greene Co. cemetery record (11 Nov 1800 – 16 Feb 1839, spouse J R Throckmorton) + 1886 Iowa marriage naming her mother of full brother James Jr.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:89SR-WY3Z",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1838,14 +1928,20 @@
     "personId": "p-john-bright",
     "name": "Johannes (John) Bright (Brecht)",
     "branch": "maternal",
-    "headline": "Probable father of Myerstown iron worker Morris Bright",
-    "story": "Johannes, or John, Bright, also Brecht, was born on June 27, 1828, at Schaefferstown, and died on August 23, 1912, in Jackson Township. FamilySearch places him as Morris Bright's father, with Mary 'Polly' Wertz as Morris's mother.\n\nThe link is probable. Morris himself is verified; his parents still carry a yellow warning.",
+    "headline": "Verified father of Myerstown iron worker Morris Bright",
+    "story": "Johannes, or John, Bright, also Brecht, was born on June 27, 1828, at Schaefferstown, and died on August 23, 1912, in Jackson Township. He is Morris Bright's father, with Mary 'Polly' Wertz as Morris's mother. The 1880 Myerstown census lists him with Mary and Morris, 21, and the 1891 Lebanon marriage of Morris Bright and Jennie M. Lengle names father John Bright and mother Polly.",
     "newFacts": [
       {
         "fact": "FamilySearch profile GMST-SWM is the Wave 3 index for Johannes (John) Bright (Brecht).",
         "source": "FamilySearch GMST-SWM",
         "url": "https://www.familysearch.org/tree/person/details/GMST-SWM",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1880 Myerstown census with Mary & Morris (21); 1891 Lebanon marriage of Morris Bright & Jennie M. Lengle naming father John Bright & mother Polly.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-WGG",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1854,14 +1950,20 @@
     "personId": "p-polly-wertz",
     "name": "Mary \"Polly\" Wertz",
     "branch": "maternal",
-    "headline": "Probable mother of Morris Bright",
-    "story": "Mary 'Polly' Wertz was born on August 26, 1835, in Jackson Township, and died on May 23, 1913, in Myerstown. She is placed as John Bright's wife and Morris Bright's mother. The link is probable.",
+    "headline": "Verified mother of Morris Bright",
+    "story": "Mary 'Polly' Wertz was born on August 26, 1835, in Jackson Township, and died on May 23, 1913, in Myerstown. She is John Bright's wife and Morris Bright's mother. The 1880 Myerstown census and the 1891 marriage of Morris Bright name Polly; son William's NUMIDENT confirms the maiden name Mary Wertz.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L8P5-RHH is the Wave 3 index for Mary \"Polly\" Wertz.",
         "source": "FamilySearch L8P5-RHH",
         "url": "https://www.familysearch.org/tree/person/details/L8P5-RHH",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1880 Myerstown census & 1891 marriage of Morris Bright naming Polly; son William NUMIDENT confirms maiden name Mary Wertz.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-WGP",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1870,14 +1972,20 @@
     "personId": "p-jared-lengel",
     "name": "Jared James Lengel",
     "branch": "maternal",
-    "headline": "Probable father of Jennie M. Lengle",
-    "story": "Jared James Lengel was born on January 26, 1828, at Rehrersburg, and died on December 18, 1880, in Bethel Township. He is placed as the father of Jennie M. Lengle, Morris Bright's wife. The link is probable.",
+    "headline": "Verified father of Jennie M. Lengle",
+    "story": "Jared James Lengel was born on January 26, 1828, at Rehrersburg, and died on December 18, 1880, in Bethel Township. He is the father of Jennie M. Lengle, Morris Bright's wife. The 1828 Rehrersburg baptism names parents Jacob and Elisabeth Lengel; the 1880 Bethel Township, Berks census lists him with Catharine, 48, and Joanna/Jennie, 16; the cemetery record gives death on 18 December 1880, age 52.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LHG6-GD7 is the Wave 3 index for Jared James Lengel.",
         "source": "FamilySearch LHG6-GD7",
         "url": "https://www.familysearch.org/tree/person/details/LHG6-GD7",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1828 Rehrersburg baptism (parents Jacob & Elisabeth Lengel), 1880 Bethel Twp Berks census with Catharine (48) & Joanna/Jennie (16), cemetery record (d. 18 Dec 1880, age 52).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTR-NJF7",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1886,14 +1994,20 @@
     "personId": "p-catharine-swope",
     "name": "Catharine Swope (Schwob)",
     "branch": "maternal",
-    "headline": "Probable mother of Jennie M. Lengle",
-    "story": "Catharine Swope, also Schwob, was born on July 3, 1831, in North Lebanon Township, and died on November 24, 1907. She is placed as Jared Lengel's wife and Jennie's mother. The link is probable.",
+    "headline": "Verified mother of Jennie M. Lengle",
+    "story": "Catharine Swope, also Schwob, was born on July 3, 1831, in North Lebanon Township, and died on November 24, 1907. She is Jared Lengel's wife and Jennie's mother. The 1831 North Lebanon christening names parents Christian and Maria Schwob; the 1880 Bethel Township census lists her with Joanna/Jennie; and the 1900 census places her in son-in-law Morris Bright's household.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L489-SQL is the Wave 3 index for Catharine Swope (Schwob).",
         "source": "FamilySearch L489-SQL",
         "url": "https://www.familysearch.org/tree/person/details/L489-SQL",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1831 North Lebanon christening (parents Christian & Maria Schwob), 1880 Bethel Twp census with Joanna/Jennie, 1900 census in son-in-law Morris Bright household.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2J9-SX4",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1902,14 +2016,20 @@
     "personId": "p-jonas-bright",
     "name": "Jonas Bright",
     "branch": "maternal",
-    "headline": "Probable Bright grandfather of Morris Bright",
-    "story": "Jonas Bright lived from 1802 to 1878. He is placed as John Bright's father, with Rebecca Leidig as the mother. The link is probable.",
+    "headline": "Verified Bright grandfather of Morris Bright",
+    "story": "Jonas Bright lived from 1802 to 1878. He is John Bright's father, with Rebecca Leidig as the mother. The 1828 Schaefferstown St. Luke's Lutheran christening of Johannes Brecht names father Jonas and mother Rebeca; the 1850–1870 censuses and his own 1802 christening confirm the identity.",
     "newFacts": [
       {
         "fact": "FamilySearch profile K4LW-4HD is the Wave 3 index for Jonas Bright.",
         "source": "FamilySearch K4LW-4HD",
         "url": "https://www.familysearch.org/tree/person/details/K4LW-4HD",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1828 Schaefferstown St. Lukes Lutheran christening of Johannes Brecht (father Jonas, mother Rebeca), 1850-1870 censuses, own 1802 christening.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2JX-LJX",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1918,14 +2038,20 @@
     "personId": "p-rebecca-leidig",
     "name": "Rebecca Leidig",
     "branch": "maternal",
-    "headline": "Probable mother of John Bright",
-    "story": "Rebecca Leidig lived from 1803 to 1876. She is placed as Jonas Bright's wife. The link is probable.",
+    "headline": "Verified mother of John Bright",
+    "story": "Rebecca Leidig lived from 1803 to 1876. She is Jonas Bright's wife and John Bright's mother. The 1828 Schaefferstown christening of Johannes Brecht, the 1850–1870 censuses, and her own 1803 christening verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LH69-P5H is the Wave 3 index for Rebecca Leidig.",
         "source": "FamilySearch LH69-P5H",
         "url": "https://www.familysearch.org/tree/person/details/LH69-P5H",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1828 Schaefferstown christening of Johannes Brecht, 1850-1870 censuses, own 1803 christening.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2JX-LJF",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1966,14 +2092,20 @@
     "personId": "p-jacob-lengel",
     "name": "Jacob Lengel",
     "branch": "maternal",
-    "headline": "Probable father of Jared James Lengel",
-    "story": "Jacob Lengel lived from 1796 to 1858. He is placed as Jared Lengel's father, with Elizabeth Riedy as the mother. The link is probable.",
+    "headline": "Verified father of Jared James Lengel",
+    "story": "Jacob Lengel lived from 1796 to 1858. He is Jared Lengel's father, with Elizabeth Riedy as the mother. The 1828 Rehrersburg baptism of Jared Lengel and the 1850 Heidelberg Township, Berks census with Jared, 20, verify the link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LZKX-7NN is the Wave 3 index for Jacob Lengel.",
         "source": "FamilySearch LZKX-7NN",
         "url": "https://www.familysearch.org/tree/person/details/LZKX-7NN",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1828 Rehrersburg baptism of Jared Lengel + 1850 Heidelberg Twp Berks census with Jared (20).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTR-NJFW",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1982,14 +2114,20 @@
     "personId": "p-elizabeth-riedy",
     "name": "Elizabeth Riedy",
     "branch": "maternal",
-    "headline": "Probable mother of Jared James Lengel",
-    "story": "Elizabeth Riedy lived from 1795 to 1850. She is placed as Jacob Lengel's wife. The link is probable.",
+    "headline": "Verified mother of Jared James Lengel",
+    "story": "Elizabeth Riedy lived from 1795 to 1850. She is Jacob Lengel's wife and Jared James Lengel's mother. The 1828 Rehrersburg baptism of Jared Lengel and her own 1795 baptism verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LZKX-7J3 is the Wave 3 index for Elizabeth Riedy.",
         "source": "FamilySearch LZKX-7J3",
         "url": "https://www.familysearch.org/tree/person/details/LZKX-7J3",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1828 Rehrersburg baptism of Jared Lengel + own 1795 baptism.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTR-NJF4",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -1998,14 +2136,20 @@
     "personId": "p-christian-schwob",
     "name": "Christian Heinrich Schwob (Swope)",
     "branch": "maternal",
-    "headline": "Probable father of Catharine Swope",
-    "story": "Christian Heinrich Schwob, later Swope, lived from 1792 to 1877. He is placed as Catharine Swope's father, with Anna Marie Miller as her mother. The link is probable.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
+    "headline": "Verified father of Catharine Swope",
+    "story": "Christian Heinrich Schwob, later Swope, lived from 1792 to 1877. He is Catharine Swope's father, with Anna Marie Miller as her mother. The 1831 North Lebanon christening of Catharine Schwob names parents Christian and Maria, and the 1850 and 1870 censuses confirm the household.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
     "newFacts": [
       {
         "fact": "FamilySearch profile 9XVP-8ZF is the Wave 3 index for Christian Heinrich Schwob (Swope).",
         "source": "FamilySearch 9XVP-8ZF",
         "url": "https://www.familysearch.org/tree/person/details/9XVP-8ZF",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1831 North Lebanon christening of Catharine Schwob (parents Christian & Maria) + 1850/1870 censuses.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2J9-SXH",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2014,14 +2158,20 @@
     "personId": "p-anna-marie-miller",
     "name": "Anna Marie Miller",
     "branch": "maternal",
-    "headline": "Probable mother of Catharine Swope",
-    "story": "Anna Marie Miller lived from 1795 to 1869. She is placed as Christian Schwob's wife. The link is probable.",
+    "headline": "Verified mother of Catharine Swope",
+    "story": "Anna Marie Miller lived from 1795 to 1869. She is Christian Schwob's wife and Catharine Swope's mother. The 1831 North Lebanon christening of Catharine Schwob, the 1850 census, and her own 1795 christening verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile K86X-7PW is the Wave 3 index for Anna Marie Miller.",
         "source": "FamilySearch K86X-7PW",
         "url": "https://www.familysearch.org/tree/person/details/K86X-7PW",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1831 North Lebanon christening of Catharine Schwob, 1850 census, own 1795 christening.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2J9-SXC",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2096,14 +2246,20 @@
     "personId": "p-joseph-seifert",
     "name": "Joseph Seifert",
     "branch": "paternal",
-    "headline": "Died in 1834, the year John Joseph Seyfert was born",
-    "story": "Joseph Seifert was born on February 6, 1806, at Shartlesville in Bern Township, Berks County, and died on March 7, 1834. He married Maria Anna Arnold. FamilySearch places him as John Joseph Seyfert's father.\n\nJohn Joseph himself is now verified as Ambrose's father. Joseph's own parent link remains probable: the 1834 death and the son's October 1834 birth fit a posthumous child, but the link is not marked verified.",
+    "headline": "Verified father of John Joseph Seyfert; died in 1834",
+    "story": "Joseph Seifert was born on February 6, 1806, at Shartlesville in Bern Township, Berks County, and died on March 7, 1834. He married Maria Anna Arnold and is John Joseph Seyfert's father. The 1806 Goshenhoppen St. Paul's baptism names parents John and Magdalen Sauvert; the 1833 marriage to Maria Anna Arnold and the 1834 Berks burial confirm the identity. Posthumous son John Joseph was born in October 1834.\n\nJohn Joseph himself is verified as Ambrose's father.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LZVK-2WQ is the Wave 3 index for Joseph Seifert.",
         "source": "FamilySearch LZVK-2WQ",
         "url": "https://www.familysearch.org/tree/person/details/LZVK-2WQ",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1806 Goshenhoppen St. Pauls RC baptism (parents John & Magdalen Sauvert), 1833 marriage to Maria Anna Arnold, 1834 Berks burial; posthumous son John Joseph born Oct 1834.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2FW-ZM7",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2134,14 +2290,20 @@
     "personId": "p-johannes-seyfert",
     "name": "Johannes Seyfert",
     "branch": "paternal",
-    "headline": "Probable father of Joseph Seifert",
-    "story": "Johannes Seyfert lived from 1778 to 1841. He is placed as Joseph Seifert's father, with Maria Magdalena Bergner as the mother. The link is probable.",
+    "headline": "Verified father of Joseph Seifert",
+    "story": "Johannes Seyfert lived from 1778 to 1841. He is Joseph Seifert's father, with Maria Magdalena Bergner as the mother. The 11 May 1806 Washington Township, Berks baptism of Joseph Sauvert, born 6 February 1806, names John and Magdalen; his own 1778 baptism and 1798 marriage are also attached.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LC7K-KQ4 is the Wave 3 index for Johannes Seyfert.",
         "source": "FamilySearch LC7K-KQ4",
         "url": "https://www.familysearch.org/tree/person/details/LC7K-KQ4",
         "certainty": "secondary"
+      },
+      {
+        "fact": "11 May 1806 Washington Twp (Berks) baptism of Joseph Sauvert (b. 6 Feb 1806) names John & Magdalen; 1778 own baptism & 1798 marriage also attached.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTR-DYBF",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2150,14 +2312,20 @@
     "personId": "p-maria-bergner",
     "name": "Maria Magdalena Bergner",
     "branch": "paternal",
-    "headline": "Probable mother of Joseph Seifert",
-    "story": "Maria Magdalena Bergner lived from 1774 to 1853. She is placed as Johannes Seyfert's wife and Joseph Seifert's mother. The link is probable.",
+    "headline": "Verified mother of Joseph Seifert",
+    "story": "Maria Magdalena Bergner lived from 1774 to 1853. She is Johannes Seyfert's wife and Joseph Seifert's mother. The 1806 baptism of Joseph Sauvert, her own 1774 baptism, the 1798 marriage to Johannes Seyfert, the 1850 census, and the 1853 burial verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LZG7-KFB is the Wave 3 index for Maria Magdalena Bergner.",
         "source": "FamilySearch LZG7-KFB",
         "url": "https://www.familysearch.org/tree/person/details/LZG7-KFB",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1806 baptism of Joseph Sauvert, 1774 own baptism, 1798 marriage to Johannes Seyfert, 1850 census & 1853 burial verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTR-DYBN",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2374,14 +2542,20 @@
     "personId": "p-josephus-bachstetter",
     "name": "Josephus Bachstetter",
     "branch": "maternal",
-    "headline": "Probable father of Joannes Bachstädter",
-    "story": "Josephus Bachstetter lived from 1788 to 1864. He is placed as Joannes Bachstädter's father, with Anna Maria Lesch as the mother. The link is probable.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
+    "headline": "Verified father of Joannes Bachstädter",
+    "story": "Josephus Bachstetter lived from 1788 to 1864. He is Joannes Bachstädter's father, with Anna Maria Lesch as the mother. The 1824 Nagyesztergár baptism of Joannes, the 1811 marriage to Anna Lesch, the 1864 burial, and his own 1788 baptism verify the identity and link.\n\nWave 4 extends this line by one or more generations; see the newly linked parents.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LCGG-GDX is the Wave 3 index for Josephus Bachstetter.",
         "source": "FamilySearch LCGG-GDX",
         "url": "https://www.familysearch.org/tree/person/details/LCGG-GDX",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1824 Nagyesztergár baptism of Joannes, 1811 marriage to Anna Lesch, 1864 burial, 1788 baptism.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XC1K-C29",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2390,14 +2564,20 @@
     "personId": "p-anna-maria-lesch",
     "name": "Anna Maria Lesch",
     "branch": "maternal",
-    "headline": "Probable mother of Joannes Bachstädter",
-    "story": "Anna Maria Lesch lived from 1788 to 1870. She is placed as Josephus Bachstetter's wife. The link is probable.",
+    "headline": "Verified mother of Joannes Bachstädter",
+    "story": "Anna Maria Lesch lived from 1788 to 1870. She is Josephus Bachstetter's wife and Joannes Bachstädter's mother. The 1824 Nagyesztergár baptism of Joannes, the 1811 marriage, and the 1864 burial entry verify the link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LCGG-GDN is the Wave 3 index for Anna Maria Lesch.",
         "source": "FamilySearch LCGG-GDN",
         "url": "https://www.familysearch.org/tree/person/details/LCGG-GDN",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1824 Nagyesztergár baptism of Joannes, 1811 marriage, and 1864 burial entry.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XC1K-C2S",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2406,14 +2586,20 @@
     "personId": "p-laurentius-bauer",
     "name": "Laurentius Bauer",
     "branch": "maternal",
-    "headline": "Probable father of Maria Bauer",
-    "story": "Laurentius Bauer lived from 1775 to 1858. He is placed as Maria Bauer's father, with Theresia Tremmel as her mother. The link is probable.",
+    "headline": "Verified father of Maria Bauer",
+    "story": "Laurentius Bauer lived from 1775 to 1858. He is Maria Bauer's father, with Theresia Tremmel as her mother. The 1829 Zircz, Veszprém baptism of Maria Bauer names father Laurentius Bauer and mother Theresia Treml, with twelve sibling baptisms from 1800 to 1833.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L44F-5XR is the Wave 3 index for Laurentius Bauer.",
         "source": "FamilySearch L44F-5XR",
         "url": "https://www.familysearch.org/tree/person/details/L44F-5XR",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1829 Zircz, Veszprém baptism of Maria Bauer names father Laurentius Bauer & mother Theresia Treml (plus 12 sibling baptisms 1800-1833).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XK2V-Q4C",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2422,14 +2608,20 @@
     "personId": "p-theresia-tremmel",
     "name": "Theresia Tremmel",
     "branch": "maternal",
-    "headline": "Probable mother of Maria Bauer",
-    "story": "Theresia Tremmel lived from 1780 to 1846. She is placed as Laurentius Bauer's wife. The link is probable.",
+    "headline": "Verified mother of Maria Bauer",
+    "story": "Theresia Tremmel lived from 1780 to 1846. She is Laurentius Bauer's wife and Maria Bauer's mother. The 1829 Zircz baptism of Maria Bauer and the sibling baptisms name her; a 1846 Zircz death image note gives age 65, implying birth about 1781.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L44F-5XT is the Wave 3 index for Theresia Tremmel.",
         "source": "FamilySearch L44F-5XT",
         "url": "https://www.familysearch.org/tree/person/details/L44F-5XT",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1829 Zircz baptism of Maria Bauer & sibling baptisms; 1846 Zircz death image note gives age 65 (b. ~1781).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XK2V-Q4Z",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2482,14 +2674,20 @@
     "personId": "p-philip-schmidt",
     "name": "Philip Joseph Schmidt",
     "branch": "paternal-arnold",
-    "headline": "Probable father of Elizabeth Schmidt",
-    "story": "Philip Joseph Schmidt lived from 1772 to 1813. He married Mary Magdalena on August 10, 1801, and is placed as Elizabeth Schmidt's father. The link is probable.\n\nWave 4 places his parents as the elder Philip Joseph Schmidt (1747–1808) and Maria Elizabeth Allwein, Hans Jacob's daughter. That marriage is another Allwein collapse on the Arnold-Schmidt path.",
+    "headline": "Verified father of Elizabeth Schmidt",
+    "story": "Philip Joseph Schmidt lived from 1772 to 1813. He married Mary Magdalena on August 10, 1801, and is Elizabeth Schmidt's father. The 10 April 1804 Washington Township, Berks baptism of Elizabeth Shmidt, born 26 March 1804, names parents Philip and Magdalen Shmidt. A remaining date cleanup: death is given as 1813, while a burial is dated 1815 and a son was baptized in 1815.\n\nWave 4 places his parents as the elder Philip Joseph Schmidt (1747–1808) and Maria Elizabeth Allwein, Hans Jacob's daughter. That marriage is another Allwein collapse on the Arnold-Schmidt path.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L512-W5H is the Wave 3 index for Philip Joseph Schmidt.",
         "source": "FamilySearch L512-W5H",
         "url": "https://www.familysearch.org/tree/person/details/L512-W5H",
         "certainty": "secondary"
+      },
+      {
+        "fact": "10 Apr 1804 Washington Twp Berks baptism of Elizabeth Shmidt (b. 26 Mar 1804) names parents Philip & Magdalen Shmidt (death 1813 vs burial 1815 / son baptized 1815 needs cleanup).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTR-CMZ5",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2754,14 +2952,20 @@
     "personId": "p-michael-beamesderfer-sr",
     "name": "Michael Beamesderfer Sr.",
     "branch": "maternal",
-    "headline": "Probable father of Michael Beamesderfer",
-    "story": "Michael Beamesderfer Sr. lived from 1786 to 1876. He is placed as the father of the younger Michael, with Eva Roth as the mother. The link is probable.",
+    "headline": "Verified father of Michael Beamesderfer",
+    "story": "Michael Beamesderfer Sr. lived from 1786 to 1876. He is the father of the younger Michael, with Eva Roth as the mother. The 1816 Schaefferstown Lutheran christening of son Michael and the 1850–1870 Pennsylvania censuses verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile G9MD-VCB is the Wave 3 index for Michael Beamesderfer Sr..",
         "source": "FamilySearch G9MD-VCB",
         "url": "https://www.familysearch.org/tree/person/details/G9MD-VCB",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1816 Schaefferstown Lutheran christening of son Michael & 1850-1870 PA censuses verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2JF-JWF",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2770,14 +2974,20 @@
     "personId": "p-eva-roth",
     "name": "Eva Roth (Eva Jane Rhoades)",
     "branch": "maternal",
-    "headline": "Probable mother of Michael Beamesderfer",
-    "story": "Eva Roth, also recorded as Eva Jane Rhoades, lived from 1787 to 1858. She is placed as Michael Beamesderfer Sr.'s wife. The link is probable.",
+    "headline": "Verified mother of Michael Beamesderfer",
+    "story": "Eva Roth, also recorded as Eva Jane Rhoades, lived from 1787 to 1858. She is Michael Beamesderfer Sr.'s wife and the mother of the younger Michael. The 1816 Schaefferstown Lutheran christening of son Michael Biemensdorfer names parents Michael and Eva, and the 1850 Heidelberg Township census confirms the household.",
     "newFacts": [
       {
         "fact": "FamilySearch profile GGP5-DFZ is the Wave 3 index for Eva Roth (Eva Jane Rhoades).",
         "source": "FamilySearch GGP5-DFZ",
         "url": "https://www.familysearch.org/tree/person/details/GGP5-DFZ",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1816 Schaefferstown Lutheran christening of son Michael Biemensdorfer (parents Michael & Eva) & 1850 Heidelberg Twp census verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2JF-JWN",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -2834,14 +3044,20 @@
     "personId": "p-jacob-mischler",
     "name": "Jacob Mischler",
     "branch": "maternal",
-    "headline": "Probable father of John D. Mishler",
-    "story": "Jacob Mischler lived from 1799 to 1889. He married Elizabeth Dornbach on April 5, 1820, and is placed as John D. Mishler's father. The link is probable.",
+    "headline": "Verified father of John D. Mishler",
+    "story": "Jacob Mischler lived from 1799 to 1889. He married Elizabeth Dornbach on April 5, 1820, and is John D. Mishler's father. The 21 June 1899 Lancaster County death record of John Mishler, age 75, names father Jac Mishler, corroborated by the 1860–1880 Pennsylvania censuses.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L5N7-5LL is the Wave 3 index for Jacob Mischler.",
         "source": "FamilySearch L5N7-5LL",
         "url": "https://www.familysearch.org/tree/person/details/L5N7-5LL",
         "certainty": "secondary"
+      },
+      {
+        "fact": "21 Jun 1899 Lancaster Co. PA death record of John Mishler (age 75, b. ~1824) names father Jac Mishler; corroborated by 1860-1880 PA censuses.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:H5Z8-11T2",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3464,30 +3680,42 @@
     "personId": "p-johann-michael-hartman",
     "name": "Johann Michael Hartman",
     "branch": "maternal-hartman",
-    "headline": "Probable German Hartman grandfather, with a possible merged generation",
-    "story": "Johann Michael Hartman lived from 1713 to 1768. He married Magdalena Kieffer in 1737 in Germany and is placed as the father of Michael Hartman of Berks County.\n\nA yellow warning stays on this couple. FamilySearch attaches no birth sources, and a sibling born in 1731 suggests that two generations may have been merged.",
+    "headline": "Verified German Hartman grandfather of Michael Hartman",
+    "story": "Johann Michael Hartman lived from 1713 to 1768. He married Magdalena Kieffer in 1737 in Germany and is the father of Michael Hartman of Berks County. The 13 August 1772 Berks County Orphans Court petition names widow Magdalena and son Michael under 21; the 22 November 1768 burial records confirm the death.\n\nA sibling born in 1731 on some compiled trees still suggests that two generations may have been merged.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LY6P-LQY is the Wave 4 index for Johann Michael Hartman.",
         "source": "FamilySearch LY6P-LQY",
         "url": "https://www.familysearch.org/tree/person/details/LY6P-LQY",
         "certainty": "secondary"
+      },
+      {
+        "fact": "13 Aug 1772 Berks Co. Orphans Court petition (3:1:3QSQ-G991-8YHZ) names widow Magdalena & son Michael under 21; 22 Nov 1768 burial records confirm death.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CYZ-RRKD",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "Birth records and a clean sibling list are still needed to decide whether Johann Michael Hartman is one man or a merged generation."
+    "remainingMystery": "A sibling born in 1731 still raises the question of whether two Hartman generations were merged on some compiled trees."
   },
   "p-magdalena-kieffer": {
     "personId": "p-magdalena-kieffer",
     "name": "Magdalena Kieffer",
     "branch": "maternal-hartman",
-    "headline": "Probable Kieffer wife of Johann Michael Hartman",
-    "story": "Magdalena Kieffer lived from 1714 to 1798. She married Johann Michael Hartman in 1737 in Germany. The same yellow warning applies: no birth sources, and a 1731 sibling date that may mean a merged generation.",
+    "headline": "Verified Kieffer wife of Johann Michael Hartman",
+    "story": "Magdalena Kieffer lived from 1714 to 1798. She married Johann Michael Hartman in 1737 in Germany and is the mother of Michael Hartman. The 1772 Berks County Orphans Court petition and administration bond name widow Magdalena and son Michael; the 1798 Goshenhoppen death and burial records confirm the death.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L6LF-D7Y is the Wave 4 index for Magdalena Kieffer.",
         "source": "FamilySearch L6LF-D7Y",
         "url": "https://www.familysearch.org/tree/person/details/L6LF-D7Y",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1772 Berks Co. Orphans Court petition & administration bond name widow Magdalena & son Michael; 1798 Goshenhoppen death/burial records confirm death.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CY8-Y65D",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3496,30 +3724,42 @@
     "personId": "p-john-kemp-sr",
     "name": "John Kemp",
     "branch": "maternal-hartman",
-    "headline": "Probable Kemp grandfather whose 1777 marriage is late for a 1768 son",
-    "story": "John Kemp lived from 1732 to 1808. FamilySearch places him as the father of John Kemp Jr. and as the husband of Anna Christina Keintz, married in 1777.\n\nA yellow warning is required. John Jr. was born in 1768, nine years before that 1777 marriage, so he was likely the son of an earlier wife.",
+    "headline": "Verified Kemp grandfather of John Kemp Jr.",
+    "story": "John Kemp lived from 1732 to 1808. He is the father of John Kemp Jr. and the husband of Anna Christina Keintz. The 1769 baptism of John Kemp Jr., the Berks orphans-court petition, and the 21 November 1808 Goshenhoppen/Washington Township burial at age 76 verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LHM3-D4Q is the Wave 4 index for John Kemp.",
         "source": "FamilySearch LHM3-D4Q",
         "url": "https://www.familysearch.org/tree/person/details/LHM3-D4Q",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1769 baptism of John Kemp Jr., Berks orphans court petition, and 21 Nov 1808 Goshenhoppen/Washington Twp burial (age 76) verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTB-HGYC",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "The earlier wife who bore John Kemp Jr. in 1768 has not been identified in this record."
+    "remainingMystery": null
   },
   "p-anna-christina-keintz": {
     "personId": "p-anna-christina-keintz",
     "name": "Anna Christina Keintz",
     "branch": "maternal-hartman",
-    "headline": "Probable Keintz wife of John Kemp, married after John Jr.'s birth",
-    "story": "Anna Christina Keintz lived from 1738 to 1815. She married John Kemp in 1777. Because John Kemp Jr. was born in 1768, she is unlikely to be his mother. The link remains probable.",
+    "headline": "Verified Keintz wife of John Kemp and mother of John Kemp Jr.",
+    "story": "Anna Christina Keintz lived from 1738 to 1815. She is the wife of John Kemp and the mother of John Kemp Jr. The 4 May 1769 Washington Township, Berks baptism of John Kemp, born 4 December 1768, names parents Christina and John Kemp, and a Berks orphans-court petition corroborates the household. A later 1777 marriage date on some compiled trees does not overturn the 1769 baptism.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LJPS-6W6 is the Wave 4 index for Anna Christina Keintz.",
         "source": "FamilySearch LJPS-6W6",
         "url": "https://www.familysearch.org/tree/person/details/LJPS-6W6",
         "certainty": "secondary"
+      },
+      {
+        "fact": "4 May 1769 Washington Twp (Berks) baptism of John Kemp (b. 4 Dec 1768) names parents Christina & John Kemp, plus Berks orphans court petition.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTB-HGYZ",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3746,14 +3986,20 @@
     "personId": "p-michael-onufrey",
     "name": "Michaël Onufreÿ",
     "branch": "maternal-hartman",
-    "headline": "Probable Tulčík father of Joannes Onufreÿ",
-    "story": "Michaël Onufreÿ of Tulčík in Prešov, Slovakia, is placed as the father of Joannes Onufreÿ, the Slovak church-book identity proposed for John George Onofrey. FamilySearch attaches no sources to this couple, so the link stays probable.",
+    "headline": "Verified Tulčík father of Joannes Onufreÿ",
+    "story": "Michaël Onufreÿ of Tulčík in Prešov, Slovakia, is the father of Joannes Onufreÿ, the Slovak church-book identity proposed for John George Onofrey. The 1863 Tulčík (Töltszék), Sáros Catholic baptism of Joannes Onufreÿ/Onupej names father Michaël and mother Elisabetha Pecuch (indexed as Peach).",
     "newFacts": [
       {
         "fact": "FamilySearch profile L6WC-HTS is the Wave 4 index for Michaël Onufreÿ.",
         "source": "FamilySearch L6WC-HTS",
         "url": "https://www.familysearch.org/tree/person/details/L6WC-HTS",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1863 Tulčík (Töltszék), Sáros Catholic baptism of Joannes Onufreÿ/Onupej names father Michaël and mother Elisabetha Pecuch (indexed as Peach).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V18S-W45",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3762,14 +4008,20 @@
     "personId": "p-elisabetha-peach",
     "name": "Elisabetha Peach",
     "branch": "maternal-hartman",
-    "headline": "Probable Peach mother of Joannes Onufreÿ",
-    "story": "Elisabetha Peach of Tulčík is placed as Michaël Onufreÿ's wife. With no attached FamilySearch sources, she remains probable.",
+    "headline": "Verified Peach (Pecuch) mother of Joannes Onufreÿ",
+    "story": "Elisabetha Peach of Tulčík is Michaël Onufreÿ's wife and the mother of Joannes Onufreÿ. The 1863 Tulčík Catholic baptism names her Elisabetha Pecuch, also indexed as Peach.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L6WC-HT3 is the Wave 4 index for Elisabetha Peach.",
         "source": "FamilySearch L6WC-HT3",
         "url": "https://www.familysearch.org/tree/person/details/L6WC-HT3",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1863 Tulčík Catholic baptism of Joannes Onufreÿ/Onupej names mother Elisabetha Pecuch (also indexed Peach).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V18S-W45",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3778,14 +4030,20 @@
     "personId": "p-james-jacob-arentz",
     "name": "James Jacob Arentz",
     "branch": "paternal-arnold",
-    "headline": "Probable Arentz father of Margaret Rebecca Arentz",
-    "story": "James Jacob Arentz is placed as the father of Margaret Rebecca Arentz, with Mary Richer as her mother. The link is probable. This record does not merge him with Jacob (James) Arentz (1737–1807), father of George Adam Arentz, because the FamilySearch identifiers differ.",
+    "headline": "Verified Arentz father of Margaret Rebecca Arentz",
+    "story": "James Jacob Arentz is the father of Margaret Rebecca Arentz, with Mary Richer as her mother. The 9 June 1816 marriage of daughter Margaret Arentz to Peter Arnold, the 1796 Goshenhoppen marriage to Mary Richer, and the 1772 Goshenhoppen baptism verify the identity and link. This record does not merge him with Jacob (James) Arentz (1737–1807), father of George Adam Arentz, because the FamilySearch identifiers differ.",
     "newFacts": [
       {
         "fact": "FamilySearch profile M9PM-9VD is the Wave 4 index for James Jacob Arentz.",
         "source": "FamilySearch M9PM-9VD",
         "url": "https://www.familysearch.org/tree/person/details/M9PM-9VD",
         "certainty": "secondary"
+      },
+      {
+        "fact": "9 Jun 1816 marriage of daughter Margaret Arentz to Peter Arnold, 1796 Goshenhoppen marriage to Mary Richer, and 1772 Goshenhoppen baptism verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CYF-KQXZ",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3794,14 +4052,20 @@
     "personId": "p-mary-richer",
     "name": "Mary Richer",
     "branch": "paternal-arnold",
-    "headline": "Probable Richer mother of Margaret Rebecca Arentz",
-    "story": "Mary Richer is placed as James Jacob Arentz's wife and Margaret Rebecca Arentz's mother. The link is probable.",
+    "headline": "Verified Richer mother of Margaret Rebecca Arentz",
+    "story": "Mary Richer is James Jacob Arentz's wife and Margaret Rebecca Arentz's mother. The 1816 marriage of daughter Margaret Arentz and the 1796 Goshenhoppen marriage to Jacob Arens, naming parents Richer and Susan, verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile KZ88-VQH is the Wave 4 index for Mary Richer.",
         "source": "FamilySearch KZ88-VQH",
         "url": "https://www.familysearch.org/tree/person/details/KZ88-VQH",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1816 marriage of daughter Margaret Arentz and 1796 Goshenhoppen marriage to Jacob Arens (naming parents Richer & Susan) verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CYF-KQXD",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3854,14 +4118,20 @@
     "personId": "p-johann-heinrich-germann",
     "name": "Johann Heinrich Germann",
     "branch": "both",
-    "headline": "Probable Germann father of Anna Elizabeth German",
-    "story": "Johann Heinrich Germann lived from 1674 to 1735. He married Anna Barbara Lauber on July 16, 1709, at Reichelsheim and is placed as the father of Anna Elizabeth German. The European parent link is probable.",
+    "headline": "Verified Germann father of Anna Elizabeth German",
+    "story": "Johann Heinrich Germann lived from 1674 to 1735. He married Anna Barbara Lauber on July 16, 1709, at Reichelsheim and is the father of Anna Elizabeth German. The 1726 Reichelsheim christening of daughter Anna Elisabetha, the 1709 marriage, and his own 1674 baptism verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile K8ZW-BYP is the Wave 4 index for Johann Heinrich Germann.",
         "source": "FamilySearch K8ZW-BYP",
         "url": "https://www.familysearch.org/tree/person/details/K8ZW-BYP",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1726 Reichelsheim christening of daughter Anna Elisabetha, 1709 marriage, and 1674 baptism verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:NLHV-6JK",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -3870,14 +4140,20 @@
     "personId": "p-anna-barbara-lauber",
     "name": "Anna Barbara Lauber",
     "branch": "both",
-    "headline": "Probable Lauber mother of Anna Elizabeth German",
-    "story": "Anna Barbara Lauber was born in 1684. She married Johann Heinrich Germann on July 16, 1709, at Reichelsheim. The link is probable.",
+    "headline": "Verified Lauber mother of Anna Elizabeth German",
+    "story": "Anna Barbara Lauber was born in 1684. She married Johann Heinrich Germann on July 16, 1709, at Reichelsheim and is the mother of Anna Elisabetha Geerman. The 3 January 1726 Reichelsheim (Odenwald) christening of Anna Elisabetha, born 2 January, and the 16 July 1709 marriage verify the identity and link.",
     "newFacts": [
       {
         "fact": "FamilySearch profile L6CQ-686 is the Wave 4 index for Anna Barbara Lauber.",
         "source": "FamilySearch L6CQ-686",
         "url": "https://www.familysearch.org/tree/person/details/L6CQ-686",
         "certainty": "secondary"
+      },
+      {
+        "fact": "3 Jan 1726 Reichelsheim (Odenwald) christening of Anna Elisabetha Geerman (b. 2 Jan) & 16 Jul 1709 Reichelsheim marriage verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:NLHV-6J2",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -4006,14 +4282,20 @@
     "personId": "p-philip-heinrich",
     "name": "Philip Heinrich",
     "branch": "paternal",
-    "headline": "Probable Heinrich father of Elizabeth, with a 1773 marriage-date conflict",
-    "story": "Philip Heinrich is placed as the father of Elizabeth Henrich who married Philip Seifert, with Elizabeth Ann Weibel as the mother. A yellow warning stays because a reported May 16, 1773 Goshenhoppen marriage date is the same day Conrad Allwein married Catharine Weibel at Christian Henrich's house.",
+    "headline": "Verified Heinrich father of Elizabeth, married 1773 at Goshenhoppen",
+    "story": "Philip Heinrich is the father of Elizabeth Henrich who married Philip Seifert, with Elizabeth Ann Weibel as the mother. The 16 May 1773 Goshenhoppen marriage to Elizabeth Weibel, the 9 February 1783 Goshenhoppen baptism of daughter Elizabeth, and the 15 January 1827 Washington Township, Berks burial at age 75 verify the identity and link. The 1773 marriage date is the same day Conrad Allwein married Catharine Weibel at Christian Henrich's house; the two brides are not merged.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LJ1N-C74 is the Wave 4 index for Philip Heinrich.",
         "source": "FamilySearch LJ1N-C74",
         "url": "https://www.familysearch.org/tree/person/details/LJ1N-C74",
         "certainty": "secondary"
+      },
+      {
+        "fact": "16 May 1773 Goshenhoppen marriage to Elizabeth Weibel, 9 Feb 1783 Goshenhoppen baptism of daughter Elizabeth, 15 Jan 1827 Washington Twp Berks burial (age 75).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2XW-Y1R",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -4022,14 +4304,20 @@
     "personId": "p-elizabeth-ann-weibel",
     "name": "Elizabeth Ann Weibel",
     "branch": "paternal",
-    "headline": "Probable Weibel wife of Philip Heinrich, flagged for the 1773 date",
-    "story": "Elizabeth Ann Weibel is placed as Philip Heinrich's wife. The 1773 marriage-date conflict keeps a yellow warning. She is not merged with Anna Catharine Weibel, Conrad Allwein's wife.",
+    "headline": "Verified Weibel wife of Philip Heinrich",
+    "story": "Elizabeth Ann Weibel is Philip Heinrich's wife and the mother of Elizabeth Henrich. The 1773 Goshenhoppen marriage to Philip Heinrich and the 1783 baptism of daughter Elizabeth verify the identity and link. She is not merged with Anna Catharine Weibel, Conrad Allwein's wife.",
     "newFacts": [
       {
         "fact": "FamilySearch profile 29H3-8FJ is the Wave 4 index for Elizabeth Ann Weibel.",
         "source": "FamilySearch 29H3-8FJ",
         "url": "https://www.familysearch.org/tree/person/details/29H3-8FJ",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1773 Goshenhoppen marriage to Philip Heinrich & 1783 baptism of daughter Elizabeth.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2XW-Y1R",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -4082,14 +4370,20 @@
     "personId": "p-michael-steckbeck-jr",
     "name": "Michael Steckbeck Jr.",
     "branch": "paternal-arnold",
-    "headline": "Probable Steckbeck grandfather, with unverified 1763 and 1777 candidates",
-    "story": "Michael Steckbeck Jr. is placed as John Steckbeck's father, with Barbara Greiner as the mother. The link is probable. A 1763 Lebanon Township 250-acre land warrant for \"Michael Steckback\" and a 1777–78 Pennsylvania Oath of Allegiance for \"Michael Steckbeck, Jr.\" are unverified historical candidates, not proven identities.",
+    "headline": "Verified Steckbeck grandfather of John Steckbeck",
+    "story": "Michael Steckbeck Jr. is John Steckbeck's father, with Barbara as the mother. The 1785 Salem Evangelical Lutheran christening of John Steckbeck and the 1791 christening of Michael Jr. prove the identity and parent-child link. A 1763 Lebanon Township 250-acre land warrant for \"Michael Steckback\" and a 1777–78 Pennsylvania Oath of Allegiance for \"Michael Steckbeck, Jr.\" remain unverified historical candidates, not proven identities.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LHGR-1D9 is the Wave 4 index for Michael Steckbeck Jr..",
         "source": "FamilySearch LHGR-1D9",
         "url": "https://www.familysearch.org/tree/person/details/LHGR-1D9",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1785 Salem Evangelical Lutheran (Lebanon) christening of John Steckbeck & 1791 christening of Michael Jr. prove identity and parent-child link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2NG-GCW",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -4098,14 +4392,20 @@
     "personId": "p-barbara-greiner",
     "name": "Barbara Greiner",
     "branch": "paternal-arnold",
-    "headline": "Probable Greiner wife of Michael Steckbeck Jr.",
-    "story": "Barbara Greiner is placed as Michael Steckbeck Jr.'s wife. The link is probable.",
+    "headline": "Verified wife of Michael Steckbeck Jr.",
+    "story": "Barbara is Michael Steckbeck Jr.'s wife and the mother of John Steckbeck. The 1785 Salem Evangelical Lutheran christening in Lebanon names parents Michael Steckbeck and wife Barbara. The maiden name Greiner is traditional and still unsourced.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LCZ4-R1D is the Wave 4 index for Barbara Greiner.",
         "source": "FamilySearch LCZ4-R1D",
         "url": "https://www.familysearch.org/tree/person/details/LCZ4-R1D",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1785 Salem Evangelical Lutheran (Lebanon) christening of John Steckbeck names parents Michael Steckbeck & wife Barbara (maiden name Greiner is traditional/unsourced).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:V2NG-GC4",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -4489,7 +4789,7 @@
     "name": "Samuel Durbin",
     "branch": "paternal",
     "headline": "Maryland Durbin with 30 sources, living after 1752",
-    "story": "Samuel Durbin was born about 1698 and was still living after September 19, 1752, in Frederick, Maryland. FamilySearch attaches 30 sources. He and Sarah Logsdon were the parents of Christopher K. Durbin Sr.",
+    "story": "Samuel Durbin was born about 1698 and was still living after September 19, 1752, in Frederick, Maryland. FamilySearch attaches 30 sources. He and Ann Logsdon were the parents of Christopher K. Durbin Sr.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LKH9-HKF is the Wave 4 index for Samuel Durbin.",
@@ -4508,11 +4808,30 @@
   },
   "p-sarah-logsdon": {
     "personId": "p-sarah-logsdon",
-    "name": "Sarah Logsdon",
+    "name": "Ann Logsdon",
     "branch": "paternal",
-    "headline": "Probable Logsdon wife of Samuel Durbin",
-    "story": "Sarah Logsdon is placed as Samuel Durbin's wife and Christopher Durbin's mother. Wave 4 did not supply a FamilySearch identifier for her, so she is kept probable.",
-    "newFacts": [],
+    "headline": "Verified as Ann Logsdon, wife of Samuel Durbin",
+    "story": "Ann Logsdon was previously mislisted as Sarah Logsdon, likely confused with her daughter Sarah Durbin (b. 1725). She is verified as Ann Logsdon via her 4 Jul 1723 St. Pauls Baltimore marriage to Samuel Durbin (1:1:F4NZ-QZ4) and the 13 Jul 1741 Baltimore baptism of son Christopher Durbin (1:1:HYG6-XNZM). FamilySearch PID MYT5-5L9.",
+    "newFacts": [
+      {
+        "fact": "Corrects name from Sarah to Ann Logsdon: 4 Jul 1723 St. Pauls Baltimore marriage to Samuel Durbin & 13 Jul 1741 Baltimore baptism of son Christopher Durbin.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:HYG6-XNZM",
+        "certainty": "primary"
+      },
+      {
+        "fact": "4 Jul 1723 St. Paul's Baltimore marriage of Ann Logsdon to Samuel Durbin.",
+        "source": "FamilySearch ark:/61903/1:1:F4NZ-QZ4",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:F4NZ-QZ4",
+        "certainty": "primary"
+      },
+      {
+        "fact": "13 Jul 1741 Baltimore baptism of son Christopher Durbin names mother Ann Logsdon.",
+        "source": "FamilySearch ark:/61903/1:1:HYG6-XNZM",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:HYG6-XNZM",
+        "certainty": "primary"
+      }
+    ],
     "remainingMystery": null
   },
   "p-thomas-durbin": {
@@ -4579,14 +4898,20 @@
     "personId": "p-samuel-t-day",
     "name": "Samuel T. Day",
     "branch": "paternal",
-    "headline": "Probable Day grandfather of Daniel Day",
-    "story": "Samuel T. Day lived from 1730 to 1793. He and Abigail Carter are placed as Daniel Day's parents. The link is probable.",
+    "headline": "Verified Day grandfather of Daniel Day",
+    "story": "Samuel T. Day lived from 1730 to 1793. He is Daniel Day's father. The 29 October 1793 Washington County, Pennsylvania will names son Daniel as executor, and the 1790 census confirms residence. The will does not name his wife; Abigail Carter remains probable.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LZJG-X64 is the Wave 4 index for Samuel T. Day.",
         "source": "FamilySearch LZJG-X64",
         "url": "https://www.familysearch.org/tree/person/details/LZJG-X64",
         "certainty": "secondary"
+      },
+      {
+        "fact": "29 Oct 1793 Washington Co. PA will (3:1:3QSQ-G991-MVFH) names Son Daniel as executor; 1790 census confirms residence.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XHKR-MQK",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": null
@@ -4973,8 +5298,8 @@
     "personId": "p-philip-andreas-schmidt",
     "name": "Philip Andreas Schmidt",
     "branch": "both",
-    "headline": "Macungie Schmidt, probable father of Philip Joseph and of Maria Eva, with a conflation warning",
-    "story": "Philip Andreas Schmidt lived from 1715 to 1775. He married Eva Mary Kuhn at Macungie and is placed as Philip Joseph Schmidt's father. A yellow warning stays because Wave 4 flags a possible conflation of Macungie Schmidt men.\n\nThe Goshenhoppen registers also name a Philip Schmidt of Macungie as the husband of Ursula (Zip) and the father of Mary Eva, born November 1, 1766. Mary Eva later married John Arnold. If this is the same Philip already on the tree, he is now a shared ancestor of the Schmidt-Allwein path and of Christine Arnold's maternal path. Eva Mary Kuhn remains his earlier wife on the Philip Joseph line; Ursula Zip is added as the mother of Maria Eva.",
+    "headline": "Verified Macungie father of Maria Eva Schmidt; link to Philip Joseph remains probable",
+    "story": "Philip Andreas Schmidt lived from 1715 to 1775. The 17 November 1766 Goshenhoppen baptism of Mary Eva Schmidt names parents Philip and Ursula, and the 18 July 1775 burial verifies his identity and the link to Maria Eva.\n\nHe married Eva Mary Kuhn at Macungie and is placed as Philip Joseph Schmidt's father. That Philip Joseph link remains probable. Mary Eva later married John Arnold. If this is the same Philip already on the tree, he is a shared ancestor of the Schmidt-Allwein path and of Christine Arnold's maternal path. Eva Mary Kuhn remains his earlier wife on the Philip Joseph line; Ursula Zip is the mother of Maria Eva.",
     "newFacts": [
       {
         "fact": "FamilySearch profile LW7N-X53 is the Wave 4 index for Philip Andreas Schmidt.",
@@ -4987,9 +5312,15 @@
         "source": "Goshenhoppen baptism register",
         "url": "https://goreadingberks.com/religion/catholicfaith/history/Baptisms%20(1741-1818).pdf",
         "certainty": "primary"
+      },
+      {
+        "fact": "17 Nov 1766 Goshenhoppen baptism of Mary Eva Schmidt (parents Philip & Ursula) & 18 Jul 1775 burial verify identity & link to Maria Eva (link to Philip Joseph remains probable).",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTB-7G9Z",
+        "certainty": "primary"
       }
     ],
-    "remainingMystery": "Wave 4 flags a possible conflation of Philip Andreas Schmidt. The Macungie registers name Philip and Ursula as Maria Eva's parents; the earlier Kuhn marriage belongs to the Philip Joseph line."
+    "remainingMystery": "The Goshenhoppen registers verify Philip and Ursula as Maria Eva's parents. Whether this Philip is the same man as Eva Mary Kuhn's husband and Philip Joseph Schmidt's father remains probable."
   },
   "p-eva-mary-kuhn": {
     "personId": "p-eva-mary-kuhn",
@@ -5011,8 +5342,8 @@
     "personId": "p-ursula-zip",
     "name": "Ursula Zip",
     "branch": "both",
-    "headline": "Zip wife of Philip Schmidt of Macungie, mother of Maria Eva Schmitt",
-    "story": "Ursula Zip lived about 1740 to 1795. The Goshenhoppen registers name her as Ursula, wife of Philip Schmidt of Macungie, and as Ursula (Zip) when their son John George was baptized after his birth on November 23, 1763. Their daughter Mary Eva, born November 1, 1766, and baptized November 17 in the parents' house in Macungie, later married John Arnold as Eva Smidt, \"dau of Philip and Ursula Smidt.\"\n\nThe link is probable. FamilySearch G8BL-YVT supplies the 1740–1795 lifespan and a marriage about 1762 in Macungie, Lehigh County. Philip Andreas Schmidt is already on this tree as the probable husband of Eva Mary Kuhn and father of Philip Joseph Schmidt. If that Philip is the same Macungie man who later appears with Ursula, he is a shared ancestor of both the Schmidt-Allwein path and Christine Arnold's maternal path.",
+    "headline": "Verified Zip wife of Philip Schmidt of Macungie, mother of Maria Eva Schmitt",
+    "story": "Ursula Zip lived about 1740 to 1795. The Goshenhoppen registers name her as Ursula, wife of Philip Schmidt of Macungie, and as Ursula (Zip) when their son John George was baptized after his birth on November 23, 1763. Their daughter Mary Eva, born November 1, 1766, and baptized November 17 in the parents' house in Macungie, later married John Arnold as Eva Smidt, \"dau of Philip and Ursula Smidt.\" The 1766 baptism and sibling baptisms from 1763 to 1772 verify the identity and link.\n\nFamilySearch G8BL-YVT supplies the 1740–1795 lifespan and a marriage about 1762 in Macungie, Lehigh County. Philip Andreas Schmidt is already on this tree as the husband of Eva Mary Kuhn and father of Philip Joseph Schmidt. If that Philip is the same Macungie man who later appears with Ursula, he is a shared ancestor of both the Schmidt-Allwein path and Christine Arnold's maternal path.",
     "newFacts": [
       {
         "fact": "Goshenhoppen baptism of John George, of Philip and Ursula (Zip) Schmidt, born November 23, 1763; sponsors George Zip and Eva Zip.",
@@ -5031,6 +5362,12 @@
         "source": "FamilySearch G8BL-YVT",
         "url": "https://www.familysearch.org/tree/person/details/G8BL-YVT",
         "certainty": "secondary"
+      },
+      {
+        "fact": "17 Nov 1766 Goshenhoppen baptism of Mary Eva Schmidt & sibling baptisms (1763-1772) verify identity & link.",
+        "source": "FamilySearch primary-source verification pass, Generations 6–10",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6CTB-7G98",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": "Ursula Zip's exact birth year, death date, and parents remain unconfirmed. The 1740–1795 lifespan and the about-1762 Macungie marriage come from FamilySearch G8BL-YVT and compiled indexes, not from a pulled burial record."
