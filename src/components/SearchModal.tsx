@@ -28,7 +28,10 @@ export function SearchModal({ dataset, onClose, onChoose }: SearchModalProps) {
           autoFocus
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          placeholder="Search people, places, artifacts, and stories"
+          onKeyDown={(event) => {
+            if (event.key === "Enter" && hits[0]) onChoose(hits[0]);
+          }}
+          placeholder="Search names, maiden names, places, stories, and sources"
           aria-label="Search"
         />
         <ul>

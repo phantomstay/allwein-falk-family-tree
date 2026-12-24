@@ -1,4 +1,6 @@
-export type ViewId = "tree" | "artifacts" | "timeline" | "places" | "summary";
+export type ViewId = "fan" | "tree" | "time" | "places" | "records" | "artifacts" | "timeline" | "summary";
+
+export type TreeLayoutId = "radial" | "pedigree" | "cascade";
 
 export type BranchId =
   | "root"

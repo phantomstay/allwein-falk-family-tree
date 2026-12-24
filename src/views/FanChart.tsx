@@ -58,6 +58,7 @@ interface FanChartProps {
   scale: number;
   selectedId: string | null;
   hoverAhnen: number | null;
+  visibleIds?: Set<string> | null;
   onHover: (hover: FanHover | null) => void;
   onSelect: (person: Person, ahnen: number) => void;
 }
@@ -68,6 +69,7 @@ export function FanChart({
   scale,
   selectedId,
   hoverAhnen,
+  visibleIds = null,
   onHover,
   onSelect,
 }: FanChartProps) {
@@ -101,7 +103,12 @@ export function FanChart({
           ahnen,
           generation,
           path: generation === 1 ? wedgePath(0, ROOT_R, 180, 0) : wedgePath(r0, r1, a0, a1),
-          person: slots.get(ahnen),
+          person: (() => {
+            const found = slots.get(ahnen);
+            if (!found) return undefined;
+            if (visibleIds && !visibleIds.has(found.id)) return undefined;
+            return found;
+          })(),
           labelX,
           labelY,
           chord,
@@ -110,7 +117,7 @@ export function FanChart({
       }
     }
     return items;
-  }, [maxGeneration, slots]);
+  }, [maxGeneration, slots, visibleIds]);
 
   const selectedWedgeCount = useMemo(
     () => (selectedId ? wedges.filter((wedge) => wedge.person?.id === selectedId).length : 0),

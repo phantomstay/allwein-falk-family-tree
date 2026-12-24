@@ -1,52 +1,57 @@
 import { useEffect, useMemo, useState } from "react";
 import { AddModal } from "./components/AddModal";
+import { BranchLegend } from "./components/BranchLegend";
 import { DocumentViewer } from "./components/DocumentViewer";
+import { GroupsDrawer } from "./components/GroupsDrawer";
 import { PersonPanel } from "./components/PersonPanel";
 import { SearchModal } from "./components/SearchModal";
+import { cohortById, matchingPeople } from "./lib/cohorts";
 import { emptyOverlay, loadOverlay, saveOverlay } from "./lib/store";
 import { mergeOverlay, publicUrl, type SearchHit } from "./lib/family";
-import type { Artifact, Dataset, FamilyOverlay, Person, ViewId } from "./types";
-import { ArtifactsView } from "./views/ArtifactsView";
+import { lineToRoot } from "./lib/lineage";
+import type { Artifact, Dataset, FamilyOverlay, Person, TreeLayoutId, ViewId } from "./types";
+import { LifespanView } from "./views/LifespanView";
 import { PlacesView } from "./views/PlacesView";
-import { SummaryView } from "./views/SummaryView";
-import { TimelineView } from "./views/TimelineView";
+import { RecordsView } from "./views/RecordsView";
+import { TreeLayoutsView } from "./views/TreeLayoutsView";
 import { TreeView } from "./views/TreeView";
 
 const VIEWS: Array<{ id: ViewId; label: string }> = [
+  { id: "fan", label: "Fan" },
   { id: "tree", label: "Tree" },
-  { id: "artifacts", label: "Artifacts" },
-  { id: "timeline", label: "Timeline" },
+  { id: "time", label: "Time" },
   { id: "places", label: "Places" },
-  { id: "summary", label: "Chronicle" },
+  { id: "records", label: "Records" },
 ];
+
+const TREE_LAYOUTS: TreeLayoutId[] = ["radial", "pedigree", "cascade"];
+const TREE_LAYOUT_LABELS: Record<TreeLayoutId, string> = {
+  radial: "Radial",
+  pedigree: "Pedigree",
+  cascade: "Cascade",
+};
 
 const IMPORTED_KEY = "allwein-falk-imported-dataset-v1";
 
 export default function App() {
   const [base, setBase] = useState<Dataset | null>(null);
-  const [markdown, setMarkdown] = useState("");
   const [overlay, setOverlay] = useState<FamilyOverlay>(emptyOverlay);
-  const [view, setView] = useState<ViewId>("tree");
+  const [view, setView] = useState<ViewId>("fan");
+  const [treeLayout, setTreeLayout] = useState<TreeLayoutId>("radial");
   const [personId, setPersonId] = useState<string | null>(null);
   const [artifactId, setArtifactId] = useState<string | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [groupsOpen, setGroupsOpen] = useState(false);
+  const [cohortId, setCohortId] = useState("everyone");
   const [addOpen, setAddOpen] = useState(false);
   const [focusToken, setFocusToken] = useState(0);
-  const [placeId, setPlaceId] = useState<string | null>(null);
-  const [timelineId, setTimelineId] = useState<string | null>(null);
   const [error, setError] = useState("");
 
   useEffect(() => {
     setOverlay(loadOverlay());
     const imported = localStorage.getItem(IMPORTED_KEY);
-    Promise.all([
-      imported ? Promise.resolve(JSON.parse(imported) as Dataset) : fetch(publicUrl("data/dataset.json")).then((response) => response.json() as Promise<Dataset>),
-      fetch(publicUrl("data/summary.md")).then((response) => response.text()),
-    ])
-      .then(([dataset, summary]) => {
-        setBase(dataset);
-        setMarkdown(summary);
-      })
+    (imported ? Promise.resolve(JSON.parse(imported) as Dataset) : fetch(publicUrl("data/dataset.json")).then((response) => response.json() as Promise<Dataset>))
+      .then(setBase)
       .catch(() => setError("The family record could not be loaded."));
   }, []);
 
@@ -63,6 +68,14 @@ export default function App() {
 
   const dataset = useMemo(() => (base ? mergeOverlay(base, overlay) : null), [base, overlay]);
   const person = dataset?.people.find((item) => item.id === personId) ?? null;
+  const cohort = cohortById(cohortId);
+  const visibleIds = useMemo(() => {
+    if (!dataset || cohort.id === "everyone") return null;
+    return lineToRoot(
+      dataset,
+      matchingPeople(dataset, cohort).map((item) => item.id),
+    );
+  }, [cohort, dataset]);
 
   const persist = (next: FamilyOverlay) => {
     setOverlay(next);
@@ -76,20 +89,33 @@ export default function App() {
 
   const chooseHit = (hit: SearchHit) => {
     setSearchOpen(false);
+    if (!dataset) return;
     if (hit.kind === "person") {
-      setView("tree");
       setPersonId(hit.id);
       setFocusToken((value) => value + 1);
-    } else if (hit.kind === "artifact") {
-      setView("artifacts");
-      setArtifactId(hit.id);
-    } else if (hit.kind === "place") {
-      setView("places");
-      setPlaceId(hit.id);
-    } else {
-      setView("timeline");
-      setTimelineId(hit.id);
+      return;
     }
+    if (hit.kind === "source") {
+      setView("records");
+      const source = dataset.sources.find((item) => item.id === hit.id);
+      const linked = source ? dataset.people.find((item) => item.sourceIds.includes(source.id)) : undefined;
+      if (linked) setPersonId(linked.id);
+      return;
+    }
+    if (hit.kind === "artifact") {
+      setArtifactId(hit.id);
+      return;
+    }
+    if (hit.kind === "place") {
+      setView("places");
+      return;
+    }
+    setView("time");
+  };
+
+  const cycleTree = () => {
+    const index = TREE_LAYOUTS.indexOf(treeLayout);
+    setTreeLayout(TREE_LAYOUTS[(index + 1) % TREE_LAYOUTS.length]);
   };
 
   if (error) return <div className="boot-state">{error}</div>;
@@ -97,60 +123,85 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <header className="top-brand">Allwein & Falk · Family Chronicle</header>
+      <header className="top-chrome">
+        <div className="top-brand">Allwein & Falk · Family Tree</div>
+        <nav className="top-tabs" aria-label="Views">
+          {VIEWS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className={view === item.id ? "is-active" : ""}
+              onClick={() => {
+                if (item.id === "tree" && view === "tree") cycleTree();
+                setView(item.id);
+              }}
+            >
+              {item.label}
+            </button>
+          ))}
+          <button type="button" className={groupsOpen ? "is-active" : ""} onClick={() => setGroupsOpen((open) => !open)}>
+            Groups
+          </button>
+          <button type="button" onClick={() => setSearchOpen(true)}>
+            Search
+          </button>
+        </nav>
+      </header>
+
       <div className="top-actions">
-        <button type="button" className="search-btn" onClick={() => setSearchOpen(true)}>
-          Search <kbd>⌘K</kbd>
-        </button>
         <button type="button" className="add-btn" onClick={() => setAddOpen(true)} aria-label="Add to the family archive">
           +
         </button>
       </div>
 
+      {view === "tree" ? (
+        <div className="center-toggle tree-layout-toggle" role="tablist" aria-label="Tree layouts">
+          {TREE_LAYOUTS.map((item) => (
+            <button key={item} type="button" className={treeLayout === item ? "is-active" : ""} onClick={() => setTreeLayout(item)}>
+              {TREE_LAYOUT_LABELS[item]}
+            </button>
+          ))}
+        </div>
+      ) : null}
+
+      {cohort.id !== "everyone" ? (
+        <div className="filter-pill">
+          <span>
+            {cohort.label} · {matchingPeople(dataset, cohort).length}
+          </span>
+          <button type="button" onClick={() => setCohortId("everyone")} aria-label="Clear group filter">
+            Clear
+          </button>
+        </div>
+      ) : null}
+
       <main className="stage">
+        {view === "fan" ? (
+          <TreeView dataset={dataset} selectedId={personId} focusToken={focusToken} visibleIds={visibleIds} onSelect={selectPerson} />
+        ) : null}
         {view === "tree" ? (
-          <TreeView dataset={dataset} selectedId={personId} focusToken={focusToken} onSelect={selectPerson} />
+          <TreeLayoutsView dataset={dataset} layout={treeLayout} selectedId={personId} visibleIds={visibleIds} onSelect={selectPerson} />
         ) : null}
-        {view === "artifacts" ? <ArtifactsView dataset={dataset} onOpen={setArtifactId} /> : null}
-        {view === "timeline" ? (
-          <TimelineView
-            dataset={dataset}
-            focusId={timelineId}
-            onOpenArtifact={setArtifactId}
-            onSelectPerson={selectPerson}
-          />
-        ) : null}
+        {view === "time" ? <LifespanView dataset={dataset} selectedId={personId} visibleIds={visibleIds} onSelect={selectPerson} /> : null}
         {view === "places" ? (
-          <PlacesView
-            dataset={dataset}
-            focusPlaceId={placeId}
-            onSelectPerson={selectPerson}
-            onOpenEvent={(eventId) => {
-              setView("timeline");
-              setTimelineId(eventId);
-            }}
-          />
+          <PlacesView dataset={dataset} visibleIds={visibleIds} selectedId={personId} onSelectPerson={selectPerson} />
         ) : null}
-        {view === "summary" ? (
-          <SummaryView dataset={dataset} markdown={markdown} onOpenArtifact={setArtifactId} onSelectPerson={selectPerson} />
-        ) : null}
+        {view === "records" ? <RecordsView dataset={dataset} visibleIds={visibleIds} onSelect={selectPerson} /> : null}
       </main>
 
-      <nav className="view-nav" aria-label="Views">
-        {VIEWS.map((item) => (
-          <button
-            key={item.id}
-            type="button"
-            className={view === item.id ? "is-active" : ""}
-            onClick={() => {
-              setView(item.id);
-              setPersonId(null);
-            }}
-          >
-            {item.label}
-          </button>
-        ))}
-      </nav>
+      <BranchLegend />
+
+      {groupsOpen ? (
+        <GroupsDrawer
+          dataset={dataset}
+          activeId={cohort.id}
+          onClose={() => setGroupsOpen(false)}
+          onSelect={(id) => {
+            setCohortId(id);
+            setGroupsOpen(false);
+          }}
+        />
+      ) : null}
 
       {person ? (
         <PersonPanel
@@ -161,7 +212,7 @@ export default function App() {
           onSelectPerson={selectPerson}
           onOpenArtifact={(id) => setArtifactId(id)}
           onShowInTree={() => {
-            setView("tree");
+            setView("fan");
             setFocusToken((value) => value + 1);
           }}
           onAddNote={(id, text) =>
