@@ -36,7 +36,7 @@ His obituary lists his five children, among them "**Stevie Falk, of Lebanon, wif
 
 ### Mary Carolyn Hartman
 
-Luke's maternal grandmother, Mary Carolyn Hartman, married Jacob Karl "Jake" Falk and is the mother of Stephanie Ann Falk.[^1] Her father, Guy A. Hartman, died in 1963. His obituary lists "**Mary Caroline, wife of Jacob Fulk**, all of Lebanon".[^37] "Fulk" appears to be a newspaper misprint for Falk. Later obituaries of her brothers and sister name her "Mary Carolyn Hartman."[^38][^39][^40][^41]
+Luke's maternal grandmother, Mary Carolyn Hartman, was born on September 28, 1943, in Lebanon, Pennsylvania. She married Jacob Karl "Jake" Falk and is the mother of Stephanie Ann Falk.[^1] Her father, Guy A. Hartman, died in 1963. His obituary lists "**Mary Caroline, wife of Jacob Fulk**, all of Lebanon".[^37] "Fulk" appears to be a newspaper misprint for Falk. Later obituaries of her brothers and sister name her "Mary Carolyn Hartman."[^38][^39][^40][^41]
 
 ---
 
@@ -223,7 +223,7 @@ For these reasons the dataset does not include any European parents for Hans Jac
 
 ## Notes
 
-[^1]: Family details provided by Luke Anthony Allwein, December 2026.
+[^1]: Family details provided by Luke Anthony Allwein, December 2026. Mary Carolyn Hartman's birth on September 28, 1943, in Lebanon, Pennsylvania, was confirmed by her grandson on December 25, 2026.
 [^2]: Thompson Funeral Home, "John R. Allwein (1939–2025)," LebTown, July 31, 2025, https://lebtown.com/obituary/john-r-allwein-1939-2025/ ; also "John R. Allwein Obituary," Echovita, https://www.echovita.com/us/obituaries/pa/lebanon/john-r-allwein-20100653
 [^3]: Thompson Funeral Home, Inc., "Jacob K. Falk Obituary," August 2018, https://www.thompsonfuneralhomelebanon.com/obituary/jacob-falk
 [^4]: Thompson Funeral Home, Inc., "Louise A. Shaak Obituary," January 2018, https://www.thompsonfuneralhomelebanon.com/obituary/4739219

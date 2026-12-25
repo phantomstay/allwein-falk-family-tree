@@ -3205,8 +3205,8 @@
     },
     {
       "maidenName": "Hartman",
-      "birthDate": null,
-      "birthPlace": null,
+      "birthDate": "September 28, 1943",
+      "birthPlace": "Lebanon, Pennsylvania",
       "deathDate": null,
       "deathPlace": null,
       "ahnenNumbers": [
@@ -3222,7 +3222,18 @@
       "branch": "maternal-hartman",
       "confidence": "verified",
       "living": true,
-      "lifeEvents": [],
+      "lifeEvents": [
+        {
+          "date": "September 28, 1943",
+          "year": 1943,
+          "place": "Lebanon, Pennsylvania",
+          "title": "Birth of Mary Carolyn Hartman",
+          "description": "Born on September 28, 1943, in Lebanon, Pennsylvania.",
+          "sourceIds": [
+            "src-user"
+          ]
+        }
+      ],
       "sourceIds": [
         "src-user",
         "src-lebtown-guy-r",
@@ -3232,12 +3243,12 @@
         "src-fg-guy-a-hartman"
       ],
       "artifactIds": [],
-      "notes": "Living: only family-provided and publicly printed family-relationship details are included. Her birth date is not recorded here. The link to Stephanie as her daughter rests on family-provided information; the 1963 obituary independently places \"Mary Caroline\" Hartman as the wife of a Jacob Fulk/Falk.",
+      "notes": "Living: only family-provided and publicly printed family-relationship details are included. Born September 28, 1943, in Lebanon, Pennsylvania; her grandson Luke Anthony Allwein confirmed the date and place on December 25, 2026. The link to Stephanie as her daughter rests on family-provided information; the 1963 obituary independently places \"Mary Caroline\" Hartman as the wife of a Jacob Fulk/Falk.",
       "id": "p-mary-hartman",
       "name": "Mary Carolyn (Mary Caroline) Hartman",
       "generation": 3,
       "ahnenNumber": 7,
-      "bio": "Mary Carolyn Hartman is Luke's maternal grandmother, the wife of Jacob Karl \"Jake\" Falk and the mother of Stephanie Ann Falk. She was born into a large Catholic family in Lebanon. Her father, Guy A. Hartman, died in 1963; his Lebanon Daily News obituary lists \"Mary Caroline, wife of Jacob Fulk,\" among his children. \"Fulk\" appears to be a newspaper misprint for Falk.\n\nLater obituaries of her brothers and sister name her Mary Carolyn Hartman and give their parents as Guy and Helen (Onofrey) Hartman. She was one of ten children of that marriage. Because she is living, this record keeps to family-provided relationships and to what the printed obituaries already say."
+      "bio": "Mary Carolyn Hartman is Luke's maternal grandmother, the wife of Jacob Karl \"Jake\" Falk and the mother of Stephanie Ann Falk. She was born on September 28, 1943, in Lebanon, Pennsylvania, into a large Catholic family there. Her father, Guy A. Hartman, died in 1963; his Lebanon Daily News obituary lists \"Mary Caroline, wife of Jacob Fulk,\" among his children. \"Fulk\" appears to be a newspaper misprint for Falk.\n\nLater obituaries of her brothers and sister name her Mary Carolyn Hartman and give their parents as Guy and Helen (Onofrey) Hartman. She was one of ten children of that marriage. Because she is living, this record keeps to family-provided relationships and to what the printed obituaries already say."
     },
     {
       "maidenName": null,
@@ -18359,7 +18370,7 @@
       "title": "Family details provided by Luke Anthony Allwein",
       "url": null,
       "type": "family-provided",
-      "citation": "Luke Anthony Allwein, born March 28, 1998, Hershey, PA; parents Anthony Cyril Allwein (b. August 6, 1965, PA) and Stephanie Ann Falk (b. May 20, 1965, PA). Provided by the family, December 2026. Maternal grandmother: Mary Carolyn Hartman, married to Jacob Karl \"Jake\" Falk and mother of Stephanie Ann Falk. Provided by the family, December 23, 2026."
+      "citation": "Luke Anthony Allwein, born March 28, 1998, Hershey, PA; parents Anthony Cyril Allwein (b. August 6, 1965, PA) and Stephanie Ann Falk (b. May 20, 1965, PA). Provided by the family, December 2026. Maternal grandmother: Mary Carolyn Hartman, married to Jacob Karl \"Jake\" Falk and mother of Stephanie Ann Falk. Provided by the family, December 23, 2026. Mary Carolyn Hartman was born on September 28, 1943, in Lebanon, Pennsylvania. Confirmed by her grandson Luke Anthony Allwein, December 25, 2026."
     },
     {
       "id": "src-lebtown-johnr",
@@ -24108,6 +24119,25 @@
       ]
     },
     {
+      "id": "tl-mary-hartman-1943",
+      "year": 1943,
+      "dateDisplay": "September 28, 1943",
+      "title": "Birth of Mary Carolyn Hartman",
+      "category": "event",
+      "summary": "Luke's maternal grandmother is born in Lebanon, Pennsylvania.",
+      "narrative": "Mary Carolyn Hartman was born on September 28, 1943, in Lebanon, Pennsylvania, to Guy Aloysius Hartman and Helen C. (Onofrey) Hartman. Her grandson Luke Anthony Allwein confirmed the date and place on December 25, 2026.",
+      "placeId": "pl-lebanon",
+      "personIds": [
+        "p-mary-hartman",
+        "p-guy-a-hartman",
+        "p-helen-onofrey"
+      ],
+      "artifactIds": [],
+      "sourceIds": [
+        "src-user"
+      ]
+    },
+    {
       "id": "tl-37",
       "year": 1963,
       "dateDisplay": "July 26, 1963",
@@ -25310,6 +25340,7 @@
         "tl-21",
         "tl-22",
         "tl-23",
+        "tl-mary-hartman-1943",
         "tl-25",
         "tl-27",
         "tl-30",
