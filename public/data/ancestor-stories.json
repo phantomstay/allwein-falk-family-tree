@@ -196,7 +196,7 @@
     "name": "Philip Allwein",
     "branch": "both",
     "headline": "Bethel Township blacksmith-farmer whose 1850 homestead was the richest on census page 207B",
-    "story": "Born on January 30, 1781, in Berks County to Revolutionary War militiaman Conrad Allwein and Catharine Weibel, Philip Allwein came to Lebanon County as a boy when his parents relocated there around 1785. He learned blacksmithing from John Arentz, a man in the family circle of his second wife, Elizabeth. The 1904 Biographical Annals of Lebanon County remembered, nearly half a century after his death, that 'Philip Allwein was one of the very early settlers of Lebanon county, and his little blacksmith shop was one of the busiest centers for miles around.'\n\nThe 1850 US Federal Census finds him five years before his death. Enumerated on October 16, 1850, in Bethel Township as Philip Alwine, age 69, he is listed as a Farmer — retired from the blacksmith shop — with $3,006 in real estate. That was the highest real-estate value of all seven households on page 207B, about 1.6 times the next farmer, Joseph Light at $1,911. On the adjacent pages 207A and 208A, larger landowners and millers sat higher still (Michael Rohr $6,570, miller Samuel Stoever $6,557, Josiah Light $3,546, Abraham Light $3,400), so Philip stood as a solid upper-tier yeoman landowner rather than the richest man in the township.\n\nThe same schedule records the household, all born in Pennsylvania: Elizabeth 46, Edward 22, Mary Ann 18 (in school), Elijah 16 (in school), Henry 12 (in school — the son later called Harry, Jake Falk's direct ancestor), 9-year-old twins Adam and Catharine (both in school), and Isabella 3, fathered when Philip was about 66.\n\nPhilip stands at the exact crossroads of Luke's family tree. With his first wife, Barbara Frantz (married 1804, died 1826), he fathered William Allwein, launching Luke's paternal Allwein line. After Barbara's death he married Elizabeth (Eck) Arentz in 1827, fathering Henry A. 'Harry' Allwein, launching Luke's maternal Allwein line. Chub Allwein and Jake Falk are half 4th cousins: both stand five generations down from Philip, one through Barbara Frantz and one through Elizabeth Arentz. Philip died in Bethel Township on December 18, 1855, at age 74.",
+    "story": "Born on January 30, 1781, in Berks County to Revolutionary War militiaman Conrad Allwein and Catharine Weibel, Philip Allwein came to Lebanon County as a boy when his parents relocated there around 1785. He learned blacksmithing from John Arentz, a man in the family circle of his second wife, Elizabeth. The 1904 Biographical Annals of Lebanon County remembered, nearly half a century after his death, that 'Philip Allwein was one of the very early settlers of Lebanon county, and his little blacksmith shop was one of the busiest centers for miles around.'\n\nThe 1850 US Federal Census finds him five years before his death. Enumerated on October 16, 1850, in Bethel Township as Philip Alwine, age 69, he is listed as a Farmer — retired from the blacksmith shop — with $3,006 in real estate. That was the highest real-estate value of all seven households on page 207B, about 1.6 times the next farmer, Joseph Light at $1,911. On the adjacent pages 207A and 208A, larger landowners and millers sat higher still (Michael Rohr $6,570, miller Samuel Stoever $6,557, Josiah Light $3,546, Abraham Light $3,400), so Philip stood as a solid upper-tier yeoman landowner rather than the richest man in the township.\n\nThe same schedule records the household, all born in Pennsylvania: Elizabeth 46, Edward 22, Mary Ann 18 (in school), Elijah 16 (in school), Henry 12 (in school — the son later called Harry, Jake Falk's direct ancestor), 9-year-old twins Adam and Catharine (both in school), and Isabella 3, fathered when Philip was about 66.\n\nPhilip stands at the exact crossroads of Luke's family tree. With his first wife, Barbara Frantz (married 1804, died 1826), he fathered William Allwein, launching Luke's paternal Allwein line. After Barbara's death he married Elizabeth (Eck) Arentz in 1827, fathering Henry A. 'Harry' Allwein, launching Luke's maternal Allwein line. Chub Allwein and Jake Falk are half 4th cousins: both stand five generations down from Philip, one through Barbara Frantz and one through Elizabeth Arentz. Philip died in Bethel Township on December 18, 1855, at age 74.\n\nA 1902 Allwein-Arnold genealogy, read only as quoted by later writers, says that after Conrad's death 200 acres of the farm were purchased by his son Philip. The quoted sentences do not give Philip's birth or death dates. Identifying that Philip with the man born January 30, 1781, and died December 18, 1855, is probable, because later compilers give those dates for Conrad's son Philip. The 1904 Biographical Annals, pages 358–359, say Philip devoted his active life to farming and blacksmithing, but they give no acreage. Printed page 480 of the archive.org copy is not about Philip. Nothing found so far names the later owners of Philip's 200 acres. The 1902 location given for Conrad's 300-acre tract is about one mile southeast of Lebanon, while Philip appears on the 1850 census in Bethel Township. That township difference is unresolved.",
     "newFacts": [
       {
         "fact": "1904 Biographical Annals of Lebanon County records that 'his little blacksmith shop was one of the busiest centers for miles around' and names all 15 of his children.",
@@ -224,16 +224,28 @@
         "fact": "Chub Allwein and Jake Falk are half 4th cousins: both are five generations down from Philip, via Barbara Frantz and Elizabeth Arentz.",
         "source": "Ahnentafel positions 128 and 208 in the saved tree",
         "certainty": "secondary"
+      },
+      {
+        "fact": "1904 Biographical Annals, pp. 358–359, John M. Allwein sketch: Philip devoted his active life to farming and blacksmithing. Printed p. 480 of the archive.org copy is not about Philip. The sketch gives no acreage.",
+        "source": "Biographical Annals of Lebanon County, Pennsylvania (1904), pp. 358–359",
+        "url": "https://archive.org/details/biographicalanna00jhbe",
+        "certainty": "primary"
+      },
+      {
+        "fact": "A 1902 genealogy, as quoted by later writers, says Philip purchased 200 acres after Conrad's death. The quoted text does not give Philip's dates. Identifying that buyer with Philip Allwein (1781–1855) is probable. Later owners of those 200 acres were not found.",
+        "source": "Jerome A. Allwein, 1902, as quoted by Duane F. Alwin (2002) and Long Island Surnames",
+        "url": "https://www.pa-roots.org/data/read.php?482,1039397218,older",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "The exact location of his Bethel/North Lebanon blacksmith shop and his 1855 Lebanon County estate/probate file await digitization or courthouse lookup."
+    "remainingMystery": "The exact location of his blacksmith shop and his 1855 estate file are still open. Later owners of the 200 acres attributed to him in the quoted 1902 genealogy were not found. Whether those acres were the Bethel Township farm of the 1850 census, or part of Conrad's tract about one mile southeast of Lebanon, is not established."
   },
   "p-conrad": {
     "personId": "p-conrad",
     "name": "Conrad Allwein",
     "branch": "both",
     "headline": "Married in a secret-era triple Catholic wedding at Sharp Mountain, Revolutionary militiaman, and 1804 Lebanon landowner",
-    "story": "Born on May 23, 1753, in Hereford Township, Berks County, to 1741 Palatine immigrant Hans Jacob Allwein and Catharina, Conrad Allwein came of age in Pennsylvania's small colonial Catholic community served by circuit-riding Jesuit priests from Goshenhoppen. On May 16, 1773, Conrad married Anna Catharine Weibel at Christian Henrich's house at Sharp Mountain ('Asperum Collem')—one of three Catholic couples married there on the same day by Father John Baptist de Ritter, because couples had to gather whenever a traveling priest rode through.\n\nDuring the American Revolution, Conrad served as a Private in Captain Shradle's Company of the Berks County Militia and took the Berks County Oath of Allegiance (SAR Patriot #P-102828). Around 1785 he moved his growing family west to Lebanon, where a newly verified June 8, 1804 Dauphin County deed (Book 1O, pp. 325–329) shows 'Conrad Alwein of Lebanon township, yeoman' purchasing a lot fronting Hill Street near the Borough of Lebanon for £100. Conrad and Catharine 'held strictly to the Catholic faith' and raised at least eleven children—whose eldest daughter Catherine married Hermanus Arnold in 1793, foreshadowing the Allwein-Arnold bond centuries later. Conrad died on May 12, 1816, and was buried in St. Mary's Cemetery, Lebanon.\n\nConrad is now reached by three paths. Philip's two marriages already made Conrad a shared Allwein ancestor. His daughter Catharine, who married Hermanus Arnold about 1792, carries the same Conrad and Catharine Weibel couple into the Arnold and Seyfert lines. The fan chart therefore shows Conrad more than twice, always as one man.\n\nBefore St. Mary's Catholic Church stood in Lebanon — the parish now known as Assumption of the Blessed Virgin Mary on Eighth Street — the town held only about 1,434 people, and the tiny band of Lebanon County Catholics worshipped in an Arnold family home in North Lebanon Township. Missionary priest Rev. John Beschter, S.J., held Mass there \"until the year 1812.\" Rev. Adam Christ's 1904 Lebanon County Historical Society paper, I. Daniel Rupp's 1883 county history as used by later writers, and the modern parish history name Jacob Arnold as the host, likely Jacob Arnold (1796–1876), son of John Arnold (1765–1822). The 1904 Biographical Annals of Lebanon County names John Arnold, brother of Hermanus Arnold, directly as the host. Both identifications are kept visible.\n\nWhen the community rallied to build St. Mary's, the cornerstone was laid between 1810 and 1812 depending on the source: the parish history says 1810, while Rev. Christ's paper dates the laying to October 25, 1812, with carpenter Peter Ruhl, brickmason William Kean, and Mrs. Loffman singing at the ceremony because the flock had no choir. The church was dedicated in the spring of 1814 by an English priest from Lancaster whose name the 1904 paper could not recover. The building committee — remembered as \"the four chief pillars of the little flock\" — was Hermanus (Herman) Arnold, Conrad Allwein, Jacob Aurentz, and George Zweir. Three of those four men are Luke's direct ancestors. Before the dedication, each of the four paid $250 out of pocket to clear the remaining £400 building debt.",
+    "story": "Born on May 23, 1753, in Hereford Township, Berks County, to 1741 Palatine immigrant Hans Jacob Allwein and Catharina, Conrad Allwein came of age in Pennsylvania's small colonial Catholic community served by circuit-riding Jesuit priests from Goshenhoppen. On May 16, 1773, Conrad married Anna Catharine Weibel at Christian Henrich's house at Sharp Mountain ('Asperum Collem')—one of three Catholic couples married there on the same day by Father John Baptist de Ritter, because couples had to gather whenever a traveling priest rode through.\n\nDuring the American Revolution, Conrad served as a Private in Captain Shradle's Company of the Berks County Militia and took the Berks County Oath of Allegiance (SAR Patriot #P-102828). Around 1785 he moved his growing family west to Lebanon, where a newly verified June 8, 1804 Dauphin County deed (Book 1O, pp. 325–329) shows 'Conrad Alwein of Lebanon township, yeoman' purchasing a lot fronting Hill Street near the Borough of Lebanon for £100. Conrad and Catharine 'held strictly to the Catholic faith' and raised at least eleven children—whose eldest daughter Catherine married Hermanus Arnold in 1793, foreshadowing the Allwein-Arnold bond centuries later. Conrad died on May 12, 1816, and was buried in St. Mary's Cemetery, Lebanon.\n\nConrad is now reached by three paths. Philip's two marriages already made Conrad a shared Allwein ancestor. His daughter Catharine, who married Hermanus Arnold about 1792, carries the same Conrad and Catharine Weibel couple into the Arnold and Seyfert lines. The fan chart therefore shows Conrad more than twice, always as one man.\n\nBefore St. Mary's Catholic Church stood in Lebanon — the parish now known as Assumption of the Blessed Virgin Mary on Eighth Street — the town held only about 1,434 people, and the tiny band of Lebanon County Catholics worshipped in an Arnold family home in North Lebanon Township. Missionary priest Rev. John Beschter, S.J., held Mass there \"until the year 1812.\" Rev. Adam Christ's 1904 Lebanon County Historical Society paper, I. Daniel Rupp's 1883 county history as used by later writers, and the modern parish history name Jacob Arnold as the host, likely Jacob Arnold (1796–1876), son of John Arnold (1765–1822). The 1904 Biographical Annals of Lebanon County names John Arnold, brother of Hermanus Arnold, directly as the host. Both identifications are kept visible.\n\nWhen the community rallied to build St. Mary's, the cornerstone was laid between 1810 and 1812 depending on the source: the parish history says 1810, while Rev. Christ's paper dates the laying to October 25, 1812, with carpenter Peter Ruhl, brickmason William Kean, and Mrs. Loffman singing at the ceremony because the flock had no choir. The church was dedicated in the spring of 1814 by an English priest from Lancaster whose name the 1904 paper could not recover. The building committee — remembered as \"the four chief pillars of the little flock\" — was Hermanus (Herman) Arnold, Conrad Allwein, Jacob Aurentz, and George Zweir. Three of those four men are Luke's direct ancestors. Before the dedication, each of the four paid $250 out of pocket to clear the remaining £400 building debt.\n\nA 1902 Allwein-Arnold genealogy, read only as quoted by later writers, says Conrad purchased a tract of 300 acres about one mile southeast of the present site of Lebanon, later known as the Moses Arnold and the two Shank farms, and that he built a stone barn there. The same quoted account says that after his death the estate was sold and divided: 200 acres purchased by his son Philip, and 100 acres by Hermanus Arnold for his son Herman. Those sentences are secondary. The 1902 book was not opened in the December 27, 2026 pass. The later-owner phrase describes Conrad's 300-acre tract as a whole, not specifically Philip's 200 acres. No deed abstract for the farm division was found.",
     "newFacts": [
       {
         "fact": "Married Catharine Weibel on May 16, 1773 by Father de Ritter at Christian Henrich's house at Sharp Mountain—one of three Catholic weddings held together during a traveling priest's visit.",
@@ -258,9 +270,15 @@
         "source": "Rev. Adam Christ, 1904",
         "url": "https://ldsgenealogy.com/PA/St-Marys-Catholic-Church-Lebanon-Pa.htm",
         "certainty": "primary"
+      },
+      {
+        "fact": "A 1902 genealogy, as quoted by later writers, places Conrad's 300 acres about one mile southeast of Lebanon, later known as the Moses Arnold and the two Shank farms, and says that after his death 200 acres went to his son Philip and 100 acres to Hermanus Arnold for his son Herman. Secondary, quoted, not a deed.",
+        "source": "Jerome A. Allwein, 1902, as quoted by Duane F. Alwin (2002) and Long Island Surnames",
+        "url": "https://www.pa-roots.org/data/read.php?482,1039397218,older",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Two 1806 Dauphin County Sheriff's Deeds (Shff Vol. 1, pp. 100–101) to Conrad Allwine remain un-digitized at the courthouse, and the secondary family claim of an '1802 stone house on Short Road' is not yet verified by primary land records."
+    "remainingMystery": "Two 1806 Dauphin County Sheriff's Deeds (Shff Vol. 1, pp. 100–101) to Conrad Allwine remain un-digitized at the courthouse, and the secondary family claim of an '1802 stone house on Short Road' is not yet verified by primary land records. The 1902 farm-division account still needs a deed or probate abstract. Later owners of Philip's 200 acres specifically were not found."
   },
   "p-catherine-weibel": {
     "personId": "p-catherine-weibel",
@@ -736,12 +754,17 @@
     "name": "Jacob Karl \"Jake\" Falk",
     "branch": "maternal",
     "headline": "Second-generation Bethlehem Steel veteran, avid golfer and hunter, and the social heart of five children",
-    "story": "Born on March 8, 1942, to World War II Navy veteran Henry Frank Falk and Marjorie Ann Allwein, Jacob Karl 'Jake' Falk followed his father into the Bethlehem Steel Corporation plant in Lebanon, working there for many years until his retirement. Never one to sit still, Jake also worked over the years at A.S. Kettering in Palmyra, Kwik Quality Press in Lebanon, and Iron Valley Golf Course in Rexmont—fitting right in with his lifelong love of golf.\n\nFriends and family knew Jake as an avid hunter, outdoorsman, and warm social spirit who loved playing cards and games, traveling, watching all kinds of sports, and catching movies. After battling multiple illnesses with grit over his last twenty years alongside his companion Kathy English, Jake passed away peacefully in his sleep on August 15, 2018, at age 76. His Mass of Christian Burial was celebrated at Mary Gate of Heaven Catholic Church in Myerstown, leaving behind five children—Jeffrey, Jan, Joel, Stevie (Luke's mother, married to Tony Allwein), and Chris—and eleven grandchildren.\n\nJake and his contemporary Chub Allwein are half 4th cousins: both stand five generations down from Philip Allwein, Jake through Elizabeth Arentz and Chub through Barbara Frantz.",
+    "story": "Born on March 8, 1942, to World War II Navy veteran Henry Frank Falk and Marjorie Ann Allwein, Jacob Karl 'Jake' Falk followed his father into the Bethlehem Steel Corporation plant in Lebanon, working there for many years until his retirement. Never one to sit still, Jake also worked over the years at A.S. Kettering in Palmyra, Kwik Quality Press in Lebanon, and Iron Valley Golf Course in Rexmont—fitting right in with his lifelong love of golf.\n\nFriends and family knew Jake as an avid hunter, outdoorsman, and warm social spirit who loved playing cards and games, traveling, watching all kinds of sports, and catching movies. After battling multiple illnesses with grit over his last twenty years alongside his companion Kathy English, Jake passed away peacefully in his sleep on August 15, 2018, at age 76. His Mass of Christian Burial was celebrated at Mary Gate of Heaven Catholic Church in Myerstown, leaving behind five children—Jeffrey, Jan, Joel, Stevie (Luke's mother, married to Tony Allwein), and Chris—and eleven grandchildren.\n\nJake and his contemporary Chub Allwein are half 4th cousins: both stand five generations down from Philip Allwein, Jake through Elizabeth Arentz and Chub through Barbara Frantz. On April 8, 1961, he married Mary Carolyn Hartman at Harrisburg, Pennsylvania, under a Lebanon County license. A Lebanon County court order of February 2, 1996, divorced Mary Carolyn Falk and Jacob Karl Falk.",
     "newFacts": [
       {
         "fact": "Full 2018 Thompson Funeral Home obituary confirms his career at Bethlehem Steel, A.S. Kettering (Palmyra), Kwik Quality Press (Lebanon), and Iron Valley Golf Course (Rexmont), plus his companion Kathy English, five children, eleven grandchildren, and siblings Clem, Virginia, Tom, and late sister Susan Falk Solano.",
         "source": "Jacob K. Falk obituary, Thompson Funeral Home (August 2018)",
         "url": "https://www.thompsonfuneralhomelebanon.com/obituary/jacob-falk",
+        "certainty": "primary"
+      },
+      {
+        "fact": "Church marriage certificate: Jacob Karl Falk and Mary Carolyn Hartman married April 8, 1961, at Harrisburg, Pa., license No. 43326. Lebanon County divorce order February 2, 1996, No. 90-20423.",
+        "source": "Family papers photographed December 31, 2026",
         "certainty": "primary"
       }
     ],
@@ -808,48 +831,66 @@
     "name": "Anna (Bachstadter) Falk Fisher",
     "branch": "maternal",
     "headline": "Arrived at Ellis Island at age 13 on the Ivernia with her mother, not with her father",
-    "story": "Born August 23, 1899, in Đulovac, Anna Bachstadter arrived at Ellis Island on November 24, 1912, aboard the SS Ivernia from Fiume, traveling with her mother Terezija. Anna was 13. The manifest named her uncle Janos Hanih as contact and her father as Jozsef Bachstetter. Joseph himself had immigrated alone in 1906.\n\nAnna married János Falk in Lebanon on June 18, 1917, and was the mother of John Joseph Falk Jr. and Henry Frank Falk. After that marriage ended in divorce she remarried Jacob John Fischer on August 21, 1928, and died as Anna Fisher on March 10, 1955, in Jackson Township.",
+    "story": "Born August 23, 1899, in Đulovac, Anna Bachstadter arrived at Ellis Island on November 24, 1912, aboard the SS Ivernia from Fiume, traveling with her mother Terezija. Anna was 13. The manifest named her uncle Janos Hanih as contact and her father as Jozsef Bachstetter. Joseph himself had immigrated alone in 1906.\n\nAnna married János Falk in Lebanon on June 18, 1917, and was the mother of John Joseph Falk Jr. and Henry Frank Falk. After that marriage ended in divorce she remarried Jacob John Fischer on August 21, 1928, and died as Anna Fisher on March 10, 1955, in Jackson Township. Catholic registers for Đulovac in the 1870s–1890s were kept in the Roman Catholic parish of Daruvar, because Đulovac had no parish of its own until 1920. The original Daruvar entries have not yet been examined in this record.",
     "newFacts": [
       {
         "fact": "Arrived Ellis Island November 24, 1912, SS Ivernia from Fiume, age 13, with mother Terezija Hanich; father Joseph was not on the ship.",
         "source": "FamilySearch GMPC-MNY",
         "url": "https://www.familysearch.org/tree/person/details/GMPC-MNY",
         "certainty": "primary"
+      },
+      {
+        "fact": "Đulovac Catholic entries for 1899 would have been kept in the Daruvar parish books. The Bjelovar inventory lists Daruvar births 1893–1902. The original entry has not yet been examined.",
+        "source": "Đulovac / Daruvar parish-register research, December 28, 2026; FamilySearch catalog 524667",
+        "url": "https://www.familysearch.org/search/catalog/524667",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "PA Death Certificate #24205 remains to be pulled."
+    "remainingMystery": "PA Death Certificate #24205 remains to be pulled. The original Daruvar parish birth entry for August 23, 1899, has not yet been examined; an attorney request for that record is pending."
   },
   "p-joseph-bach": {
     "personId": "p-joseph-bach",
     "name": "Joseph Bachstädter",
     "branch": "maternal",
     "headline": "Immigrated alone in 1906 on the Kronprinz Wilhelm, six years before Terezija and Anna",
-    "story": "Joseph Bachstädter was born on July 14, 1872, at Nagyesztergár in Veszprém County, Hungary, and died on February 26, 1940, in Lebanon, Pennsylvania. He was buried at St. Gertrude's Cemetery. He married Terezija Hanich on February 17, 1896, at Đulovac.\n\nHe was not on the 1912 Ivernia. He immigrated alone six years earlier, arriving at Ellis Island on April 4, 1906, aboard the SS Kronprinz Wilhelm from Bremen, as Josef Baksteter, age 32, last residence Đurđenovac, written Dvur, Croatia. Terezija and daughter Anna followed on November 24, 1912.",
+    "story": "Joseph Bachstädter was born on July 14, 1872, at Nagyesztergár in Veszprém County, Hungary, and died on February 26, 1940, in Lebanon, Pennsylvania. He was buried at St. Gertrude's Cemetery. He married Terezija Hanich on February 17, 1896, at Đulovac.\n\nHe was not on the 1912 Ivernia. He immigrated alone six years earlier, arriving at Ellis Island on April 4, 1906, aboard the SS Kronprinz Wilhelm from Bremen, as Josef Baksteter, age 32, last residence Đurđenovac, written Dvur, Croatia. Terezija and daughter Anna followed on November 24, 1912. Catholic registers for Đulovac in the 1870s–1890s were kept in the Roman Catholic parish of Daruvar, because Đulovac had no parish of its own until 1920. The original Daruvar entries have not yet been examined in this record.",
     "newFacts": [
       {
         "fact": "Arrived Ellis Island April 4, 1906, SS Kronprinz Wilhelm from Bremen, as Josef Baksteter, age 32, last residence Đurđenovac / Dvur, Croatia. Died February 26, 1940, Lebanon; buried St. Gertrude's Cemetery.",
         "source": "FamilySearch GMB8-FR8",
         "url": "https://www.familysearch.org/tree/person/details/GMB8-FR8",
         "certainty": "primary"
+      },
+      {
+        "fact": "The February 17, 1896 marriage at Đulovac would have been entered in the Daruvar parish books. The original register has not yet been examined.",
+        "source": "Đulovac / Daruvar parish-register research, December 28, 2026; FamilySearch catalog 524667",
+        "url": "https://www.familysearch.org/search/catalog/524667",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "His 1920/1930 Lebanon census occupation and 1940 death certificate remain useful follow-up images."
+    "remainingMystery": "His 1920/1930 Lebanon census occupation and 1940 death certificate remain useful follow-up images. The original Daruvar parish marriage entry for February 17, 1896, has not yet been examined; an attorney request for that record is pending."
   },
   "p-terezija": {
     "personId": "p-terezija",
     "name": "Terezija Hanich Bachstädter",
     "branch": "maternal",
     "headline": "Arrived at Ellis Island on the Ivernia, November 24, 1912, with daughter Anna",
-    "story": "Terezija Hanich was born on June 24, 1876, at Đulovac, Croatia, and died on June 26, 1962, in Myerstown, Pennsylvania. She married Joseph Bachstädter on February 17, 1896, at Đulovac.\n\nShe was not traveling with Joseph in 1912. She arrived at Ellis Island on November 24, 1912, aboard the SS Ivernia from Fiume, with daughter Anna, then 13. The manifest contact was her brother Janos Hanih; her husband was listed as Jozsef Bachstetter. Joseph had already come alone in 1906.",
+    "story": "Terezija Hanich was born on June 24, 1876, at Đulovac, Croatia, and died on June 26, 1962, in Myerstown, Pennsylvania. She married Joseph Bachstädter on February 17, 1896, at Đulovac.\n\nShe was not traveling with Joseph in 1912. She arrived at Ellis Island on November 24, 1912, aboard the SS Ivernia from Fiume, with daughter Anna, then 13. The manifest contact was her brother Janos Hanih; her husband was listed as Jozsef Bachstetter. Joseph had already come alone in 1906. Catholic registers for Đulovac in the 1870s–1890s were kept in the Roman Catholic parish of Daruvar, because Đulovac had no parish of its own until 1920. The original Daruvar entries have not yet been examined in this record.",
     "newFacts": [
       {
         "fact": "Arrived Ellis Island November 24, 1912, aboard SS Ivernia from Fiume, with daughter Anna age 13; contact brother Janos Hanih; husband listed as Jozsef Bachstetter. Born June 24, 1876, Đulovac; died June 26, 1962, Myerstown.",
         "source": "FamilySearch GMPS-KKQ",
         "url": "https://www.familysearch.org/tree/person/details/GMPS-KKQ",
         "certainty": "primary"
+      },
+      {
+        "fact": "FamilySearch GMP9-2L6 shows a Terezija Bachstadter, born about 1879, marrying Josip Fritz on February 17, 1896, at the same place as the recorded Hanich marriage. This needs checking against the original Daruvar register.",
+        "source": "FamilySearch GMP9-2L6",
+        "url": "https://www.familysearch.org/tree/person/details/GMP9-2L6",
+        "certainty": "secondary"
       }
     ],
-    "remainingMystery": "Her Hanich parents remain a probable dead end."
+    "remainingMystery": "Her Hanich parents remain a probable dead end. The original Daruvar parish birth entry for 1876 has not yet been examined. FamilySearch GMP9-2L6, a Terezija Bachstadter marrying Josip Fritz on February 17, 1896, still needs checking against the original register."
   },
   "p-joannes-bach": {
     "personId": "p-joannes-bach",
@@ -909,7 +950,7 @@
     "name": "Helen C. (Onofrey) Hartman",
     "branch": "maternal-hartman",
     "headline": "Bringing Slovak/Carpatho-Rusyn Pennsylvania heritage into the Oak Street Hartman household",
-    "story": "Helen C. Onofrey (1899–1976) married World War I veteran and Lebanon postal worker Guy Aloysius Hartman in 1929, stepping into a warm Catholic home at 1314 Oak Street in Lebanon and raising children including Mary Carolyn, Helen M. (Mishoe), and Guy R. Hartman (1932–2020). She outlived Guy by thirteen years, passing away in 1976 at age 77 and resting beside him in Section 2a of Holy Cross Cemetery, Lebanon.\n\nWhere did the distinctive **Onofrey** surname come from? Onofrey (also spelled Onufrey) is a classic **Slovak / Carpatho-Rusyn** surname from eastern Slovakia (especially Prešov region) that arrived in Pennsylvania's anthracite coal and steel corridor in the late 1800s. Notably, FamilySearch records show an Onofrey presence right in Lebanon, PA during Helen's youth (including George F. Onofrey, b. ~1894, whose daughter Eleanor Anna Onofrey was born in Lebanon in March 1915) alongside George Onufrey (b. 1869, Tulčík, Prešov, Slovakia) just over the mountain in Schuylkill County—strongly pointing to the Slovak/Carpatho-Rusyn migration into central Pennsylvania.",
+    "story": "Helen C. Onofrey (1899–1976) married World War I veteran and Lebanon postal worker Guy Aloysius Hartman in 1929, stepping into a warm Catholic home at 1314 Oak Street in Lebanon and raising children including Mary Carolyn, Helen M. (Mishoe), and Guy R. Hartman (1932–2020). She outlived Guy by thirteen years, passing away in 1976 at age 77 and resting beside him in Section 2a of Holy Cross Cemetery, Lebanon.\n\nWhere did the distinctive **Onofrey** surname come from? Onofrey (also spelled Onufrey) is a classic **Slovak / Carpatho-Rusyn** surname from eastern Slovakia (especially Prešov region) that arrived in Pennsylvania's anthracite coal and steel corridor in the late 1800s. Notably, FamilySearch records show an Onofrey presence right in Lebanon, PA during Helen's youth (including George F. Onofrey, b. ~1894, whose daughter Eleanor Anna Onofrey was born in Lebanon in March 1915) alongside George Onufrey (b. 1869, Tulčík, Prešov, Slovakia) just over the mountain in Schuylkill County—strongly pointing to the Slovak/Carpatho-Rusyn migration into central Pennsylvania. The 1943 Lebanon Sanatorium Family History page for her daughter Mary Carolyn gives Helen's maiden name as Helen Cecelia Onofrey and her birthplace as Lebanon, Pennsylvania, in 1899.",
     "newFacts": [
       {
         "fact": "FamilySearch records document an Onofrey family living in Lebanon, PA by 1915 (George F. Onofrey, b. ~1894, father of Eleanor Anna Onofrey, b. Mar 27, 1915 in Lebanon, G8HJ-YBH) and a closely spelled Schuylkill County family from Tulčík, Prešov, Slovakia (George Onufrey, 1869–1928, G9CP-B2Z).",
@@ -921,6 +962,11 @@
         "fact": "Onofrey/Onufrey is a traditional Slovak and Carpatho-Rusyn surname concentrated in Pennsylvania's anthracite coal and steel belt (Schuylkill, Lackawanna, and Lebanon Counties) from the 1880s–1910s immigration wave.",
         "source": "Pennsylvania Slovak/Carpatho-Rusyn immigration history",
         "certainty": "historical-context"
+      },
+      {
+        "fact": "The 1943 Lebanon Sanatorium Family History page gives mother's maiden name Helen Cecelia Onofrey, born Lebanon, Pa., 1899, and residence 1314 Oak St., Lebanon, Pa.",
+        "source": "Lebanon Sanatorium Family History page, family papers, December 31, 2026",
+        "certainty": "primary"
       }
     ],
     "remainingMystery": "Helen's exact parents (whether she was a sister of Lebanon's George F. Onofrey or daughter of a Schuylkill/Lebanon Onofrey immigrant) and her 1976 obituary/death record remain behind FamilySearch/Ancestry logins."
